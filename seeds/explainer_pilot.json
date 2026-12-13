@@ -1,0 +1,71 @@
+{
+  "subtitle": "Understand the perceive-plan-act loop that turns a language model into an autonomous AI agent.",
+  "thumbnailBadge": "VISUAL EXPLAINER",
+  "hookStat": "LLM + Tools + Memory = Autonomous Agent",
+  "hookScript": "What actually turns a chatbot into an AI agent? In the next three minutes, we will break down the exact four-step loop powering modern AI agents.",
+  "outroScript": "That is the core blueprint behind every modern AI agent. Subscribe for more crisp visual breakdowns every week.",
+  "concepts": [
+    {
+      "tag": "CORE PILLAR 1",
+      "title": "Reasoning & Planning",
+      "summary": "Instead of replying in one shot, an agent breaks a big goal into smaller verifiable steps.",
+      "highlight": "Decompose → Execute → Check",
+      "icon": "sparkles",
+      "script": "First, an agent plans. Rather than guessing one final answer, it breaks a complex task into small, testable steps."
+    },
+    {
+      "tag": "CORE PILLAR 2",
+      "title": "Tool Calling",
+      "summary": "Agents connect to real tools like search, code runners, databases, and APIs to take action.",
+      "highlight": "Read files, run code, query APIs",
+      "icon": "building",
+      "script": "Second, tool calling lets the model reach outside its training data to inspect files, run commands, or query live APIs."
+    },
+    {
+      "tag": "CORE PILLAR 3",
+      "title": "Verification Loop",
+      "summary": "After every action, the agent reads the real output and self-corrects if anything fails.",
+      "highlight": "Observe output → Fix errors",
+      "icon": "check",
+      "script": "Third, the verification loop inspects tool results and automatically retries or fixes bugs before finishing."
+    }
+  ],
+  "diagram": {
+    "eyebrow": "AGENT ARCHITECTURE",
+    "title": "The 4-Stage Autonomous Execution Loop",
+    "caption": "Every turn feeds fresh observations back into the model context.",
+    "explainScript": "Watch how the four stages connect: receive the goal, plan the next action, call a tool, and verify the result until done.",
+    "steps": [
+      { "badge": "STAGE 1", "title": "Goal Input", "detail": "Parse user intent", "subdetail": "Constraints & context" },
+      { "badge": "STAGE 2", "title": "Plan Step", "detail": "Choose next tool", "subdetail": "Structured arguments" },
+      { "badge": "STAGE 3", "title": "Act via Tool", "detail": "Run code or API", "subdetail": "Real-world effect" },
+      { "badge": "STAGE 4", "title": "Verify", "detail": "Check the output", "subdetail": "Loop or complete" }
+    ]
+  },
+  "examples": [
+    {
+      "label": "REAL-WORLD EXAMPLE 1",
+      "scenario": "Automated Video Factory",
+      "outcome": "Plans curriculum, synthesizes speech, validates SVGs, and renders 1080p MP4s end-to-end.",
+      "script": "For example, a video production agent can draft a script, generate audio, verify diagram layout, and render a finished video."
+    },
+    {
+      "label": "REAL-WORLD EXAMPLE 2",
+      "scenario": "Software Debugging Agent",
+      "outcome": "Reads failing test logs, edits the broken function, and re-runs tests until green.",
+      "script": "In software engineering, a debugging agent reads the failing test, patches the bug, and verifies the fix automatically."
+    }
+  ],
+  "quiz": {
+    "question": "Which component allows an AI agent to self-correct when a command fails?",
+    "options": ["The Verification Loop", "A Larger Font Size", "Static Training Data"],
+    "correctIndex": 0,
+    "explanation": "The verification loop feeds real tool outputs and errors back into the agent so it can diagnose and fix issues."
+  },
+  "takeaway": {
+    "headline": "Reliability Comes From Verification",
+    "body": "The smartest prompt still fails without feedback. Always pair AI tools with fast, deterministic checks.",
+    "actionItem": "Add one automated check (typecheck, lint, or QA script) to your next AI workflow.",
+    "script": "Here is your key takeaway: reliability comes from verification. Always pair AI generation with fast, deterministic checks."
+  }
+}

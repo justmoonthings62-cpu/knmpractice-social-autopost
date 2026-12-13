@@ -1,0 +1,235 @@
+{
+  "packName": "knmpractice.nl Dutch Inburgering A2 & KNM 3D Sticker Pack",
+  "commercialSafePolicy": "100% Commercial-Safe ($0, MIT / Apache-2.0 / CC0)",
+  "stickerCount": 16,
+  "stickers": [
+    {
+      "slug": "healthcare",
+      "file": "stickers/healthcare.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 224724,
+      "keywords": [
+        "health",
+        "huisarts",
+        "doctor",
+        "medical"
+      ]
+    },
+    {
+      "slug": "housing",
+      "file": "stickers/housing.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 145841,
+      "keywords": [
+        "house",
+        "housing",
+        "rent",
+        "huur",
+        "gemeente",
+        "bsn"
+      ]
+    },
+    {
+      "slug": "transport",
+      "file": "stickers/transport.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 230585,
+      "keywords": [
+        "bike",
+        "fiets",
+        "cycle",
+        "transport"
+      ]
+    },
+    {
+      "slug": "time_clock",
+      "file": "stickers/time_clock.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 242335,
+      "keywords": [
+        "time",
+        "clock",
+        "half drie",
+        "uur",
+        "laat"
+      ]
+    },
+    {
+      "slug": "work_ona",
+      "file": "stickers/work_ona.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 216068,
+      "keywords": [
+        "work",
+        "ona",
+        "job",
+        "cv",
+        "office",
+        "contract"
+      ]
+    },
+    {
+      "slug": "grammar_chat",
+      "file": "stickers/grammar_chat.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 145485,
+      "keywords": [
+        "grammar",
+        "want",
+        "omdat",
+        "spreken",
+        "phrase"
+      ]
+    },
+    {
+      "slug": "exam_pass",
+      "file": "stickers/exam_pass.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 175928,
+      "keywords": [
+        "exam",
+        "duo",
+        "inburgering",
+        "pass",
+        "cta"
+      ]
+    },
+    {
+      "slug": "culture_nl",
+      "file": "stickers/culture_nl.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "bytes": 207879,
+      "keywords": [
+        "culture",
+        "history",
+        "holiday",
+        "koningsdag",
+        "netherlands"
+      ]
+    },
+    {
+      "slug": "recycling",
+      "file": "stickers/recycling.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 50906,
+      "keywords": [
+        "waste",
+        "bin",
+        "afval",
+        "gft",
+        "pmd",
+        "recycle"
+      ]
+    },
+    {
+      "slug": "train_ns",
+      "file": "stickers/train_ns.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 41485,
+      "keywords": [
+        "train",
+        "ns",
+        "ov-chipkaart",
+        "station",
+        "uitchecken"
+      ]
+    },
+    {
+      "slug": "money_tax",
+      "file": "stickers/money_tax.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 49120,
+      "keywords": [
+        "tax",
+        "belasting",
+        "salary",
+        "eigen risico",
+        "toeslag",
+        "euro"
+      ]
+    },
+    {
+      "slug": "books_study",
+      "file": "stickers/books_study.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 34503,
+      "keywords": [
+        "lezen",
+        "reading",
+        "study",
+        "vocabulary",
+        "book",
+        "course"
+      ]
+    },
+    {
+      "slug": "calendar_deadline",
+      "file": "stickers/calendar_deadline.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 49249,
+      "keywords": [
+        "deadline",
+        "30 days",
+        "4 months",
+        "appointment",
+        "afspraak"
+      ]
+    },
+    {
+      "slug": "hospital_112",
+      "file": "stickers/hospital_112.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 48688,
+      "keywords": [
+        "112",
+        "emergency",
+        "huisartsenpost",
+        "hospital",
+        "spoed"
+      ]
+    },
+    {
+      "slug": "mail_duo",
+      "file": "stickers/mail_duo.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 32508,
+      "keywords": [
+        "schrijven",
+        "email",
+        "letter",
+        "brief",
+        "duo",
+        "digid"
+      ]
+    },
+    {
+      "slug": "headphones_listen",
+      "file": "stickers/headphones_listen.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "bytes": 51353,
+      "keywords": [
+        "luisteren",
+        "listening",
+        "audio",
+        "podcast",
+        "dialogue"
+      ]
+    }
+  ]
+}

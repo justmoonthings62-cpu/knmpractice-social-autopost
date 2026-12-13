@@ -1,0 +1,5 @@
+# JMT_CONTENT_GENERATOR Python Dependencies
+# Core engine uses ONLY Python 3.10+ standard library (zero mandatory pip installs!).
+# Optional commercially-safe (MIT / BSD) enhancements:
+# spacy>=3.7.0        # MIT — optional Dutch/English NER visual triggers
+# pypdf>=4.0.0        # BSD-3-Clause — optional PDF reading for --source-doc

@@ -1,0 +1,281 @@
+{
+  "seriesId": "inburgering_lezen_a2_es",
+  "filePrefix": "InburgeringA2_Lezen_ES",
+  "title": "Inburgering A2 · Lezen (Reading Exam) (En Español)",
+  "template": "exam_drill",
+  "styleProfile": "no_slop_concise",
+  "sourceLang": "es",
+  "sourceLanguageName": "Spanish",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "marimba",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "es-MX-DaliaNeural",
+    "sourceLocale": "es-MX",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "es",
+    "regions": [
+      "es",
+      "nl",
+      "mx",
+      "co",
+      "ar"
+    ],
+    "seedQueries": [
+      "examen inburgering a2 en español",
+      "lezen a2 inburgering"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "lezen a2 inburgering",
+      "dutch reading exam a2"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#NeerlandésA2",
+      "#VivirEnPaísesBajos",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "duo_lezen_a2_format_65_minute_pacing_strategy",
+      "level": "A2",
+      "moduleName": "M1 · Everyday Notices",
+      "title": "DUO Lezen A2 Format & 65-Minute Pacing Strategy",
+      "focus": "Exam structure, timing, and question-first scanning",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "skimming_vs_scanning_dutch_texts_under_time_pressure",
+      "level": "A2",
+      "moduleName": "M1 · Everyday Notices",
+      "title": "Skimming vs Scanning Dutch Texts Under Time Pressure",
+      "focus": "Locating names, dates, and prices without translating every word",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "shop_library_municipality_opening_hours_notices",
+      "level": "A2",
+      "moduleName": "M1 · Everyday Notices",
+      "title": "Shop, Library & Municipality Opening Hours Notices",
+      "focus": "vanaf, tot, gesloten, alleen op afspraak",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "ns_train_bus_public_transport_announcements",
+      "level": "A2",
+      "moduleName": "M1 · Everyday Notices",
+      "title": "NS Train, Bus & Public Transport Announcements",
+      "focus": "spoorwijziging, werkzaamheden, omleiding, geldig",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "apartment_building_vve_neighborhood_notices",
+      "level": "A2",
+      "moduleName": "M1 · Everyday Notices",
+      "title": "Apartment Building (VvE) & Neighborhood Notices",
+      "focus": "onderhoud, afval, parkeren, stilte, lift buiten gebruik",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "sick_leave_work_schedule_emails",
+      "level": "A2",
+      "moduleName": "M2 · Work & Emails",
+      "title": "Sick Leave & Work Schedule Emails",
+      "focus": "ziekmelden, rooster, ruilen, overwerken",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "team_meeting_invites_workplace_memos",
+      "level": "A2",
+      "moduleName": "M2 · Work & Emails",
+      "title": "Team Meeting Invites & Workplace Memos",
+      "focus": "vergadering, aanwezig, afmelden, agenda",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "reading_dutch_job_vacancy_ads_vacatures",
+      "level": "A2",
+      "moduleName": "M2 · Work & Emails",
+      "title": "Reading Dutch Job Vacancy Ads (Vacatures)",
+      "focus": "ervaring, uren per week, solliciteren, salaris",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "course_training_workshop_announcements",
+      "level": "A2",
+      "moduleName": "M2 · Work & Emails",
+      "title": "Course, Training & Workshop Announcements",
+      "focus": "inschrijven, kosten, certificaat, deadline",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "customer_service_orders_return_policy_emails",
+      "level": "A2",
+      "moduleName": "M2 · Work & Emails",
+      "title": "Customer Service, Orders & Return Policy Emails",
+      "focus": "bestelling, bezorging, ruilen, garantie, klacht",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "gemeente_brp_digid_official_letters",
+      "level": "A2",
+      "moduleName": "M3 · Official Letters",
+      "title": "Gemeente, BRP & DigiD Official Letters",
+      "focus": "afspraak, meenemen, activeringscode, geldig ID",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "housing_corporation_woningcorporatie_letters",
+      "level": "A2",
+      "moduleName": "M3 · Official Letters",
+      "title": "Housing Corporation (Woningcorporatie) Letters",
+      "focus": "huurverhoging, reparatieverzoek, borg, opzeggen",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "health_insurance_zorgverzekering_eigen_risico",
+      "level": "A2",
+      "moduleName": "M3 · Official Letters",
+      "title": "Health Insurance (Zorgverzekering) & Eigen Risico",
+      "focus": "premie, eigen risico, vergoeding, declareren",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "primary_school_basisschool_newsletters_trips",
+      "level": "A2",
+      "moduleName": "M3 · Official Letters",
+      "title": "Primary School (Basisschool) Newsletters & Trips",
+      "focus": "studiedag, ouderavond, schoolreisje, toestemming",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "energy_water_internet_provider_letters",
+      "level": "A2",
+      "moduleName": "M3 · Official Letters",
+      "title": "Energy, Water & Internet Provider Letters",
+      "focus": "meterstand, jaarrekening, storing, contract",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "community_event_flyers_sports_club_rules",
+      "level": "A2",
+      "moduleName": "M4 · Forms & Flyers",
+      "title": "Community Event Flyers & Sports Club Rules",
+      "focus": "toegang, lidmaatschap, proefles, locatie",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "marktplaats_local_classifieds_reading_drills",
+      "level": "A2",
+      "moduleName": "M4 · Forms & Flyers",
+      "title": "Marktplaats & Local Classifieds Reading Drills",
+      "focus": "ophalen, verzenden, bieden, zo goed als nieuw",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "doctor_pharmacy_medicine_instructions_bijsluiter",
+      "level": "A2",
+      "moduleName": "M4 · Forms & Flyers",
+      "title": "Doctor, Pharmacy & Medicine Instructions (Bijsluiter)",
+      "focus": "dosering, innemen, bijwerkingen, recept",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "bank_letters_phishing_safety_warnings",
+      "level": "A2",
+      "moduleName": "M4 · Forms & Flyers",
+      "title": "Bank Letters & Phishing/Safety Warnings",
+      "focus": "betaalpas, blokkeren, pincode, veilig bankieren",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "volunteer_community_center_notices",
+      "level": "A2",
+      "moduleName": "M4 · Forms & Flyers",
+      "title": "Volunteer & Community Center Notices",
+      "focus": "vrijwilligerswerk, taalcafé, aanmelden",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "duo_lezen_a2_mini_mock_1_notices_emails",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Lezen A2 Mini-Mock #1 (Notices & Emails)",
+      "focus": "Timed mixed-genre reading drill with trap breakdown",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "duo_lezen_a2_mini_mock_2_work_vacatures",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Lezen A2 Mini-Mock #2 (Work & Vacatures)",
+      "focus": "Timed work-focused reading drill",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "duo_lezen_a2_mini_mock_3_official_letters",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Lezen A2 Mini-Mock #3 (Official Letters)",
+      "focus": "Timed gemeente, housing, and school reading drill",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "duo_lezen_a2_mini_mock_4_health_daily_life",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Lezen A2 Mini-Mock #4 (Health & Daily Life)",
+      "focus": "Timed pharmacy, insurance, and event reading drill",
+      "examMode": "lezen"
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "duo_lezen_a2_mini_mock_5_full_trap_challenge",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Lezen A2 Mini-Mock #5 (Full Trap Challenge)",
+      "focus": "High-frequency distractor & exception word mock",
+      "examMode": "lezen"
+    }
+  ],
+  "examMode": "lezen"
+}

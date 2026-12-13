@@ -1,0 +1,212 @@
+{
+  "seriesId": "inburgering_a1_a2_bridge",
+  "filePrefix": "InburgeringA2_Bridge",
+  "title": "Inburgering A1→A2 Grammar & Vocab Bridge",
+  "template": "language_course",
+  "styleProfile": "warm_teacher",
+  "sourceLang": "en",
+  "sourceLanguageName": "English",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "editorial",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "en-US-AvaMultilingualNeural",
+    "sourceLocale": "en-US",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "en",
+    "regions": [
+      "nl",
+      "us",
+      "gb"
+    ],
+    "seedQueries": [
+      "dutch a2 grammar",
+      "inburgering a2 bridge"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "dutch a2 grammar",
+      "inburgering a2 bridge"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#DutchExam",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "perfectum_hebben_vs_zijn_made_simple",
+      "level": "A2",
+      "moduleName": "M1 · Past Tense",
+      "title": "Perfectum: Hebben vs Zijn Made Simple",
+      "focus": "When to use hebben vs zijn in everyday past tense"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "regular_past_participles_t_kofschip_x_rule",
+      "level": "A2",
+      "moduleName": "M1 · Past Tense",
+      "title": "Regular Past Participles ('t Kofschip-X Rule)",
+      "focus": "ge- + stam + t/d with clear everyday examples"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "top_25_irregular_past_participles_for_a2",
+      "level": "A2",
+      "moduleName": "M1 · Past Tense",
+      "title": "Top 25 Irregular Past Participles for A2",
+      "focus": "gegaan, gedaan, gezien, gegeten, geweest, gehad"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "simple_past_imperfectum_essentials_was_had_ging",
+      "level": "A2",
+      "moduleName": "M1 · Past Tense",
+      "title": "Simple Past (Imperfectum) Essentials: Was, Had, Ging",
+      "focus": "High-frequency imperfectum verbs needed at A2"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "talking_about_your_weekend_work_history",
+      "level": "A2",
+      "moduleName": "M1 · Past Tense",
+      "title": "Talking About Your Weekend & Work History",
+      "focus": "Combining perfectum and time words smoothly"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "want_vs_omdat_subordinate_clause_word_order",
+      "level": "A2",
+      "moduleName": "M2 · Connectors",
+      "title": "Want vs Omdat: Subordinate Clause Word Order",
+      "focus": "Why omdat pushes the verb to the end"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "using_als_wanneer_dat_in_a2_sentences",
+      "level": "A2",
+      "moduleName": "M2 · Connectors",
+      "title": "Using Als, Wanneer & Dat in A2 Sentences",
+      "focus": "Building natural two-part sentences for Speaking & Writing"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "maar_dus_daarom_connecting_ideas_clearly",
+      "level": "A2",
+      "moduleName": "M2 · Connectors",
+      "title": "Maar, Dus & Daarom: Connecting Ideas Clearly",
+      "focus": "Contrast and result connectors with V2 inversion"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "separable_verbs_opbellen_invullen_aanmelden",
+      "level": "A2",
+      "moduleName": "M2 · Connectors",
+      "title": "Separable Verbs (Opbellen, Invullen, Aanmelden)",
+      "focus": "Splitting prefixes in present, modal, and perfectum"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "modal_verbs_at_a2_moeten_kunnen_mogen_willen",
+      "level": "A2",
+      "moduleName": "M2 · Connectors",
+      "title": "Modal Verbs at A2: Moeten, Kunnen, Mogen & Willen",
+      "focus": "Polite obligations, permissions, and requests"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "using_er_for_location_quantity_without_confusion",
+      "level": "A2",
+      "moduleName": "M3 · A2 Structures",
+      "title": "Using 'Er' for Location & Quantity Without Confusion",
+      "focus": "er is, er zijn, ik heb er twee"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "comparatives_superlatives_groter_het_beste",
+      "level": "A2",
+      "moduleName": "M3 · A2 Structures",
+      "title": "Comparatives & Superlatives (Groter, Het Beste)",
+      "focus": "Comparing options for Spreken Part 2"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "polite_requests_with_zou_u_kunnen",
+      "level": "A2",
+      "moduleName": "M3 · A2 Structures",
+      "title": "Polite Requests with 'Zou U... Kunnen'",
+      "focus": "Essential polite frames for Schrijven & Spreken"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "giving_opinions_reasons_ik_vind_dat",
+      "level": "A2",
+      "moduleName": "M3 · A2 Structures",
+      "title": "Giving Opinions & Reasons (Ik Vind Dat...)",
+      "focus": "Expressing preferences and advice clearly"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "talking_about_the_future_with_gaan_zullen",
+      "level": "A2",
+      "moduleName": "M3 · A2 Structures",
+      "title": "Talking About the Future with Gaan & Zullen",
+      "focus": "Plans, schedules, and promises at A2"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "top_50_duo_exam_instruction_verbs",
+      "level": "A2",
+      "moduleName": "M4 · Exam Readiness",
+      "title": "Top 50 DUO Exam Instruction Verbs",
+      "focus": "invullen, aankruisen, luisteren, vergelijken, kiezen"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "dutch_false_friends_that_trick_a2_candidates",
+      "level": "A2",
+      "moduleName": "M4 · Exam Readiness",
+      "title": "Dutch False Friends That Trick A2 Candidates",
+      "focus": "eventueel, bellen, slim, winkel, bellen vs bell"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "classic_duo_trap_words_alleen_behalve_niet_meer",
+      "level": "A2",
+      "moduleName": "M4 · Exam Readiness",
+      "title": "Classic DUO Trap Words (Alleen, Behalve, Niet Meer)",
+      "focus": "Negation and exception words in Lezen & Luisteren"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "time_frequency_schedule_expressions_at_a2",
+      "level": "A2",
+      "moduleName": "M4 · Exam Readiness",
+      "title": "Time, Frequency & Schedule Expressions at A2",
+      "focus": "vanaf, tot en met, om de week, elke dinsdag"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "a1_to_a2_readiness_diagnostic_review",
+      "level": "A2",
+      "moduleName": "M4 · Exam Readiness",
+      "title": "A1 to A2 Readiness Diagnostic Review",
+      "focus": "Full checkpoint across grammar, word order, and vocabulary"
+    }
+  ]
+}

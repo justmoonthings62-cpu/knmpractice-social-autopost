@@ -1,0 +1,281 @@
+{
+  "seriesId": "inburgering_luisteren_a2_es",
+  "filePrefix": "InburgeringA2_Luisteren_ES",
+  "title": "Inburgering A2 · Luisteren (Listening Exam) (En Español)",
+  "template": "exam_drill",
+  "styleProfile": "no_slop_concise",
+  "sourceLang": "es",
+  "sourceLanguageName": "Spanish",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "marimba",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "es-MX-DaliaNeural",
+    "sourceLocale": "es-MX",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "es",
+    "regions": [
+      "es",
+      "nl",
+      "mx",
+      "co",
+      "ar"
+    ],
+    "seedQueries": [
+      "examen inburgering a2 en español",
+      "luisteren a2 inburgering"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "luisteren a2 inburgering",
+      "dutch listening exam a2"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#NeerlandésA2",
+      "#VivirEnPaísesBajos",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "duo_luisteren_a2_format_blind_listen_strategy",
+      "level": "A2",
+      "moduleName": "M1 · Daily Errands",
+      "title": "DUO Luisteren A2 Format & Blind-Listen Strategy",
+      "focus": "45-min timing, predicting answers before audio starts",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "supermarket_bakery_market_conversations",
+      "level": "A2",
+      "moduleName": "M1 · Daily Errands",
+      "title": "Supermarket, Bakery & Market Conversations",
+      "focus": "aanbiedingen, betalen, gewicht, vragen om hulp",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "booking_doctor_pharmacy_appointments_by_phone",
+      "level": "A2",
+      "moduleName": "M1 · Daily Errands",
+      "title": "Booking Doctor & Pharmacy Appointments by Phone",
+      "focus": "klachten, spreekuur, recept ophalen, tijdstip",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "train_station_bus_announcements_delays_platforms",
+      "level": "A2",
+      "moduleName": "M1 · Daily Errands",
+      "title": "Train Station & Bus Announcements (Delays & Platforms)",
+      "focus": "vertraging, spoor, overstappen, bussen rijden",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "hair_salon_bike_shop_repair_bookings",
+      "level": "A2",
+      "moduleName": "M1 · Daily Errands",
+      "title": "Hair Salon, Bike Shop & Repair Bookings",
+      "focus": "afspraak maken, klaar, kosten, ophalen",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "calling_in_sick_reporting_late_to_your_manager",
+      "level": "A2",
+      "moduleName": "M2 · Work & Colleagues",
+      "title": "Calling In Sick & Reporting Late to Your Manager",
+      "focus": "ziekmelden, beterschap, vervanging, terugbellen",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "shift_swaps_requesting_vacation_days",
+      "level": "A2",
+      "moduleName": "M2 · Work & Colleagues",
+      "title": "Shift Swaps & Requesting Vacation Days",
+      "focus": "dienst ruilen, vrij vragen, rooster, akkoord",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "workplace_safety_supervisor_instructions",
+      "level": "A2",
+      "moduleName": "M2 · Work & Colleagues",
+      "title": "Workplace Safety & Supervisor Instructions",
+      "focus": "veiligheid, pauze, taken, opruimen",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "short_job_interview_dialogues_sollicitatie",
+      "level": "A2",
+      "moduleName": "M2 · Work & Colleagues",
+      "title": "Short Job Interview Dialogues (Sollicitatie)",
+      "focus": "ervaring, beschikbaarheid, werktijden, vragen",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "colleague_small_talk_team_lunch_plans",
+      "level": "A2",
+      "moduleName": "M2 · Work & Colleagues",
+      "title": "Colleague Small Talk & Team Lunch Plans",
+      "focus": "weekend, plannen, verjaardag, afspreken",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "calling_the_landlord_or_plumber_about_repairs",
+      "level": "A2",
+      "moduleName": "M3 · Home & School",
+      "title": "Calling the Landlord or Plumber About Repairs",
+      "focus": "lekkage, verwarming kapot, monteur komt langs",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "parent_teacher_meetings_10_minutengesprek",
+      "level": "A2",
+      "moduleName": "M3 · Home & School",
+      "title": "Parent-Teacher Meetings (10-Minutengesprek)",
+      "focus": "cijfers, gedrag, huiswerk, hulp op school",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "calling_school_about_a_sick_child_or_absence",
+      "level": "A2",
+      "moduleName": "M3 · Home & School",
+      "title": "Calling School About a Sick Child or Absence",
+      "focus": "ziekmelden, tandarts, te laat, opvang",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "neighbor_conversations_package_deliveries",
+      "level": "A2",
+      "moduleName": "M3 · Home & School",
+      "title": "Neighbor Conversations & Package Deliveries",
+      "focus": "pakketje aannemen, geluidsoverlast, sleutels",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "at_the_municipality_desk_gemeente",
+      "level": "A2",
+      "moduleName": "M3 · Home & School",
+      "title": "At the Municipality Desk (Gemeente)",
+      "focus": "inschrijven, paspoort, afspraak, formulier",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "automated_phone_menus_keuzemenu_toets_1_2_3",
+      "level": "A2",
+      "moduleName": "M4 · Voicemails & Info",
+      "title": "Automated Phone Menus (Keuzemenu: Toets 1, 2, 3)",
+      "focus": "Listening for exact menu numbers and hours",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "doctor_dentist_clinic_voicemail_messages",
+      "level": "A2",
+      "moduleName": "M4 · Voicemails & Info",
+      "title": "Doctor, Dentist & Clinic Voicemail Messages",
+      "focus": "spoed, openingstijden, terugbelverzoek",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "dutch_weather_traffic_radio_updates",
+      "level": "A2",
+      "moduleName": "M4 · Voicemails & Info",
+      "title": "Dutch Weather & Traffic Radio Updates",
+      "focus": "regen, wind, file, omleiding, advies",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "library_gym_swimming_pool_announcements",
+      "level": "A2",
+      "moduleName": "M4 · Voicemails & Info",
+      "title": "Library, Gym & Swimming Pool Announcements",
+      "focus": "les geannuleerd, nieuw rooster, inschrijven",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "store_event_pa_announcements",
+      "level": "A2",
+      "moduleName": "M4 · Voicemails & Info",
+      "title": "Store & Event PA Announcements",
+      "focus": "sluitingstijd, korting, gevonden voorwerpen",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "duo_luisteren_a2_mini_mock_1_daily_life",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Luisteren A2 Mini-Mock #1 (Daily Life)",
+      "focus": "Blind-listen multi-clip drill with transcript reveal",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "duo_luisteren_a2_mini_mock_2_work_phone",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Luisteren A2 Mini-Mock #2 (Work & Phone)",
+      "focus": "Blind-listen workplace and voicemail drill",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "duo_luisteren_a2_mini_mock_3_home_school",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Luisteren A2 Mini-Mock #3 (Home & School)",
+      "focus": "Blind-listen housing and parent-teacher drill",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "duo_luisteren_a2_mini_mock_4_travel_services",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Luisteren A2 Mini-Mock #4 (Travel & Services)",
+      "focus": "Blind-listen NS, doctor, and city hall drill",
+      "examMode": "luisteren"
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "duo_luisteren_a2_mini_mock_5_full_trap_challenge",
+      "level": "A2",
+      "moduleName": "M5 · Mock Drills",
+      "title": "DUO Luisteren A2 Mini-Mock #5 (Full Trap Challenge)",
+      "focus": "Blind-listen distractors and corrections mock",
+      "examMode": "luisteren"
+    }
+  ],
+  "examMode": "luisteren"
+}

@@ -1,0 +1,132 @@
+{
+  "seriesId": "first_30_days_nl",
+  "filePrefix": "First30Days",
+  "title": "First 30 Days in the Netherlands — Expat Checklist",
+  "template": "checklist_guide",
+  "sourceLang": "en",
+  "sourceLanguageName": "English",
+  "theme": "light",
+  "sfxProfile": "editorial",
+  "websiteUrl": "https://knmpractice.nl/tools/first-30-days-nl-checklist",
+  "voices": {
+    "source": "en-US-AvaMultilingualNeural",
+    "sourceLocale": "en-US"
+  },
+  "seo": {
+    "hl": "en",
+    "regions": [
+      "nl",
+      "us",
+      "gb"
+    ],
+    "seedQueries": [
+      "moving to the netherlands checklist",
+      "first 30 days netherlands expat"
+    ],
+    "defaultTags": [
+      "moving to the netherlands",
+      "expat netherlands",
+      "bsn",
+      "digid",
+      "knmpractice"
+    ],
+    "hashtags": [
+      "#MovingToNetherlands",
+      "#DutchExpat",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": true
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "register_municipality_gemeente_brp",
+      "moduleName": "Phase 1 — Days 1 to 5: Urgent Legal Registration",
+      "title": "Register at your Municipality (Gemeente / BRP)",
+      "deadline": "Within 5 days",
+      "focus": "If you plan to stay in the Netherlands for more than 4 months, you must register your address in the Basisregistratie Personen (BRP) at your local gemeente within 5 days of arrival. Bring your passport, residence permit (if applicable), and proof of address.",
+      "guideUrl": "https://knmpractice.nl/digid-bsn-municipality-registration-knm"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "receive_your_bsn_burgerservicenummer",
+      "moduleName": "Phase 1 — Days 1 to 5: Urgent Legal Registration",
+      "title": "Receive Your BSN (Burgerservicenummer)",
+      "deadline": "At BRP registration",
+      "focus": "Your personal 9-digit Citizen Service Number (BSN) is issued when you register in the BRP. You need it for your employer, Dutch bank account, health insurance, taxes (Belastingdienst), and healthcare providers.",
+      "guideUrl": "https://knmpractice.nl/digid-bsn-municipality-registration-knm"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "rental_contract_address_proof_huurcontract",
+      "moduleName": "Phase 1 — Days 1 to 5: Urgent Legal Registration",
+      "title": "Organize Your Rental Contract & Address Proof (Huurcontract)",
+      "deadline": "Days 1–5",
+      "focus": "Keep your signed huurcontract (or landlord permission form) ready for BRP registration, utility contracts (energy & water), municipal waste sorting rules, and checking huurtoeslag eligibility.",
+      "guideUrl": "https://knmpractice.nl/dutch-housing-rent-mortgage-knm"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "apply_and_activate_your_digid",
+      "moduleName": "Phase 2 — Days 5 to 15: Digital Identity & Banking",
+      "title": "Apply for & Activate Your DigiD",
+      "deadline": "As soon as BSN arrives",
+      "focus": "DigiD is your official digital identity for Dutch government portals. Apply online with your BSN; an activation code is mailed to your registered BRP address within a few working days.",
+      "guideUrl": "https://knmpractice.nl/digid-bsn-municipality-registration-knm"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "open_a_dutch_bank_account_nl_iban",
+      "moduleName": "Phase 2 — Days 5 to 15: Digital Identity & Banking",
+      "title": "Open a Dutch Bank Account (NL IBAN)",
+      "deadline": "Days 5–15",
+      "focus": "A Dutch IBAN is used for salary payouts, iDEAL online payments, Belastingdienst toeslagen, and automatic monthly debits for rent and health insurance.",
+      "guideUrl": "https://knmpractice.nl/dutch-work-taxes-uwv-knm"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "activate_mijnoverheid_and_berichtenbox",
+      "moduleName": "Phase 2 — Days 5 to 15: Digital Identity & Banking",
+      "title": "Activate MijnOverheid & Berichtenbox",
+      "deadline": "Right after DigiD",
+      "focus": "Log into MijnOverheid with DigiD to enable your digital Berichtenbox so you never miss official notices from the Belastingdienst, your gemeente, SVB, or DUO.",
+      "guideUrl": "https://knmpractice.nl/knm-module-8-reizen-en-vervoer"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "mandatory_dutch_health_insurance_basisverzekering",
+      "moduleName": "Phase 3 — Days 15 to 30: Healthcare, Transport & Inburgering",
+      "title": "Take Out Mandatory Health Insurance (Basisverzekering)",
+      "deadline": "Within 4 months (retroactive)",
+      "focus": "Anyone living or working in the Netherlands must take out a Dutch basisverzekering within 4 months of BRP registration. Premiums are charged retroactively from your registration date, and the statutory eigen risico applies to most adult care (excluding the huisarts).",
+      "guideUrl": "https://knmpractice.nl/dutch-health-insurance-knm-guide"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "register_with_local_gp_huisarts_and_apotheek",
+      "moduleName": "Phase 3 — Days 15 to 30: Healthcare, Transport & Inburgering",
+      "title": "Register with a Local GP (Huisarts) & Pharmacy (Apotheek)",
+      "deadline": "Within first 30 days",
+      "focus": "In the Netherlands, your huisarts is your first point of contact for non-emergency health questions and specialist referrals. Register before you fall ill, and note your local Huisartsenpost (HAP) for urgent evening/weekend care and 112 for life-threatening emergencies.",
+      "guideUrl": "https://knmpractice.nl/knm-module-2-gezondheid"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "public_transport_ov_chipkaart_ovpay_cycling",
+      "moduleName": "Phase 3 — Days 15 to 30: Healthcare, Transport & Inburgering",
+      "title": "Set Up Public Transport (OV-chipkaart / OVpay) & Cycling Basics",
+      "deadline": "Within first 30 days",
+      "focus": "Check in and out on NS trains, buses, trams, and metros using a contactless debit card (OVpay) or a personal OV-chipkaart (required for NS discount subscriptions). Learn Dutch fietspad priority rules.",
+      "guideUrl": "https://knmpractice.nl/knm-module-8-reizen-en-vervoer"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "check_toeslagen_belastingdienst_and_duo_inburgering",
+      "moduleName": "Phase 3 — Days 15 to 30: Healthcare, Transport & Inburgering",
+      "title": "Check Toeslagen (Belastingdienst) & DUO Inburgering Letters",
+      "deadline": "Within first 30 days",
+      "focus": "Check whether you qualify for Zorgtoeslag or Huurtoeslag via Mijn Toeslagen, and log into Mijn Inburgering (DUO) to check your integration route (B1, Onderwijs, or Z-route) and exam deadlines.",
+      "guideUrl": "https://knmpractice.nl/book-duo-knm-exam-ontheffing-guide"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "subtitle": "Register your address at the municipality within 5 days to unlock your BSN.",
+  "deadline": "Within 5 days of arrival",
+  "introScript": "Welcome to Step 1 of your First 30 Days in the Netherlands. Registering at your local gemeente is the single step that unlocks your BSN, bank account, and health insurance.",
+  "checklistScript": "Before your appointment, make sure you pack four essentials: your valid passport, your signed rental contract, your residence permit if applicable, and legalized birth or marriage certificates.",
+  "diagramScript": "Follow this four-step sequence: book an appointment online, attend in person with original documents, receive your BSN letter, and verify your details on MijnOverheid.",
+  "termsScript": "You will see three key Dutch words on every letter: Gemeente means municipality, BRP is the personal records database, and BSN is your citizen service number.",
+  "outroScript": "Once your BRP registration is complete, you are ready for Step 2: activating your DigiD and opening your Dutch bank account.",
+  "requirements": [
+    { "badge": "REQUIRED", "icon": "check", "title": "Valid Passport or EU ID", "detail": "Original document required in person at the desk." },
+    { "badge": "ADDRESS", "icon": "map-pin", "title": "Signed Rental Contract", "detail": "Huurcontract or landlord consent form (toestemmingsverklaring)." },
+    { "badge": "PERMIT", "icon": "building", "title": "IND Residence Permit", "detail": "Bring your IND approval letter if you are non-EU." },
+    { "badge": "RECORDS", "icon": "clock", "title": "Apostilled Certificates", "detail": "Birth or marriage certificate for civil status registration." }
+  ],
+  "workflowDiagram": {
+    "eyebrow": "MUNICIPALITY WORKFLOW",
+    "title": "From Arrival to Your Official BSN",
+    "caption": "Book early — popular cities can have 2-to-3 week appointment queues.",
+    "steps": [
+      { "badge": "DAY 1", "title": "Book Online", "detail": "Reserve BRP slot", "subdetail": "At local gemeente site" },
+      { "badge": "DAY 3", "title": "Gather Docs", "detail": "Passport + contract", "subdetail": "Originals only" },
+      { "badge": "DAY 5", "title": "Attend Desk", "detail": "Verify identity", "subdetail": "Takes ~15 minutes" },
+      { "badge": "WEEK 2", "title": "Receive BSN", "detail": "Letter by post", "subdetail": "Unlocks bank & DigiD" }
+    ]
+  },
+  "keyTerms": [
+    { "term": "Gemeente", "pronunciationTip": "guh-MAYN-tuh", "meaning": "Municipality / City Hall", "context": "Handles address registration and civil records." },
+    { "term": "BRP", "pronunciationTip": "Bay-Air-Pay", "meaning": "Personal Records Database", "context": "Mandatory if staying longer than 4 months." },
+    { "term": "BSN", "pronunciationTip": "Bay-Ess-En", "meaning": "Citizen Service Number", "context": "Needed for salary, taxes, bank, and doctor." }
+  ],
+  "quiz": {
+    "question": "Within how many days of arriving in the Netherlands should you register at your municipality?",
+    "options": ["Within 5 days", "Within 30 days", "Within 90 days"],
+    "correctIndex": 0,
+    "explanation": "By law, you must apply to register in the BRP within 5 days of arriving if you plan to stay more than 4 months."
+  }
+}

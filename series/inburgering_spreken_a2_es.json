@@ -1,0 +1,281 @@
+{
+  "seriesId": "inburgering_spreken_a2_es",
+  "filePrefix": "InburgeringA2_Spreken_ES",
+  "title": "Inburgering A2 · Spreken (Speaking Exam) (En Español)",
+  "template": "exam_drill",
+  "styleProfile": "no_slop_concise",
+  "sourceLang": "es",
+  "sourceLanguageName": "Spanish",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "marimba",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "es-MX-DaliaNeural",
+    "sourceLocale": "es-MX",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "es",
+    "regions": [
+      "es",
+      "nl",
+      "mx",
+      "co",
+      "ar"
+    ],
+    "seedQueries": [
+      "examen inburgering a2 en español",
+      "spreken a2 inburgering"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "spreken a2 inburgering",
+      "dutch speaking exam a2"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#NeerlandésA2",
+      "#VivirEnPaísesBajos",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "how_duo_grades_spreken_a2_microphone_tips",
+      "level": "A2",
+      "moduleName": "M1 · Part 1 Daily Life",
+      "title": "How DUO Grades Spreken A2 & Microphone Tips",
+      "focus": "Understandability over perfection, 35-min flow",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "part_1_introducing_yourself_family_background",
+      "level": "A2",
+      "moduleName": "M1 · Part 1 Daily Life",
+      "title": "Part 1: Introducing Yourself, Family & Background",
+      "focus": "ik heet, ik woon met, ik kom uit",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "part_1_daily_routine_hobbies_free_time",
+      "level": "A2",
+      "moduleName": "M1 · Part 1 Daily Life",
+      "title": "Part 1: Daily Routine, Hobbies & Free Time",
+      "focus": "in mijn vrije tijd, elke ochtend, ik vind het leuk",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "part_1_shopping_groceries_favorite_food",
+      "level": "A2",
+      "moduleName": "M1 · Part 1 Daily Life",
+      "title": "Part 1: Shopping, Groceries & Favorite Food",
+      "focus": "ik koop meestal, ik eet graag, omdat het gezond is",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "part_1_weather_seasons_clothing_choices",
+      "level": "A2",
+      "moduleName": "M1 · Part 1 Daily Life",
+      "title": "Part 1: Weather, Seasons & Clothing Choices",
+      "focus": "als het regent, in de zomer draag ik",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "part_1_talking_about_your_job_future_career",
+      "level": "A2",
+      "moduleName": "M2 · Part 1 Practical",
+      "title": "Part 1: Talking About Your Job & Future Career",
+      "focus": "ik werk als, ik wil later werken in",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "part_1_calling_the_doctor_describing_symptoms",
+      "level": "A2",
+      "moduleName": "M2 · Part 1 Practical",
+      "title": "Part 1: Calling the Doctor & Describing Symptoms",
+      "focus": "ik heb pijn aan, sinds twee dagen, mag ik een afspraak",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "part_1_describing_your_home_neighborhood",
+      "level": "A2",
+      "moduleName": "M2 · Part 1 Practical",
+      "title": "Part 1: Describing Your Home & Neighborhood",
+      "focus": "ik woon in een appartement, dicht bij de supermarkt",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "part_1_public_transport_cycling_commuting",
+      "level": "A2",
+      "moduleName": "M2 · Part 1 Practical",
+      "title": "Part 1: Public Transport, Cycling & Commuting",
+      "focus": "ik ga met de fiets/trein, het duurt twintig minuten",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "part_1_holidays_celebrations_dutch_traditions",
+      "level": "A2",
+      "moduleName": "M2 · Part 1 Practical",
+      "title": "Part 1: Holidays, Celebrations & Dutch Traditions",
+      "focus": "op Koningsdag, met mijn familie, we eten samen",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "part_2_comparing_two_photos_ik_kies_want",
+      "level": "A2",
+      "moduleName": "M3 · Part 2 Choices",
+      "title": "Part 2: Comparing Two Photos (Ik Kies... Want...)",
+      "focus": "Clear structure for choosing between 2 options",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "part_2_giving_polite_advice_je_kunt_beter",
+      "level": "A2",
+      "moduleName": "M3 · Part 2 Choices",
+      "title": "Part 2: Giving Polite Advice (Je Kunt Beter...)",
+      "focus": "Advising a friend on health, study, or work",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "part_2_explaining_a_problem_asking_for_a_solution",
+      "level": "A2",
+      "moduleName": "M3 · Part 2 Choices",
+      "title": "Part 2: Explaining a Problem & Asking for a Solution",
+      "focus": "Shop return, broken bike, noisy neighbor",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "part_2_making_plans_suggesting_times",
+      "level": "A2",
+      "moduleName": "M3 · Part 2 Choices",
+      "title": "Part 2: Making Plans & Suggesting Times",
+      "focus": "Zullen we zaterdag..., ik kan om...",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "part_2_reacting_to_a_complaint_or_apologizing",
+      "level": "A2",
+      "moduleName": "M3 · Part 2 Choices",
+      "title": "Part 2: Reacting to a Complaint or Apologizing",
+      "focus": "Sorry dat..., ik zal het meteen oplossen",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "part_2_picture_story_visiting_the_doctor_pharmacy",
+      "level": "A2",
+      "moduleName": "M4 · Part 2 Stories",
+      "title": "Part 2 Picture Story: Visiting the Doctor / Pharmacy",
+      "focus": "Eerst... daarna... tot slot... sequence",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "part_2_picture_story_taking_the_train_buying_a_ticket",
+      "level": "A2",
+      "moduleName": "M4 · Part 2 Stories",
+      "title": "Part 2 Picture Story: Taking the Train & Buying a Ticket",
+      "focus": "Inchecken, wachten op het perron, uitstappen",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "part_2_picture_story_first_day_at_work_calling_sick",
+      "level": "A2",
+      "moduleName": "M4 · Part 2 Stories",
+      "title": "Part 2 Picture Story: First Day at Work / Calling Sick",
+      "focus": "Narrating workplace events in clear A2 Dutch",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "part_2_picture_story_grocery_shopping_cooking",
+      "level": "A2",
+      "moduleName": "M4 · Part 2 Stories",
+      "title": "Part 2 Picture Story: Grocery Shopping & Cooking",
+      "focus": "Boodschappen doen, betalen, samen koken",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "part_2_picture_story_moving_house_meeting_neighbors",
+      "level": "A2",
+      "moduleName": "M4 · Part 2 Stories",
+      "title": "Part 2 Picture Story: Moving House & Meeting Neighbors",
+      "focus": "Verhuizen, spullen uitpakken, kennismaken",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "duo_spreken_a2_timed_mock_1_10s_countdown",
+      "level": "A2",
+      "moduleName": "M5 · Timed Mocks",
+      "title": "DUO Spreken A2 Timed Mock #1 (10s Countdown)",
+      "focus": "Mixed Part 1 + Part 2 live speaking simulation",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "duo_spreken_a2_timed_mock_2_work_health",
+      "level": "A2",
+      "moduleName": "M5 · Timed Mocks",
+      "title": "DUO Spreken A2 Timed Mock #2 (Work & Health)",
+      "focus": "Mixed Part 1 + Part 2 live speaking simulation",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "duo_spreken_a2_timed_mock_3_choices_advice",
+      "level": "A2",
+      "moduleName": "M5 · Timed Mocks",
+      "title": "DUO Spreken A2 Timed Mock #3 (Choices & Advice)",
+      "focus": "Focused Part 2 comparison & advice simulation",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "duo_spreken_a2_timed_mock_4_picture_stories",
+      "level": "A2",
+      "moduleName": "M5 · Timed Mocks",
+      "title": "DUO Spreken A2 Timed Mock #4 (Picture Stories)",
+      "focus": "Focused 3-step picture sequence simulation",
+      "examMode": "spreken"
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "duo_spreken_a2_timed_mock_5_full_exam_warmup",
+      "level": "A2",
+      "moduleName": "M5 · Timed Mocks",
+      "title": "DUO Spreken A2 Timed Mock #5 (Full Exam Warmup)",
+      "focus": "Final confidence-building A2 speaking mock",
+      "examMode": "spreken"
+    }
+  ],
+  "examMode": "spreken"
+}

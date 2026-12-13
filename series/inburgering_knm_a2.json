@@ -1,0 +1,292 @@
+{
+  "seriesId": "inburgering_knm_a2",
+  "filePrefix": "InburgeringA2_KNM",
+  "title": "Inburgering A2 · KNM (Dutch Society — All 8 Modules)",
+  "template": "explainer",
+  "styleProfile": "fast_explainer",
+  "sourceLang": "en",
+  "sourceLanguageName": "English",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "dark",
+  "sfxProfile": "editorial",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "en-US-AvaMultilingualNeural",
+    "sourceLocale": "en-US",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "en",
+    "regions": [
+      "nl",
+      "us",
+      "gb"
+    ],
+    "seedQueries": [
+      "knm exam netherlands",
+      "knm practice test"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "knm exam netherlands",
+      "knm practice test"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#DutchExam",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "finding_work_in_nl_uwv_uitzendbureau_networking",
+      "level": "A2",
+      "moduleName": "M1 · Werk & Inkomen",
+      "title": "Finding Work in NL: UWV, Uitzendbureau & Networking",
+      "focus": "How Dutch job search, vacatures, and UWV work"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "dutch_work_contracts_probation_minimum_wage",
+      "level": "A2",
+      "moduleName": "M1 · Werk & Inkomen",
+      "title": "Dutch Work Contracts, Probation & Minimum Wage",
+      "focus": "Tijdelijk vs vast contract, proeftijd, vakantiegeld"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "taxes_belastingdienst_allowances_toeslagen",
+      "level": "A2",
+      "moduleName": "M1 · Werk & Inkomen",
+      "title": "Taxes, Belastingdienst & Allowances (Toeslagen)",
+      "focus": "Loonbelasting, zorgtoeslag, huurtoeslag, kinderopvangtoeslag"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "sick_leave_ziektewet_arbodienst_dismissal_rights",
+      "level": "A2",
+      "moduleName": "M1 · Werk & Inkomen",
+      "title": "Sick Leave (Ziektewet), Arbodienst & Dismissal Rights",
+      "focus": "Calling in sick, 2-year pay rule, WW-uitkering"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "dutch_directness_punctuality_afspraak_maken",
+      "level": "A2",
+      "moduleName": "M2 · Waarden & Normen",
+      "title": "Dutch Directness, Punctuality & 'Afspraak Maken'",
+      "focus": "Cultural norms in business, visits, and daily life"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "artikel_1_equality_freedom_anti_discrimination",
+      "level": "A2",
+      "moduleName": "M2 · Waarden & Normen",
+      "title": "Artikel 1: Equality, Freedom & Anti-Discrimination",
+      "focus": "Equal rights for men, women, religion, and LGBTQ+"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "dutch_birthdays_kringverjaardag_visiting_neighbors",
+      "level": "A2",
+      "moduleName": "M2 · Waarden & Normen",
+      "title": "Dutch Birthdays (Kringverjaardag), Visiting & Neighbors",
+      "focus": "Congratulating everyone, noise rules, neighborhood etiquette"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "privacy_tipping_volunteering_club_culture",
+      "level": "A2",
+      "moduleName": "M2 · Waarden & Normen",
+      "title": "Privacy, Tipping, Volunteering & Club Culture",
+      "focus": "Verenigingen, vrijwilligerswerk, privacy norms"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "social_housing_woningcorporatie_vs_private_rent",
+      "level": "A2",
+      "moduleName": "M3 · Wonen",
+      "title": "Social Housing (Woningcorporatie) vs Private Rent",
+      "focus": "WoningNet waitlists, huurcontract, huurcommissie"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "huurtoeslag_utilities_municipal_housing_taxes",
+      "level": "A2",
+      "moduleName": "M3 · Wonen",
+      "title": "Huurtoeslag, Utilities & Municipal Housing Taxes",
+      "focus": "Gas/water/licht, afvalstoffenheffing, waterschapsbelasting"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "waste_separation_recycling_statiegeld_rules",
+      "level": "A2",
+      "moduleName": "M3 · Wonen",
+      "title": "Waste Separation, Recycling & Statiegeld Rules",
+      "focus": "GFT, papier, glas, restafval, grofvuil"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "home_safety_dutch_insurance_wa_inboedel",
+      "level": "A2",
+      "moduleName": "M3 · Wonen",
+      "title": "Home Safety & Dutch Insurance (WA & Inboedel)",
+      "focus": "Aansprakelijkheidsverzekering, rookmelders, brandveiligheid"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "the_huisarts_gp_as_gatekeeper_referral_system",
+      "level": "A2",
+      "moduleName": "M4 · Gezondheidszorg",
+      "title": "The Huisarts (GP) as Gatekeeper & Referral System",
+      "focus": "Why you always call the huisarts first (verwijsbrief)"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "apotheek_huisartsenpost_vs_112_emergency_rules",
+      "level": "A2",
+      "moduleName": "M4 · Gezondheidszorg",
+      "title": "Apotheek, Huisartsenpost vs 112 Emergency Rules",
+      "focus": "When to call 112 vs huisartsenpost vs huisarts"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "mandatory_health_insurance_basisverzekering_eigen_risico",
+      "level": "A2",
+      "moduleName": "M4 · Gezondheidszorg",
+      "title": "Mandatory Health Insurance (Basisverzekering & Eigen Risico)",
+      "focus": "What basisverzekering covers, eigen risico, aanvullend"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "pregnancy_verloskundige_kraamzorg_consultatiebureau",
+      "level": "A2",
+      "moduleName": "M4 · Gezondheidszorg",
+      "title": "Pregnancy (Verloskundige), Kraamzorg & Consultatiebureau",
+      "focus": "Maternity care, vaccinations, mental health (GGZ)"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "dutch_provinces_randstad_water_management_deltawerken",
+      "level": "A2",
+      "moduleName": "M5 · Geschiedenis & Geografie",
+      "title": "Dutch Provinces, Randstad & Water Management (Deltawerken)",
+      "focus": "12 provinces, dikes, polders, Schiphol, Rotterdam port"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "willem_van_oranje_the_80_years_war_golden_age",
+      "level": "A2",
+      "moduleName": "M5 · Geschiedenis & Geografie",
+      "title": "Willem van Oranje, The 80 Years' War & Golden Age",
+      "focus": "Founding of the Netherlands, religious tolerance, trade"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "wwii_4_5_mei_decolonization_modern_eu",
+      "level": "A2",
+      "moduleName": "M5 · Geschiedenis & Geografie",
+      "title": "WWII (4 & 5 Mei), Decolonization & Modern EU",
+      "focus": "Dodenherdenking, Bevrijdingsdag, EU & NATO"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "gemeente_brp_passport_driving_license_marriage",
+      "level": "A2",
+      "moduleName": "M6 · Instanties",
+      "title": "Gemeente (BRP, Passport, Driving License & Marriage)",
+      "focus": "All municipal services and when to visit"
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "digid_mijnoverheid_berichtenbox_explained",
+      "level": "A2",
+      "moduleName": "M6 · Instanties",
+      "title": "DigiD, MijnOverheid & Berichtenbox Explained",
+      "focus": "Digital government identity and official digital mail"
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "ind_belastingdienst_uwv_duo_roles_compared",
+      "level": "A2",
+      "moduleName": "M6 · Instanties",
+      "title": "IND, Belastingdienst, UWV & DUO Roles Compared",
+      "focus": "Which Dutch agency handles visas, tax, benefits, and exams"
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "dutch_democracy_king_cabinet_tweede_kamer",
+      "level": "A2",
+      "moduleName": "M7 · Staatsinrichting",
+      "title": "Dutch Democracy: King, Cabinet & Tweede Kamer",
+      "focus": "Constitutional monarchy, coalition government, Prinsjesdag"
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "elections_voting_rights_political_parties_in_nl",
+      "level": "A2",
+      "moduleName": "M7 · Staatsinrichting",
+      "title": "Elections, Voting Rights & Political Parties in NL",
+      "focus": "Municipal vs national elections, who can vote"
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "rule_of_law_police_courts_juridisch_loket",
+      "level": "A2",
+      "moduleName": "M7 · Staatsinrichting",
+      "title": "Rule of Law, Police, Courts & Juridisch Loket",
+      "focus": "Trias Politica, reporting crimes, free legal advice"
+    },
+    {
+      "episodeNumber": 26,
+      "slug": "basisschool_leerplicht_compulsory_education_cito",
+      "level": "A2",
+      "moduleName": "M8 · Onderwijs & Opvoeding",
+      "title": "Basisschool, Leerplicht (Compulsory Education) & Cito",
+      "focus": "Ages 4-18 rules, school choice, parent involvement"
+    },
+    {
+      "episodeNumber": 27,
+      "slug": "secondary_higher_education_vmbo_havo_vwo_mbo_hbo_wo",
+      "level": "A2",
+      "moduleName": "M8 · Onderwijs & Opvoeding",
+      "title": "Secondary & Higher Education: VMBO, HAVO, VWO, MBO, HBO, WO",
+      "focus": "Understanding the Dutch multi-track education system"
+    },
+    {
+      "episodeNumber": 28,
+      "slug": "childcare_kinderopvang_kinderbijslag_duo_study_finance",
+      "level": "A2",
+      "moduleName": "M8 · Onderwijs & Opvoeding",
+      "title": "Childcare (Kinderopvang), Kinderbijslag & DUO Study Finance",
+      "focus": "Peuterspeelzaal, BSO, SVB kinderbijslag, studiefinanciering"
+    },
+    {
+      "episodeNumber": 29,
+      "slug": "knm_rapid_mock_review_1_modules_1_to_4",
+      "level": "A2",
+      "moduleName": "M9 · KNM Mocks",
+      "title": "KNM Rapid Mock Review #1 (Modules 1 to 4)",
+      "focus": "Work, Culture, Housing & Healthcare exam-style questions"
+    },
+    {
+      "episodeNumber": 30,
+      "slug": "knm_rapid_mock_review_2_modules_5_to_8",
+      "level": "A2",
+      "moduleName": "M9 · KNM Mocks",
+      "title": "KNM Rapid Mock Review #2 (Modules 5 to 8)",
+      "focus": "History, Agencies, Government & Education exam-style questions"
+    }
+  ]
+}

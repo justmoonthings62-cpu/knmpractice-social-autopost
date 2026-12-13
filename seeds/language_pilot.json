@@ -1,0 +1,96 @@
+{
+  "subtitle": "Master your first Dutch greetings and sounds with clear visual patterns.",
+  "thumbnailBadge": "A0 BEGINNER LESSON",
+  "thumbnailPreviewTarget": ["Goedemorgen!", "Ik spreek een beetje Nederlands."],
+  "introScript": "Welcome to Dutch From Zero! Today you will master essential everyday greetings and the key Dutch G sound in under five minutes.",
+  "outroScript": "Great work today! Replay the dialogue once more and practice saying Goedemorgen out loud tomorrow morning.",
+  "soundBridges": [
+    {
+      "sourceAnchor": "Soft throaty H / Spanish J",
+      "sourceExample": "loch / jamón",
+      "targetSound": "G / CH",
+      "bridgeTip": "Keep the sound gentle at the back of your throat rather than harsh.",
+      "exampleTarget": "Goedemorgen, graag!",
+      "exampleSource": "Good morning, gladly!",
+      "explainScript": "The Dutch G and C-H share one smooth throaty sound. Listen first slowly, then at natural speed."
+    }
+  ],
+  "phrases": [
+    {
+      "category": "GREETING",
+      "sourceText": "Good morning, I speak a little Dutch.",
+      "targetText": "Goedemorgen, ik spreek een beetje Nederlands.",
+      "literalGloss": "Good-morning, I speak a little Dutch.",
+      "grammarTip": "In Dutch, the verb spreek always sits in position two of a statement.",
+      "icon": "chat",
+      "introScript": "Here is your most useful starter sentence when meeting someone in the Netherlands.",
+      "blocks": [
+        { "target": "Goedemorgen,", "gloss": "Good morning", "role": "TIME", "focal": false },
+        { "target": "ik", "gloss": "I", "role": "SUBJECT", "focal": false },
+        { "target": "spreek", "gloss": "speak", "role": "VERB", "focal": true },
+        { "target": "een beetje", "gloss": "a little", "role": "MODE", "focal": false },
+        { "target": "Nederlands.", "gloss": "Dutch", "role": "OBJECT", "focal": true }
+      ]
+    },
+    {
+      "category": "POLITE REQUEST",
+      "sourceText": "Could you speak a bit slower, please?",
+      "targetText": "Kunt u iets langzamer spreken, alstublieft?",
+      "literalGloss": "Can you somewhat slower speak, please?",
+      "grammarTip": "Use 'u' for polite situations like shops, municipalities, or strangers.",
+      "icon": "sparkles",
+      "introScript": "When someone speaks too fast, this polite rescue phrase immediately slows them down.",
+      "blocks": [
+        { "target": "Kunt", "gloss": "Can", "role": "VERB", "focal": true },
+        { "target": "u", "gloss": "you (formal)", "role": "SUBJECT", "focal": false },
+        { "target": "iets langzamer", "gloss": "a bit slower", "role": "MODE", "focal": true },
+        { "target": "spreken?", "gloss": "speak", "role": "VERB", "focal": false }
+      ]
+    }
+  ],
+  "visualMaps": [
+    {
+      "eyebrow": "DAILY GREETING MAP",
+      "title": "Pick the Right Greeting by Time of Day",
+      "caption": "Dutch greetings shift cleanly at 12:00 and 18:00.",
+      "explainScript": "Use Goedemorgen until noon, Goedemiddag in the afternoon, and Goedenavond after six PM.",
+      "cards": [
+        { "badge": "06:00 – 12:00", "fromText": "Good morning", "toText": "Goedemorgen", "note": "Used until 12:00 noon" },
+        { "badge": "12:00 – 18:00", "fromText": "Good afternoon", "toText": "Goedemiddag", "note": "Standard in shops & work" },
+        { "badge": "18:00 – 00:00", "fromText": "Good evening", "toText": "Goedenavond", "note": "Polite evening greeting" }
+      ]
+    }
+  ],
+  "dialogueTitle": "At a Utrecht Coffee Bar",
+  "dialogueSetting": "Ordering your first morning coffee in Dutch",
+  "dialogue": [
+    {
+      "speaker": "Colette",
+      "roleLabel": "Barista",
+      "targetText": "Goedemorgen! Wat mag het zijn?",
+      "sourceText": "Good morning! What can I get you?",
+      "icon": "coffee"
+    },
+    {
+      "speaker": "Maarten",
+      "roleLabel": "Customer",
+      "targetText": "Goedemorgen! Ik wil graag een koffie, alstublieft.",
+      "sourceText": "Good morning! I would like a coffee, please.",
+      "icon": "coffee"
+    }
+  ],
+  "challenges": [
+    {
+      "promptSource": "How do you say: Good morning, I speak a little Dutch?",
+      "hint": "Start with Goedemorgen, ik spreek...",
+      "answerTarget": "Goedemorgen, ik spreek een beetje Nederlands."
+    }
+  ],
+  "culturalTip": {
+    "title": "Why 'Graag' Is Your Magic Word",
+    "body": "Adding 'graag' turns any basic request into warm, natural Dutch. Saying 'een koffie graag' sounds polite and effortless.",
+    "keyword": "graag",
+    "meaning": "gladly / please",
+    "tipScript": "One quick cultural tip: adding graag to your order makes your Dutch sound instantly polite and natural."
+  }
+}

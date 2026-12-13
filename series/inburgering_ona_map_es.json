@@ -1,0 +1,190 @@
+{
+  "seriesId": "inburgering_ona_map_es",
+  "filePrefix": "InburgeringA2_ONA_ES",
+  "title": "Inburgering A2 · ONA Portfolio, Eindgesprek & MAP/PVT (En Español)",
+  "template": "checklist_guide",
+  "styleProfile": "strict_checklist",
+  "sourceLang": "es",
+  "sourceLanguageName": "Spanish",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "marimba",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "es-MX-DaliaNeural",
+    "sourceLocale": "es-MX",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "es",
+    "regions": [
+      "es",
+      "nl",
+      "mx",
+      "co",
+      "ar"
+    ],
+    "seedQueries": [
+      "examen inburgering a2 en español",
+      "ona portfolio inburgering"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "ona portfolio inburgering",
+      "ona eindgesprek"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#NeerlandésA2",
+      "#VivirEnPaísesBajos",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "ona_vs_map_pvt_which_work_exam_do_you_need",
+      "level": "A2",
+      "moduleName": "M1 · ONA Overview",
+      "title": "ONA vs MAP & PVT: Which Work Exam Do You Need?",
+      "focus": "Wet inburgering 2013 (ONA) vs Wet inburgering 2021 (MAP+PVT)",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "ona_card_1_beroepenori_ntatie_choosing_3_jobs",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 1: Beroepenoriëntatie (Choosing 3 Jobs)",
+      "focus": "Selecting realistic Dutch professions for your portfolio",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "ona_card_2_realistisch_beroepsbeeld",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 2: Realistisch Beroepsbeeld",
+      "focus": "Researching tasks, hours, salary, and diploma requirements",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "ona_card_3_jouw_eigenschappen_strengths_skills",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 3: Jouw Eigenschappen (Strengths & Skills)",
+      "focus": "Matching your personal qualities to Dutch job demands",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "ona_card_4_beroepskansen_job_market_chances",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 4: Beroepskansen (Job Market Chances)",
+      "focus": "Analyzing demand on Werk.nl and regional opportunities",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "ona_card_5_beroepscompetenties_diploma_valuation",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 5: Beroepscompetenties & Diploma Valuation",
+      "focus": "IDW diploma evaluation and required Dutch certificates",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "ona_card_6_netwerk_opbouwen_dutch_networking",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 6: Netwerk Opbouwen (Dutch Networking)",
+      "focus": "LinkedIn, friends, community, and informational chats",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "ona_card_7_werk_vinden_reading_real_vacatures",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 7: Werk Vinden & Reading Real Vacatures",
+      "focus": "Selecting 2 real vacancies and matching requirements",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "ona_card_8_werkcultuur_in_nederland",
+      "level": "A2",
+      "moduleName": "M1 · Resultaatkaarten",
+      "title": "ONA Card 8: Werkcultuur in Nederland",
+      "focus": "Teamwork, hierarchy, direct feedback, and punctuality",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "writing_a_dutch_cv_sollicitatiebrief_for_ona",
+      "level": "A2",
+      "moduleName": "M1 · Portfolio Docs",
+      "title": "Writing a Dutch CV & Sollicitatiebrief for ONA",
+      "focus": "Standard Dutch CV layout and A2 cover letter checklist",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "how_the_40_minute_duo_ona_eindgesprek_works",
+      "level": "A2",
+      "moduleName": "M2 · Eindgesprek & MAP",
+      "title": "How the 40-Minute DUO ONA Eindgesprek Works",
+      "focus": "Format, grading criteria, and bringing your portfolio",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "top_15_ona_eindgesprek_questions_a2_model_answers",
+      "level": "A2",
+      "moduleName": "M2 · Eindgesprek & MAP",
+      "title": "Top 15 ONA Eindgesprek Questions + A2 Model Answers",
+      "focus": "Practicing clear, honest Dutch answers about your plan",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "5_mistakes_that_cause_ona_portfolio_rejections",
+      "level": "A2",
+      "moduleName": "M2 · Eindgesprek & MAP",
+      "title": "5 Mistakes That Cause ONA Portfolio Rejections",
+      "focus": "Incomplete cards, copy-paste text, unrealistic job match",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "map_module_arbeidsmarkt_en_participatie_explained",
+      "level": "A2",
+      "moduleName": "M2 · Eindgesprek & MAP",
+      "title": "MAP (Module Arbeidsmarkt en Participatie) Explained",
+      "focus": "40h training + 40h practical work experience via gemeente",
+      "deadline": "Before DUO ONA / MAP"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "pvt_participatieverklaringstraject_explained",
+      "level": "A2",
+      "moduleName": "M2 · Eindgesprek & MAP",
+      "title": "PVT (Participatieverklaringstraject) Explained",
+      "focus": "Core Dutch values workshop and signing the declaration",
+      "deadline": "Before DUO ONA / MAP"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "jmt-content-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Universal $0 Free-Tier Automated 1080p YouTube Video Factory — Language Courses, Checklist Guides & General Explainers",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "studio": "python3 studio/server.py",
+    "typecheck": "tsc --noEmit",
+    "bundle": "remotion bundle src/index.ts --out-dir .cache/bundle"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.240",
+    "@remotion/cli": "4.0.240",
+    "@remotion/renderer": "4.0.240",
+    "lucide-react": "^1.88.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.240",
+    "sherpa-onnx-darwin-arm64": "1.12.40",
+    "sherpa-onnx-node": "1.12.40"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.2"
+  }
+}

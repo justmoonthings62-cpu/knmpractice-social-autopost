@@ -1,0 +1,60 @@
+{
+  "seriesId": "general_explainer_demo",
+  "filePrefix": "Explainer",
+  "title": "Visual Explainers — Complex Topics Made Simple",
+  "template": "explainer",
+  "sourceLang": "en",
+  "sourceLanguageName": "English",
+  "theme": "dark",
+  "sfxProfile": "editorial",
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "en-US-AvaMultilingualNeural",
+    "sourceLocale": "en-US"
+  },
+  "seo": {
+    "hl": "en",
+    "regions": [
+      "us",
+      "nl",
+      "gb"
+    ],
+    "seedQueries": [
+      "explained simply",
+      "visual guide"
+    ],
+    "defaultTags": [
+      "visual explainer",
+      "how it works",
+      "educational video"
+    ],
+    "hashtags": [
+      "#VisualExplainer",
+      "#HowItWorks"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "how_ai_agents_work_visually",
+      "moduleName": "AI & Modern Tech",
+      "title": "How AI Agents Work: Tools, Memory & Planning Explained",
+      "focus": "Core loop of perception, reasoning, tool calling, and verification in modern AI agents"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "how_the_dutch_tax_30_percent_ruling_works",
+      "moduleName": "Expat Finance",
+      "title": "How the Dutch 30% Ruling Works (Simple Visual Breakdown)",
+      "focus": "Eligibility, salary thresholds, tax-free allowance calculation, and recent changes"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "how_compound_interest_builds_wealth",
+      "moduleName": "Personal Finance",
+      "title": "How Compound Interest Really Works (The Rule of 72)",
+      "focus": "Exponential growth, time horizon vs contribution size, and the Rule of 72"
+    }
+  ]
+}

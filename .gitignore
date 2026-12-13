@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+
+# Build, cache & generated media
+.cache/
+.cache/bundle
+node_modules/
+output/
+public/*/audio/
+public/*/sfx/
+public/*/diagrams/
+models/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store

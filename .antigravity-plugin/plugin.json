@@ -1,0 +1,16 @@
+{
+  "name": "jmt-content-generator",
+  "version": "2.0.0",
+  "description": "Commercial-safe ($0) automated 1080p video, interactive HTML study guide, and social share card generator with composable content-production skills.",
+  "license": "MIT",
+  "skills": [
+    ".agents/skills/content-brainstorming",
+    ".agents/skills/content-planning",
+    ".agents/skills/content-execution",
+    ".agents/skills/content-verification",
+    ".agents/skills/content-debugging"
+  ],
+  "rules": [
+    ".agents/rules/commercial_safe_free_only.md"
+  ]
+}

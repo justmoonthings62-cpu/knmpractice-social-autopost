@@ -1,0 +1,852 @@
+{
+  "seriesId": "spanish_dutch_a0",
+  "filePrefix": "Neerlandes",
+  "title": "Neerlandés Paso a Paso (A0 para Hispanohablantes)",
+  "template": "language_course",
+  "sourceLang": "es",
+  "sourceLanguageName": "Spanish",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "marimba",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Mateo"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "es-MX-DaliaNeural",
+    "sourceLocale": "es-MX",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "es",
+    "regions": [
+      "es",
+      "nl",
+      "mx",
+      "co",
+      "ar"
+    ],
+    "seedQueries": [
+      "aprender neerlandes desde cero",
+      "aprender holandes basico"
+    ],
+    "defaultTags": [
+      "aprender neerlandés",
+      "curso de holandés en español",
+      "vivir en países bajos",
+      "knmpractice"
+    ],
+    "hashtags": [
+      "#AprenderNeerlandés",
+      "#NeerlandésDesdeCero",
+      "#VivirEnPaísesBajos"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "sonidos_clave_puente_espanol_neerlandes",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Tus Primeros Sonidos en Neerlandés Usando el Español (G, H, V, W y UI)",
+      "focus": "usar la J española para la G neerlandesa, pronunciar siempre la H, contraste V vs W y diptongo UI"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "vocales_cortas_y_largas_neerlandes",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Vocales Cortas y Dobles en Neerlandés Sin Confusión (AA, EE, OO, UU, OE, IJ)",
+      "focus": "diferencia real entre man y maan, oe como u española, uu redondeada y el sonido ij/ei"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "saludos_reales_y_despedidas_holanda",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Cómo Saludar y Despedirse en Países Bajos Según la Hora del Día",
+      "focus": "goedemorgen, goedemiddag, goedenavond, hoi, dag, tot straks y tot ziens en contextos reales"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "presentarte_origen_y_profesion",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Cómo Presentarte en Neerlandés: Nombre, País, Ciudad y Trabajo",
+      "focus": "ik heet, ik kom uit Spanje/México/Colombia, ik woon in y ik werk als sin artículo"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "pedir_ayuda_y_hablar_despacio",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Frases Salvavidas: 'Hablo un Poco de Neerlandés, ¿Más Despacio por Favor?'",
+      "focus": "ik spreek een beetje Nederlands, kunt u langzamer spreken, wat betekent dat y nog een keer"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "cortesia_holandesa_alstublieft_graag",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Cortesía Esencial: Alstublieft, Alsjeblieft, Dankjewel y el Mágico 'Graag'",
+      "focus": "cuándo usar tú vs usted en tiendas, responder graag gedaan y pedir con ik wil graag"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "numeros_del_0_al_20_neerlandes",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Números del 0 al 20 en Neerlandés para Teléfonos, Códigos y Direcciones",
+      "focus": "contar de nul a twintig, decir códigos postales y números de casa con letra"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "numeros_invertidos_21_al_1000",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "El Secreto de los Números del 21 al 1.000 en Neerlandés (Unidad + 'en' + Decena)",
+      "focus": "lógica de eenentwintig, decir tu edad, precios y años sin trabarte"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "dias_meses_y_fechas_citas",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Días de la Semana, Meses y Cómo Decir Fechas para Tus Citas",
+      "focus": "maandag a zondag, meses del año, vandaag, morgen, overmorgen y fechas de nacimiento"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "la_hora_en_neerlandes_half_drie",
+      "level": "A0",
+      "moduleName": "Módulo 1 · Primeros Pasos",
+      "title": "Cómo Decir la Hora en Neerlandés (¡Por Qué 'Half Drie' Son las 2:30!)",
+      "focus": "hoe laat is het, kwart over, kwart voor y la lógica de media hora antes de la siguiente"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "pronombres_jij_je_y_formal_u",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "Pronombres Personales en Neerlandés: Ik, Jij/Je, U, Hij, Zij, Wij y Jullie",
+      "focus": "diferencia entre formas tónicas jij/wij/zij y formas suaves je/we/ze en el habla diaria"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "verbo_zijn_ser_y_estar",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "Un Solo Verbo para 'Ser' y 'Estar': Cómo Dominar 'Zijn' Desde Cero",
+      "focus": "ik ben, jij bent, u bent, hij is, wij zijn para identidad, ubicación y estados de ánimo"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "verbo_hebben_tener_hambre_prisa",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "El Verbo 'Hebben' (Tener): Objetos, Familia, Hambre, Sed y Tiempo",
+      "focus": "ik heb, jij hebt, hij heeft, wij hebben + expresiones útiles como ik heb honger y ik heb haast"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "regla_de_oro_verbo_posicion_dos",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "La Regla de Oro V2: Por Qué el Verbo Siempre Va en Segunda Posición",
+      "focus": "orden Sujeto-Verbo vs Tiempo-Verbo-Sujeto: Ik werk morgen vs Morgen werk ik"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "verbos_regulares_presente_stam_t",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "Cómo Conjugar Verbos Regulares en Presente (Wonen, Werken, Leren, Kopen)",
+      "focus": "encontrar la raíz del verbo, cuándo añadir -t y por qué 'werk jij?' pierde la -t"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "hacer_preguntas_si_o_no",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "Cómo Hacer Preguntas de Sí o No Invirtiendo Solo Dos Palabras",
+      "focus": "invertir verbo y sujeto sin auxiliares: Woon je hier?, Spreek je Spaans?, Heb je tijd?"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "palabras_interrogativas_wie_wat_waar",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "Las 7 Preguntas Clave: Wie, Wat, Waar, Wanneer, Waarom, Hoe y Welke",
+      "focus": "armar preguntas cortas para resolver dudas en tiendas, estaciones y oficinas"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "articulos_de_het_een_trucos",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "El Truco Práctico para 'De', 'Het' y 'Een' (Sin Memorizar Listas Infinitas)",
+      "focus": "plurales siempre con de, diminutivos -je siempre con het, personas con de y palabras top"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "negar_en_neerlandes_niet_vs_geen",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "Cuándo Usar 'Niet' y Cuándo Usar 'Geen' para Decir 'No' Correctamente",
+      "focus": "geen para sustantivos indeterminados (ik heb geen auto) vs niet para verbos y adjetivos"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "palabras_comodin_even_graag_ook",
+      "level": "A0",
+      "moduleName": "Módulo 2 · Base Gramatical",
+      "title": "5 Palabras Pequeñas que Te Hacen Sonar Natural: Even, Graag, Ook, Nog y Al",
+      "focus": "suavizar peticiones con mag ik even..., sumar ideas con ook y matizar tiempos con al/nog"
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "cita_gemeente_y_registro_bsn",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "En el Ayuntamiento (Gemeente): Inscripción, Empadronamiento y Número BSN",
+      "focus": "inschrijven, afspraak maken, paspoort, burgerservicenummer y preguntas del mostrador"
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "activar_digid_y_cartas_oficiales",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Vocabulario Esencial para DigiD, Correo Oficial y Formularios Básicos",
+      "focus": "brief, activeringscode, inloggen, formulier invullen, handtekening y datum"
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "buscar_piso_alquiler_huurwoning",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Buscar Alquiler en Países Bajos: Kamer, Appartement, Kale Huur e Inclusief",
+      "focus": "entender anuncios inmobiliarios: gestoffeerd, gemeubileerd, per direct, borg y huurprijs"
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "visitar_un_piso_y_hacer_preguntas",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "En una Visita de Piso (Bezichtiging): Qué Preguntar al Propietario o Agencia",
+      "focus": "hoeveel is de borg, zijn gas en licht inbegrepen, mag ik mij hier inschrijven"
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "partes_de_la_casa_y_habitaciones",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Partes de la Casa en Neerlandés: Woonkamer, Keuken, Badkamer, Zolder y Tuin",
+      "focus": "describir tu vivienda, plantas del edificio (begane grond, eerste verdieping) y llave"
+    },
+    {
+      "episodeNumber": 26,
+      "slug": "muebles_y_objetos_del_hogar",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Muebles y Electrodomésticos del Día a Día (Tafel, Bank, Koelkast, Wasmachine)",
+      "focus": "vocabulario útil para amueblar casa o comprar de segunda mano en Marktplaats"
+    },
+    {
+      "episodeNumber": 27,
+      "slug": "conocer_a_los_vecinos_buren",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Presentarte a Tus Vecinos (Buren): Charla Amable en la Puerta o Escalera",
+      "focus": "ik ben de nieuwe buurman/buurvrouw, leuk kennis te maken, pakketje aannemen"
+    },
+    {
+      "episodeNumber": 28,
+      "slug": "basura_reciclaje_y_statiegeld",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Basura, Contenedores y el Sistema de Depósito 'Statiegeld' en Botellas",
+      "focus": "restafval, papier, glas, groente- en tuinafval, afvalpas y máquina de envases"
+    },
+    {
+      "episodeNumber": 29,
+      "slug": "luz_gas_agua_y_fibra_internet",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Servicios de Casa: Energía, Agua, Calefacción (Verwarming) e Internet",
+      "focus": "meterstand, verwarming aanzetten, wifi werkt niet, monteur y factura mensual"
+    },
+    {
+      "episodeNumber": 30,
+      "slug": "reportar_averias_al_casero",
+      "level": "A0",
+      "moduleName": "Módulo 3 · Casa y Trámites",
+      "title": "Cómo Avisar de una Avería en Casa: Fuga de Agua, Llaves o Calefacción",
+      "focus": "er is een probleem, het is kapot, lekkage, verwarming doet het niet, kunt u helpen"
+    },
+    {
+      "episodeNumber": 31,
+      "slug": "supermercado_albert_heijn_y_jumbo",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "En el Supermercado (Albert Heijn y Jumbo): Cajas, Bonuskaart y Descuentos",
+      "focus": "mandje, winkelwagen, aanbieding, 1+1 gratis, zelfscan, heeft u een bonuskaart y bon"
+    },
+    {
+      "episodeNumber": 32,
+      "slug": "alimentos_basicos_desayuno_y_cena",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "Comida del Día a Día: Pan, Queso, Lácteos, Huevos y Cena Rápida",
+      "focus": "volkorenbrood, jong/oud kaas, melk, yoghurt, eieren, rijst, kip y groenten"
+    },
+    {
+      "episodeNumber": 33,
+      "slug": "frutas_y_verduras_en_el_markt",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "En el Mercado Semanal (Op de Markt): Pedir Fruta, Verdura y Peso",
+      "focus": "een kilo appels, een pond aardbeien, anders nog iets?, dat was het, vers y lekker"
+    },
+    {
+      "episodeNumber": 34,
+      "slug": "en_la_panaderia_bakkerij",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "En la Panadería (Bakkerij): Pedir Pan Cortado, Broodjes y Dulces",
+      "focus": "een heel brood, gesneden graag, twee croissants, krentenbol y om mee te nemen"
+    },
+    {
+      "episodeNumber": 35,
+      "slug": "pedir_cafe_te_y_terraza",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "Pedir en una Cafetería o Terraza: Koffie Verkeerd, Havermelk y Appeltaart",
+      "focus": "mogen wij hier zitten, een koffie met havermelk, met slagroom?, voor hier of meenemen"
+    },
+    {
+      "episodeNumber": 36,
+      "slug": "en_el_restaurante_reserva_y_cuenta",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "En el Restaurante: Reservar Mesa, Pedir el Menú y Pagar la Cuenta",
+      "focus": "een tafel voor twee, de menukaart, ik neem..., het smaakt heerlijk y mogen wij afrekenen"
+    },
+    {
+      "episodeNumber": 37,
+      "slug": "pagar_con_pinnen_contant_y_tikkie",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "Cómo Se Paga en Países Bajos: Pinnen, Contactloos, Efectivo y Qué Es un 'Tikkie'",
+      "focus": "kan ik pinnen, alleen pinnen, contant betalen, samen of apart y ik stuur je een Tikkie"
+    },
+    {
+      "episodeNumber": 38,
+      "slug": "alergias_vegetariano_e_ingredientes",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "Explicar Alergias y Dietas: Sin Gluten, Sin Lactosa, Vegetariano o Picante",
+      "focus": "ik ben allergisch voor noten, zit hier melk in?, vegetarisch, veganistisch y zonder suiker"
+    },
+    {
+      "episodeNumber": 39,
+      "slug": "comida_tipica_holandesa_snacks",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "Comida Típica Neerlandesa: Stroopwafel, Bitterballen, Stamppot y Haring",
+      "focus": "pedir snacks clásicos en un borrel o puesto callejero y entender qué lleva cada plato"
+    },
+    {
+      "episodeNumber": 40,
+      "slug": "comprar_ropa_tallas_y_devoluciones",
+      "level": "A0",
+      "moduleName": "Módulo 4 · Compras y Comida",
+      "title": "De Compras en Tiendas de Ropa: Tallas, Probador y Cómo Hacer una Devolución",
+      "focus": "ik kijk alleen even, mag ik dit passen, paskamer, welke maat y ruilen met de bon"
+    },
+    {
+      "episodeNumber": 41,
+      "slug": "tu_primera_bicicleta_fiets",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Todo Sobre Tu Primera Bici (Fiets): Candado, Luces y Piezas Básicas",
+      "focus": "stadsfiets, kettingslot, voorlicht, achterlicht, zadel, remmen y tweedehands fiets"
+    },
+    {
+      "episodeNumber": 42,
+      "slug": "en_el_taller_de_bicis_fietsenmaker",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "En el Taller de Bicis (Fietsenmaker): Rueda Pinchada, Frenos y Cuándo Está Lista",
+      "focus": "mijn band is lek, de ketting zit los, hoeveel gaat het kosten y wanneer is hij klaar"
+    },
+    {
+      "episodeNumber": 43,
+      "slug": "normas_y_frases_del_carril_bici",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Sobrevivir en el Carril Bici (Fietspad): Señales, Prioridad y Avisos Rápidos",
+      "focus": "fietspad, rechts voorrang, haaientanden, pas op, ik ga linksaf y fiets parkeren"
+    },
+    {
+      "episodeNumber": 44,
+      "slug": "ov_chipkaart_y_ovpay_transporte",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Transporte Público Sin Errores: OV-chipkaart, OVpay, Inchecken y Uitchecken",
+      "focus": "no olvidar hacer uitchecken al bajar, saldo cargar y viajar con tarjeta bancaria"
+    },
+    {
+      "episodeNumber": 45,
+      "slug": "viajar_en_tren_ns_spoor_y_andenes",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Viajar en Tren con NS: Intercity vs Sprinter, Vía (Spoor) y Destino Final",
+      "focus": "naar welk spoor, stopt deze trein in Utrecht?, enkele reis, retour y stiltecoupé"
+    },
+    {
+      "episodeNumber": 46,
+      "slug": "retrasos_transbordos_y_avisos_tren",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Entender los Avisos de Estación: Retraso (Vertraging), Cambio de Vía y Transbordo",
+      "focus": "vijf minuten vertraging, overstappen, rijdt niet wegens werkzaamheden y vervangend vervoer"
+    },
+    {
+      "episodeNumber": 47,
+      "slug": "autobus_tranvia_y_metro_paradas",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "En el Autobús, Tranvía y Metro: Paradas, Botón de Parada y Preguntar al Conductor",
+      "focus": "halte, gaat deze bus naar het centrum?, volgende halte, uitstappen y overstappen"
+    },
+    {
+      "episodeNumber": 48,
+      "slug": "pedir_y_entender_direcciones_calle",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Pedir Direcciones en la Calle: Izquierda, Derecha, Todo Recto y Cerca/Lejos",
+      "focus": "waar is..., ga rechtdoor, eerste straat links, bij het stoplicht rechts y op de hoek"
+    },
+    {
+      "episodeNumber": 49,
+      "slug": "en_el_aeropuerto_schiphol",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "En el Aeropuerto de Schiphol: Equipaje, Puerta de Embarque y Tren a la Ciudad",
+      "focus": "vertrek, aankomst, koffer inchecken, handbagage, gate, paspoortcontrole y trein onder Schiphol"
+    },
+    {
+      "episodeNumber": 50,
+      "slug": "gasolinera_parking_y_coche",
+      "level": "A0",
+      "moduleName": "Módulo 5 · Bici y Transporte",
+      "title": "Conducir y Aparcar en Países Bajos: Parkeren, Zona Azul y Gasolinera",
+      "focus": "betaald parkeren, parkeerautomaat, kenteken invoeren, tanken y rijbewijs"
+    },
+    {
+      "episodeNumber": 51,
+      "slug": "hablar_de_tu_trabajo_y_experiencia",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Hablar de Tu Profesión, Sector y Horario Laboral en Neerlandés Sencillo",
+      "focus": "wat voor werk doe je?, fulltime, parttime, ploegendienst, collega's y bedrijf"
+    },
+    {
+      "episodeNumber": 52,
+      "slug": "entrevista_de_trabajo_basica_a0",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Frases Clave para una Entrevista Básica: Motivación, Disponibilidad y Turnos",
+      "focus": "ik ben gemotiveerd, ik leer snel, ik ben beschikbaar vanaf maandag y hoeveel uur per week"
+    },
+    {
+      "episodeNumber": 53,
+      "slug": "primer_dia_en_el_trabajo_oficina",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Tu Primer Día de Trabajo: Presentaciones, Pausa del Café y Pedir Instrucciones",
+      "focus": "aangenaam, waar kan ik mijn jas hangen, kun je mij laten zien hoe dit werkt y pauze"
+    },
+    {
+      "episodeNumber": 54,
+      "slug": "trabajo_practico_logistica_horeca_tiendas",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Neerlandés Práctico para Hostelería, Almacén y Atención al Cliente",
+      "focus": "bestelling opnemen, magazijn, voorraad, veiligheidsschoenen, kassa y klant helpen"
+    },
+    {
+      "episodeNumber": 55,
+      "slug": "reuniones_y_agenda_laboral_afspraak",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Organizar Horarios y Reuniones: '¿Te Viene Bien el Martes a las Diez?'",
+      "focus": "schikt het dinsdag?, vergadering, verzetten naar donderdag, thuiswerken y op kantoor"
+    },
+    {
+      "episodeNumber": 56,
+      "slug": "avisar_enfermedad_o_pedir_dia_libre",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Cómo Avisar que Estás Enfermo (Ziekmelden) o Pedir Vacaciones en el Trabajo",
+      "focus": "ik voel me niet lekker, ik meld me vandaag ziek, ik wil graag een vrije dag aanvragen"
+    },
+    {
+      "episodeNumber": 57,
+      "slug": "mensajes_y_correos_cortos_trabajo",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Escribir Mensajes y Correos Breves en Neerlandés (Saludos y Cierres Naturales)",
+      "focus": "beste..., hoi..., bedankt voor je bericht, ik stuur het vandaag op y met vriendelijke groet"
+    },
+    {
+      "episodeNumber": 58,
+      "slug": "abrir_cuenta_bancaria_e_ideal",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Banco Holandés y Pagos Online: Cuenta Corriente, Tarjeta y Pagar con iDEAL",
+      "focus": "betaalrekening openen, spaarrekening, bankpas, pincode, overmaken y betalen met iDEAL"
+    },
+    {
+      "episodeNumber": 59,
+      "slug": "entender_tu_nomina_loonstrook",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Palabras Clave de Tu Nómina (Loonstrook): Bruto, Netto, Vakantiegeld y Horas",
+      "focus": "brutoloon, nettoloon, reiskostenvergoeding, vakantiegeld (8%) y urenregistratie"
+    },
+    {
+      "episodeNumber": 60,
+      "slug": "impuestos_basicos_y_toeslagen",
+      "level": "A0",
+      "moduleName": "Módulo 6 · Trabajo y Dinero",
+      "title": "Vocabulario Básico de Impuestos (Belastingdienst) y Ayudas (Zorgtoeslag / Huurtoeslag)",
+      "focus": "belastingaangifte, toeslagen, jaaropgave, inkomen y consultar tu portal con DigiD"
+    },
+    {
+      "episodeNumber": 61,
+      "slug": "registrarse_en_el_medico_huisarts",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Cómo funciona el Médico de Cabecera (Huisarts) y Cómo Inscribirte en Tu Barrio",
+      "focus": "nieuwe patiënt aannemen, inschrijfformulier, zorgpas y por qué todo pasa por el huisarts"
+    },
+    {
+      "episodeNumber": 62,
+      "slug": "llamar_para_pedir_cita_medica",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Llamar al Huisarts para Pedir Cita: Qué Te Pregunta el Asistente Médico",
+      "focus": "ik wil graag een afspraak maken, wat zijn de klachten?, hoe lang heeft u dit al?"
+    },
+    {
+      "episodeNumber": 63,
+      "slug": "partes_del_cuerpo_y_dolores",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Partes del Cuerpo y Cómo Explicar Dónde Te Duele (Hoofdpijn, Keelpijn, Rugpijn)",
+      "focus": "mijn rug doet pijn, ik heb last van mijn knie, koorts, hoesten y verkouden"
+    },
+    {
+      "episodeNumber": 64,
+      "slug": "en_la_consulta_y_el_paracetamol",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "En la Consulta Médica: Recetas, Reposo y la Famosa Frase del Paracetamol",
+      "focus": "even kijken, adem in en uit, rust nemen, paracetamol nemen y doorverwijzing specialist"
+    },
+    {
+      "episodeNumber": 65,
+      "slug": "en_la_farmacia_apotheek_drogist",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Diferencia Entre Apotheek y Drogist (Kruidvat/Etos): Recetas y Medicamentos",
+      "focus": "recept ophalen, tweemaal per dag, voor of na het eten, bijwerkingen y neusspray"
+    },
+    {
+      "episodeNumber": 66,
+      "slug": "en_el_dentista_tandarts",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "En el Dentista (Tandarts): Revisión Anual, Dolor de Muelas y Limpieza",
+      "focus": "controle, kiespijn, vulling, mondhygiënist, verdoving y verzekering voor tandarts"
+    },
+    {
+      "episodeNumber": 67,
+      "slug": "seguro_medico_obligatorio_zorgverzekering",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Entender el Seguro Médico (Zorgverzekering): Prima Mensual y 'Eigen Risico'",
+      "focus": "basisverzekering, aanvullende verzekering, eigen risico (franquicia anual) y zorgpas"
+    },
+    {
+      "episodeNumber": 68,
+      "slug": "urgencias_huisartsenpost_vs_112",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Qué Hacer en una Urgencia Médica de Noche o Fin de Semana (Huisartsenpost vs 112)",
+      "focus": "cuándo llamar primero al huisartsenpost, cuándo marcar 112, spoedeisende hulp y ambulance"
+    },
+    {
+      "episodeNumber": 69,
+      "slug": "gimnasio_piscina_y_deporte",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Apuntarte al Gimnasio (Sportschool) o Deportes: Abonnement, Kleedkamer y Clases",
+      "focus": "proefles, abonnement opzeggen, kluisje, groepsles, hardlopen, zwemmen y voetballen"
+    },
+    {
+      "episodeNumber": 70,
+      "slug": "emociones_cansancio_y_bienestar",
+      "level": "A0",
+      "moduleName": "Módulo 7 · Salud y Bienestar",
+      "title": "Expresar Cómo Te Sientes: Feliz, Cansado, Estresado o Con Ganas de Algo",
+      "focus": "ik ben blij, moe, druk, gestrest, ik heb zin in het weekend y rustig aan doen"
+    },
+    {
+      "episodeNumber": 71,
+      "slug": "hablar_del_clima_y_buienradar",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Hablar del Clima Como un Local: Lluvia, Viento en Contra y Mirar Buienradar",
+      "focus": "het regent, tegenwind op de fiets, het waait hard, lekker zonnetje y regenpak"
+    },
+    {
+      "episodeNumber": 72,
+      "slug": "rutina_de_manana_verbos_separables",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Tu Rutina de Mañana y el Truco de los Verbos Separables (Opstaan, Aankleden)",
+      "focus": "ik sta om zeven uur op, douchen, aankleden, ontbijten y de deur uitgaan"
+    },
+    {
+      "episodeNumber": 73,
+      "slug": "rutina_de_tarde_y_noche_en_casa",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Tu Tarde y Noche en Países Bajos: Cenar a las 18:00, Descansar y Dormir",
+      "focus": "boodschappen doen, eten koken om zes uur, afwassen, serie kijken y naar bed gaan"
+    },
+    {
+      "episodeNumber": 74,
+      "slug": "paquetes_postnl_dhl_y_punto_recogida",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Recibir y Enviar Paquetes (PostNL y DHL): Punto de Recogida y Código QR",
+      "focus": "pakketpunt, bezorgd bij de buren, niet-thuiscode, retour sturen y QR-code laten scannen"
+    },
+    {
+      "episodeNumber": 75,
+      "slug": "en_la_peluqueria_kapper",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "En la Peluquería o Barbería (Kapper): Cortar las Puntas, Lavar y Pedir Cita",
+      "focus": "alleen de puntjes knippen, korter aan de zijkant, wassen en drogen y baard bijwerken"
+    },
+    {
+      "episodeNumber": 76,
+      "slug": "biblioteca_taalcafe_y_cursos",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "En la Biblioteca (Bibliotheek) y el Taalcafé: Practicar Neerlandés Gratis",
+      "focus": "lid worden, boeken lenen, gratis taalcafé, oefenen met vrijwilligers y studieplek"
+    },
+    {
+      "episodeNumber": 77,
+      "slug": "mascotas_y_pasear_al_perro",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Tener Mascota en Países Bajos: Paseo, Veterinario (Dierenarts) y Normas",
+      "focus": "de hond uitlaten, dierenarts, inenting, mag ik hem aaien? y losloopgebied"
+    },
+    {
+      "episodeNumber": 78,
+      "slug": "cumpleanos_holandeses_gefeliciteerd",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Cumpleaños en Países Bajos: ¡Por Qué Se Felicita También a Toda la Familia!",
+      "focus": "gefeliciteerd met je verjaardag, gefeliciteerd met je zus!, kringverjaardag y gebakje"
+    },
+    {
+      "episodeNumber": 79,
+      "slug": "koningsdag_sinterklaas_y_fiestas",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "Fiestas y Tradiciones Neerlandesas: Koningsdag, Bevrijdingsdag y Sinterklaas",
+      "focus": "vrijmarkt, oranje kleding, pepernoten, gezellig feest y fijne feestdagen"
+    },
+    {
+      "episodeNumber": 80,
+      "slug": "agenda_holandesa_planear_con_semanas",
+      "level": "A0",
+      "moduleName": "Módulo 8 · Vida Cotidiana",
+      "title": "La Cultura de la Agenda en Holanda: Cómo Quedar con Amigos ('Zullen We Afspreken?')",
+      "focus": "even in mijn agenda kijken, wanneer kun jij?, borrelen op vrijdag y tot snel"
+    },
+    {
+      "episodeNumber": 81,
+      "slug": "verbos_modales_kunnen_moeten_willen_mogen",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Los 4 Superverbos Neerlandeses: Kunnen, Moeten, Willen y Mogen (+ Infinitivo Final)",
+      "focus": "poner el segundo verbo al final de la frase: Ik moet vandaag werken, Mag ik iets vragen?"
+    },
+    {
+      "episodeNumber": 82,
+      "slug": "hablar_del_futuro_con_gaan",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Cómo Hablar del Futuro Fácilmente con 'Gaan' (Exactamente Igual que 'Ir a...')",
+      "focus": "ik ga morgen studeren, wat ga je dit weekend doen?, wij gaan verhuizen"
+    },
+    {
+      "episodeNumber": 83,
+      "slug": "hablar_del_pasado_basico_perfectum",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Contar Qué Hiciste Hoy o Ayer: Primer Contacto Fácil con 'Hebben/Zijn + Ge-'",
+      "focus": "ik heb gewerkt, ik heb gegeten, ik ben naar Amsterdam gegaan sin complicarte"
+    },
+    {
+      "episodeNumber": 84,
+      "slug": "conectores_en_maar_want_dus",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Unir Frases Como un Adulto: En (Y), Maar (Pero), Of (O), Want (Porque) y Dus (Así Que)",
+      "focus": "enlazar dos ideas manteniendo el orden correcto del verbo sin bloquearte"
+    },
+    {
+      "episodeNumber": 85,
+      "slug": "dar_tu_opinion_ik_vind_ik_denk",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Cómo Dar Tu Opinión Sencilla: Ik Vind, Ik Denk y Me Parece Buena Idea",
+      "focus": "ik vind het mooi/duur/lekker, ik denk van wel, ik denk van niet, goed idee!"
+    },
+    {
+      "episodeNumber": 86,
+      "slug": "adjetivos_frecuentes_y_la_e_final",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Los 20 Adjetivos Más Útiles y Cuándo Llevan '-e' al Final (Een Mooi Huis vs Mooie Auto)",
+      "focus": "regla visual rápida: solo 'een + palabra het singular' va sin -e (een klein kind)"
+    },
+    {
+      "episodeNumber": 87,
+      "slug": "preposiciones_de_lugar_in_op_bij_naar",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Preposiciones Clave sin Traducir Literal: Op Kantoor, Bij de Dokter, Naar Huis",
+      "focus": "diferencia entre in, op, bij, naar, uit y met en las frases más repetidas del día"
+    },
+    {
+      "episodeNumber": 88,
+      "slug": "falsos_amigos_y_trampas_espanol_neerlandes",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "15 Trampas y Curiosidades Entre Español y Neerlandés (Bellen, Slim, Winkel, Hoor)",
+      "focus": "evitar confusiones típicas y aprovechar préstamos fáciles como kantoor, station y informatie"
+    },
+    {
+      "episodeNumber": 89,
+      "slug": "muletillas_reales_hoor_nou_toch_gewoon",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Qué Significan 'Hoor', 'Nou', 'Toch', 'Gewoon' y 'Eigenlijk' Cuando Te Hablan",
+      "focus": "entender los matizadores que escuchas cada minuto en la calle: Ja hoor!, Gewoon doen"
+    },
+    {
+      "episodeNumber": 90,
+      "slug": "hablar_por_telefono_y_mensajes_whatsapp",
+      "level": "A0+",
+      "moduleName": "Módulo 9 · Fluidez Básica",
+      "title": "Hablar por Teléfono y Responder WhatsApps en Neerlandés sin Miedo",
+      "focus": "met Mateo!, bel je later terug, de verbinding is slecht, app me even y duimpje omhoog"
+    },
+    {
+      "episodeNumber": 91,
+      "slug": "familia_pareja_y_estado_civil",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Hablar de Tu Familia, Pareja e Hijos en Conversaciones y Trámites",
+      "focus": "partner, getrouwd, samenwonen, kinderen, ouders, schoonfamilie y huisdier"
+    },
+    {
+      "episodeNumber": 92,
+      "slug": "escuela_basisschool_y_guarderia",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Vocabulario de Guardería (Kinderopvang) y Colegio (Basisschool) para Familias",
+      "focus": "groep 1 tot 8, juf, meester, ouderavond, ziekmelden op school y schoolvakantie"
+    },
+    {
+      "episodeNumber": 93,
+      "slug": "describir_personas_y_lugares",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Describir Personas, Barrios y Ciudades de Países Bajos con Fluidez",
+      "focus": "gezellig, rustig, druk, vriendelijk, groen, vlakbij het station y in het centrum"
+    },
+    {
+      "episodeNumber": 94,
+      "slug": "contar_tu_fin_de_semana_en_el_lunes",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "La Conversación de Cada Lunes: 'Hoe Was Je Weekend?' y Cómo Responder Bien",
+      "focus": "hoe was je weekend?, ik ben naar het strand geweest, rustig weekend gehad, en jij?"
+    },
+    {
+      "episodeNumber": 95,
+      "slug": "resolver_malentendidos_y_aclarar",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Cómo Resolver Malentendidos con Calma cuando No Entiendes una Palabra",
+      "focus": "ik bedoel..., begrijp ik het goed dat...?, kunt u het opschrijven?, geen probleem"
+    },
+    {
+      "episodeNumber": 96,
+      "slug": "atencion_al_cliente_y_reclamaciones",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Llamar a Atención al Cliente (Klantenservice): Facturas, Pedidos y Garantía",
+      "focus": "bestelnummer, er klopt iets niet op de factuur, garantie, terugbetaling y oplossing"
+    },
+    {
+      "episodeNumber": 97,
+      "slug": "palabras_clave_sociedad_holandesa_knm",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "25 Conceptos Clave de la Sociedad Neerlandesa (Polderen, Afspraak, DUO, Waterschap)",
+      "focus": "entender las instituciones y costumbres esenciales para vivir e integrarte en NL"
+    },
+    {
+      "episodeNumber": 98,
+      "slug": "simulacro_presentacion_oral_completa",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Práctica Guiada: Tu Presentación Personal de 1 Minuto en Neerlandés de Principio a Fin",
+      "focus": "unir saludo, origen, ciudad, profesión, familia, gustos y por qué aprendes neerlandés"
+    },
+    {
+      "episodeNumber": 99,
+      "slug": "simulacro_5_situaciones_de_supervivencia",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Entrenamiento en 5 Escenarios Reales: Café, Tren, Ayuntamiento, Médico y Trabajo",
+      "focus": "diálogos encadenados de práctica rápida para ganar reflejos reales en la calle"
+    },
+    {
+      "episodeNumber": 100,
+      "slug": "repaso_maestro_100_frases_esenciales",
+      "level": "A0+",
+      "moduleName": "Módulo 10 · Rumbo a A1",
+      "title": "Gran Repaso Maestro A0: Las Frases Esenciales que Ya Dominas para Vivir en Países Bajos",
+      "focus": "síntesis celebratoria de pronunciación, estructura V2, trámites, compras, salud y reto final"
+    }
+  ]
+}

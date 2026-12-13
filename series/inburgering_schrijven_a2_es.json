@@ -1,0 +1,236 @@
+{
+  "seriesId": "inburgering_schrijven_a2_es",
+  "filePrefix": "InburgeringA2_Schrijven_ES",
+  "title": "Inburgering A2 · Schrijven (Writing Exam) (En Español)",
+  "template": "exam_drill",
+  "styleProfile": "no_slop_concise",
+  "sourceLang": "es",
+  "sourceLanguageName": "Spanish",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "marimba",
+  "dialogueSpeakers": [
+    "Fenna",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "es-MX-DaliaNeural",
+    "sourceLocale": "es-MX",
+    "targetFemale": "nl-NL-FennaNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "es",
+    "regions": [
+      "es",
+      "nl",
+      "mx",
+      "co",
+      "ar"
+    ],
+    "seedQueries": [
+      "examen inburgering a2 en español",
+      "schrijven a2 inburgering"
+    ],
+    "defaultTags": [
+      "inburgering a2",
+      "duo exam netherlands",
+      "knmpractice",
+      "schrijven a2 inburgering",
+      "dutch writing exam a2"
+    ],
+    "hashtags": [
+      "#InburgeringA2",
+      "#NeerlandésA2",
+      "#VivirEnPaísesBajos",
+      "#KNMPractice"
+    ],
+    "includeTrendsRss": false
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "how_duo_grades_schrijven_a2_pass_criteria_40m_plan",
+      "level": "A2",
+      "moduleName": "M1 · Forms & Rubric",
+      "title": "How DUO Grades Schrijven A2 (Pass Criteria & 40m Plan)",
+      "focus": "Content completeness, V2 word order, punctuation",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "filling_out_club_library_registration_forms",
+      "level": "A2",
+      "moduleName": "M1 · Forms & Rubric",
+      "title": "Filling Out Club & Library Registration Forms",
+      "focus": "naam, geboortedatum, postcode, woonplaats, keuze",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "filling_out_a_repair_or_complaint_form",
+      "level": "A2",
+      "moduleName": "M1 · Forms & Rubric",
+      "title": "Filling Out a Repair or Complaint Form",
+      "focus": "wat is kapot, sinds wanneer, voorkeurstijd",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "filling_out_a_course_or_childcare_enrollment_form",
+      "level": "A2",
+      "moduleName": "M1 · Forms & Rubric",
+      "title": "Filling Out a Course or Childcare Enrollment Form",
+      "focus": "dagen, niveau, opmerkingen, handtekening",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "filling_out_doctor_insurance_change_forms",
+      "level": "A2",
+      "moduleName": "M1 · Forms & Rubric",
+      "title": "Filling Out Doctor & Insurance Change Forms",
+      "focus": "adreswijziging, huisarts, polisnummer, reden",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "writing_a_sick_leave_email_to_your_manager",
+      "level": "A2",
+      "moduleName": "M2 · Work & School Emails",
+      "title": "Writing a Sick-Leave Email to Your Manager",
+      "focus": "greeting, why sick, expected return, sign-off",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "emailing_to_request_a_day_off_vrij_vragen",
+      "level": "A2",
+      "moduleName": "M2 · Work & School Emails",
+      "title": "Emailing to Request a Day Off (Vrij Vragen)",
+      "focus": "date, reason, offering to swap shifts",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "emailing_your_child_s_teacher_absence_meeting",
+      "level": "A2",
+      "moduleName": "M2 · Work & School Emails",
+      "title": "Emailing Your Child's Teacher (Absence / Meeting)",
+      "focus": "child's name, reason, asking for new time",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "writing_a_short_part_time_job_application_email",
+      "level": "A2",
+      "moduleName": "M2 · Work & School Emails",
+      "title": "Writing a Short Part-Time Job Application Email",
+      "focus": "which job, experience, availability, contact",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "rescheduling_an_appointment_or_meeting_by_email",
+      "level": "A2",
+      "moduleName": "M2 · Work & School Emails",
+      "title": "Rescheduling an Appointment or Meeting by Email",
+      "focus": "canceling old time, proposing 2 new times",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "reporting_a_broken_heater_or_leak_to_your_landlord",
+      "level": "A2",
+      "moduleName": "M3 · Home & Services",
+      "title": "Reporting a Broken Heater or Leak to Your Landlord",
+      "focus": "problem, since when, when mechanic can visit",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "canceling_a_gym_or_magazine_subscription_opzeggen",
+      "level": "A2",
+      "moduleName": "M3 · Home & Services",
+      "title": "Canceling a Gym or Magazine Subscription (Opzeggen)",
+      "focus": "member number, end date, asking confirmation",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "replying_to_a_marktplaats_seller_buying_pickup",
+      "level": "A2",
+      "moduleName": "M3 · Home & Services",
+      "title": "Replying to a Marktplaats Seller (Buying / Pickup)",
+      "focus": "asking price/condition, pickup day and time",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "requesting_information_about_a_dutch_course",
+      "level": "A2",
+      "moduleName": "M3 · Home & Services",
+      "title": "Requesting Information About a Dutch Course",
+      "focus": "asking start date, cost, days and level",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "inviting_neighbors_or_friends_to_a_birthday_dinner",
+      "level": "A2",
+      "moduleName": "M3 · Home & Services",
+      "title": "Inviting Neighbors or Friends to a Birthday/Dinner",
+      "focus": "date, time, address, asking what to bring",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "writing_short_notes_for_a_colleague_or_babysitter",
+      "level": "A2",
+      "moduleName": "M4 · Notes & Full Mocks",
+      "title": "Writing Short Notes for a Colleague or Babysitter",
+      "focus": "clear instructions, phone number, times",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "writing_apology_thank_you_messages",
+      "level": "A2",
+      "moduleName": "M4 · Notes & Full Mocks",
+      "title": "Writing Apology & Thank-You Messages",
+      "focus": "sorry for delay/noise, proposing solution",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "full_4_task_duo_schrijven_a2_mock_1",
+      "level": "A2",
+      "moduleName": "M4 · Notes & Full Mocks",
+      "title": "Full 4-Task DUO Schrijven A2 Mock #1",
+      "focus": "Form + Work Email + Home Email + Short Note",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "full_4_task_duo_schrijven_a2_mock_2",
+      "level": "A2",
+      "moduleName": "M4 · Notes & Full Mocks",
+      "title": "Full 4-Task DUO Schrijven A2 Mock #2",
+      "focus": "Form + School Email + Cancel Email + Invitation",
+      "examMode": "schrijven"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "full_4_task_duo_schrijven_a2_mock_3",
+      "level": "A2",
+      "moduleName": "M4 · Notes & Full Mocks",
+      "title": "Full 4-Task DUO Schrijven A2 Mock #3",
+      "focus": "Form + Complaint + Job Email + Apology Note",
+      "examMode": "schrijven"
+    }
+  ],
+  "examMode": "schrijven"
+}

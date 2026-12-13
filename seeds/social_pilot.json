@@ -1,0 +1,83 @@
+{
+  "subtitle": "5 essential Dutch supermarket words you will hear on your very first Albert Heijn visit.",
+  "slides": [
+    {
+      "kind": "cover",
+      "badge": "DUTCH SURVIVAL GUIDE",
+      "headline": "5 Dutch Words You Need at Albert Heijn",
+      "subheadline": "Survive the checkout line without switching to English.",
+      "body": "",
+      "highlightBox": "Save this before your next grocery run!",
+      "footerCta": "Swipe for Word #1 →",
+      "icon": "sparkles",
+      "altText": "Cover slide: 5 Dutch Words You Need at Albert Heijn"
+    },
+    {
+      "kind": "point",
+      "badge": "WORD 01 · AT CHECKOUT",
+      "headline": "Bonuskaart",
+      "subheadline": "Loyalty discount card",
+      "body": "Cashiers almost always ask: 'Heeft u een Bonuskaart?' Scan it to unlock weekly 1+1 deals.",
+      "highlightBox": "Say: 'Ja, alsjeblieft!' (Yes, here you go!)",
+      "footerCta": "Swipe →",
+      "icon": "coins",
+      "altText": "Slide 2: Bonuskaart means loyalty discount card at Albert Heijn"
+    },
+    {
+      "kind": "point",
+      "badge": "WORD 02 · PAYMENT",
+      "headline": "Pinnen",
+      "subheadline": "To pay by debit card",
+      "body": "Many Dutch shops are card-only ('Alleen pinnen'). Tap your debit card or phone.",
+      "highlightBox": "Say: 'Ik wil graag pinnen.'",
+      "footerCta": "Swipe →",
+      "icon": "coins",
+      "altText": "Slide 3: Pinnen means paying by debit card in the Netherlands"
+    },
+    {
+      "kind": "point",
+      "badge": "WORD 03 · RECEIPT",
+      "headline": "Bonnetje",
+      "subheadline": "Receipt (diminutive of bon)",
+      "body": "At self-checkout (zelfscan), you often need the barcode on your bonnetje to open the exit gate.",
+      "highlightBox": "Say: 'Mag ik het bonnetje?'",
+      "footerCta": "Swipe →",
+      "icon": "check",
+      "altText": "Slide 4: Bonnetje means receipt, needed to exit self-checkout"
+    },
+    {
+      "kind": "point",
+      "badge": "WORD 04 · BAGS",
+      "headline": "Tasje",
+      "subheadline": "Shopping bag",
+      "body": "Plastic and paper bags cost extra in the Netherlands, so cashiers will ask if you need one.",
+      "highlightBox": "Say: 'Nee bedankt, ik heb een tas.'",
+      "footerCta": "Swipe →",
+      "icon": "coffee",
+      "altText": "Slide 5: Tasje means shopping bag"
+    },
+    {
+      "kind": "quiz",
+      "badge": "COMMENT A, B, OR C!",
+      "headline": "What does 'Alleen pinnen' mean at a Dutch register?",
+      "subheadline": "",
+      "body": "",
+      "highlightBox": "Drop your answer in the comments!",
+      "footerCta": "Swipe for CTA →",
+      "icon": "chat",
+      "options": ["Card payment only", "Cash payment only", "Self-checkout closed"],
+      "altText": "Quiz slide: What does Alleen pinnen mean? A Card only, B Cash only, C Self-checkout closed"
+    },
+    {
+      "kind": "cta",
+      "badge": "SAVE & PRACTICE",
+      "headline": "Ready for 100 Free A0 Dutch Lessons?",
+      "subheadline": "",
+      "body": "Save this post for your next grocery run and share it with a friend who just moved to the Netherlands.",
+      "highlightBox": "Free lessons & KNM guides at knmpractice.nl",
+      "footerCta": "Save & Share ★",
+      "icon": "check",
+      "altText": "Closing CTA slide: Save this guide and visit knmpractice.nl"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+name: Auto-Post to Instagram & Facebook
+
+on:
+  schedule:
+    # Runs daily at 08:00 UTC (09:00 CET / 10:00 CEST — Amsterdam morning commute)
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run only (validate queue & payloads without posting live)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  publish-social:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Publish next due post to Instagram & Facebook
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          PUBLIC_MEDIA_BASE_URL: ${{ secrets.PUBLIC_MEDIA_BASE_URL }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 -m engine.auto_post --publish-next --dry-run
+          else
+            python3 -m engine.auto_post --publish-next
+          fi
+
+      - name: Commit updated social_queue.json
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet social_queue.json; then
+            git add social_queue.json
+            git commit -m "chore(social): mark published post in social_queue.json"
+            git push
+          fi

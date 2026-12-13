@@ -1,0 +1,40 @@
+{
+  "seriesId": "social_knm_dutch_cheatsheets",
+  "filePrefix": "IG_FB_KNM",
+  "title": "KNM & Dutch A2 Cheat Sheets",
+  "template": "social_single",
+  "styleProfile": "fast_explainer",
+  "sourceLang": "en",
+  "sourceLanguageName": "English",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "websiteUrl": "https://knmpractice.nl",
+  "seo": {
+    "hl": "en",
+    "regions": ["nl", "us", "gb"],
+    "hashtags": ["#InburgeringA2", "#KNMExam", "#LearnDutch", "#ExpatsInNetherlands", "#KNMPractice"]
+  },
+  "episodes": [
+    { "episodeNumber": 1, "slug": "knm_healthcare_cheat_sheet", "cardKind": "cheatsheet", "theme": "light", "title": "Dutch Healthcare Cheat Sheet (KNM)", "focus": "112 vs Huisarts vs Huisartsenpost vs Apotheek vs Eigen Risico" },
+    { "episodeNumber": 2, "slug": "did_you_know_half_drie_time", "cardKind": "didyouknow", "theme": "dark", "title": "Why 'Half Drie' Means 2:30 in Dutch", "focus": "Dutch clock logic: half + next hour, common A2 Luisteren trap" },
+    { "episodeNumber": 3, "slug": "want_vs_omdat_cheat_sheet", "cardKind": "cheatsheet", "theme": "light", "title": "Want vs Omdat — A2 Word Order Cheat Sheet", "focus": "5 everyday connectors and where the verb goes in A2 Dutch" },
+    { "episodeNumber": 4, "slug": "did_you_know_huisarts_gatekeeper", "cardKind": "didyouknow", "theme": "light", "title": "Did You Know? You Can't Walk Into a Specialist", "focus": "KNM Module 4: Huisarts gatekeeper & verwijsbrief rule" },
+    { "episodeNumber": 5, "slug": "dutch_waste_bins_cheat_sheet", "cardKind": "cheatsheet", "theme": "dark", "title": "Dutch Recycling & Waste Bins Cheat Sheet", "focus": "GFT, Papier, Glas, PMD, Restafval for KNM Wonen" },
+    { "episodeNumber": 6, "slug": "did_you_know_graag_magic_word", "cardKind": "didyouknow", "theme": "light", "title": "The 1 Dutch Word That Makes You Sound Native", "focus": "Using 'graag' for polite requests in shops and Spreken A2" },
+    { "episodeNumber": 7, "slug": "duo_lezen_trap_words_cheat_sheet", "cardKind": "cheatsheet", "theme": "dark", "title": "5 DUO Lezen A2 Trap Words to Watch For", "focus": "alleen, behalve, niet meer, vanaf, tot en met" },
+    { "episodeNumber": 8, "slug": "did_you_know_kringverjaardag", "cardKind": "didyouknow", "theme": "light", "title": "Did You Know? Dutch Circle Birthdays (KNM)", "focus": "Why Dutch people congratulate everyone in the circle, not just the birthday person" },
+    { "episodeNumber": 9, "slug": "dutch_agencies_cheat_sheet", "cardKind": "cheatsheet", "theme": "light", "title": "5 Dutch Agencies Every Expat Must Know (KNM)", "focus": "Gemeente, IND, Belastingdienst, UWV, DUO" },
+    { "episodeNumber": 10, "slug": "did_you_know_niet_vs_geen", "cardKind": "didyouknow", "theme": "dark", "title": "Niet vs Geen — Stop Mixing Them Up!", "focus": "Simple A2 rule: geen before indefinite nouns, niet for everything else" },
+    { "episodeNumber": 11, "slug": "dutch_education_cheat_sheet", "cardKind": "cheatsheet", "theme": "light", "title": "Dutch School System Cheat Sheet (KNM)", "focus": "Basisschool, VMBO, HAVO, VWO, MBO/HBO/WO" },
+    { "episodeNumber": 12, "slug": "did_you_know_brp_5_days", "cardKind": "didyouknow", "theme": "light", "title": "Did You Know? The 5-Day Gemeente Rule", "focus": "Mandatory BRP registration within 5 days of arriving if staying > 4 months" },
+    { "episodeNumber": 13, "slug": "schrijven_a2_email_cheat_sheet", "cardKind": "cheatsheet", "theme": "dark", "title": "DUO Schrijven A2 Email Phrases Cheat Sheet", "focus": "Beste..., Ik schrijf u omdat..., Kunt u..., Met vriendelijke groet" },
+    { "episodeNumber": 14, "slug": "did_you_know_artikel_1", "cardKind": "didyouknow", "theme": "light", "title": "Did You Know? Artikel 1 of the Dutch Constitution", "focus": "Equal treatment & anti-discrimination — #1 tested KNM value" },
+    { "episodeNumber": 15, "slug": "supermarket_dutch_cheat_sheet", "cardKind": "cheatsheet", "theme": "light", "title": "Albert Heijn & Jumbo Words Cheat Sheet", "focus": "Bonuskaart, pinnen, bonnetje, aanbieding, statiegeld" },
+    { "episodeNumber": 16, "slug": "did_you_know_tikkie_culture", "cardKind": "didyouknow", "theme": "dark", "title": "Did You Know? Why Dutch Friends Send a Tikkie", "focus": "Splitting the bill evenly is normal and polite in Dutch culture" },
+    { "episodeNumber": 17, "slug": "spreken_a2_connectors_cheat_sheet", "cardKind": "cheatsheet", "theme": "light", "title": "5 Connectors to Pass DUO Spreken A2", "focus": "eerst, daarna, omdat, maar, tot slot" },
+    { "episodeNumber": 18, "slug": "did_you_know_4_and_5_mei", "cardKind": "didyouknow", "theme": "light", "title": "Did You Know? 4 Mei vs 5 Mei in NL (KNM)", "focus": "Dodenherdenking (2 min silence at 20:00) vs Bevrijdingsdag" },
+    { "episodeNumber": 19, "slug": "dutch_toeslagen_cheat_sheet", "cardKind": "cheatsheet", "theme": "dark", "title": "Dutch Allowances (Toeslagen) Cheat Sheet", "focus": "Zorgtoeslag, Huurtoeslag, Kinderopvangtoeslag, Kindgebonden budget" },
+    { "episodeNumber": 20, "slug": "did_you_know_ov_uitchecken", "cardKind": "didyouknow", "theme": "light", "title": "Did You Know? Always Uitchecken on Dutch Trains!", "focus": "Forgetting to check out with OVpay/OV-chipkaart costs €20 boarding fee" }
+  ]
+}

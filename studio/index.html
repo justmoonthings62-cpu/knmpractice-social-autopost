@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JMT Content Generator — Local Studio</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0F172A; color: #F8FAFC; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 24px 64px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1.5px solid rgba(255,255,255,0.12); padding-bottom: 18px; }
+  h1 { margin: 0; font-size: 28px; }
+  .muted { color: #94A3B8; font-size: 14px; }
+  .btn { cursor: pointer; background: #38BDF8; color: #0F172A; border: none; border-radius: 10px; padding: 9px 16px; font-weight: 800; font-size: 13px; }
+  .btn.sec { background: #1E293B; color: #E2E8F0; border: 1px solid rgba(255,255,255,0.16); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-top: 22px; }
+  .card { background: #1E293B; border: 1.5px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+  .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; background: rgba(56,189,248,0.16); color: #38BDF8; margin-right: 6px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .jobs { margin-top: 28px; background: #1E293B; border-radius: 16px; padding: 18px; border: 1.5px solid rgba(255,255,255,0.12); }
+  pre { background: #090E1A; padding: 12px; border-radius: 10px; overflow-x: auto; font-size: 12px; color: #CBD5E1; max-height: 180px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>🎬 JMT Content Generator — Local Studio</h1>
+      <div class="muted" id="summary">Loading catalog...</div>
+    </div>
+    <div class="row">
+      <button class="btn" onclick="exportCalendar()">📅 Export 30-Day Social Calendar CSV</button>
+      <button class="btn sec" onclick="refresh()">↻ Refresh</button>
+    </div>
+  </header>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="jobs">
+    <h2 style="margin-top:0;font-size:18px;">Recent Background Jobs</h2>
+    <div id="jobs-list" class="muted">No jobs triggered yet.</div>
+  </div>
+</div>
+<script>
+async function refresh() {
+  const res = await fetch('/api/catalog');
+  const data = await res.json();
+  const totalEps = data.series.reduce((s, x) => s + x.episodeCount, 0);
+  document.getElementById('summary').textContent = `${data.series.length} series · ${totalEps} episodes · 100% $0 Commercial-Safe`;
+  document.getElementById('grid').innerHTML = data.series.map(s => `
+    <div class="card">
+      <div><span class="pill">${s.template}</span><span class="pill">${s.sourceLang.toUpperCase()}</span><span class="pill">${s.episodeCount} EPS</span></div>
+      <div style="font-size:17px;font-weight:800;">${s.title}</div>
+      <div class="muted">MP4: ${s.rendered.mp4} · HTML: ${s.rendered.html} · IG/FB: ${s.rendered.social} · 9:16 Shorts: ${s.rendered.shorts}</div>
+      <div class="row">
+        <button class="btn" onclick="runJob('${s.seriesId}', 1, 'social')">📸 IG/FB EP1</button>
+        <button class="btn sec" onclick="runJob('${s.seriesId}', 1, 'short')">📱 9:16 EP1</button>
+        <button class="btn sec" onclick="exportBundle('${s.seriesId}')">📦 Study ZIP</button>
+      </div>
+    </div>
+  `).join('');
+
+  const jobs = data.jobs || [];
+  document.getElementById('jobs-list').innerHTML = jobs.length ? jobs.reverse().map(j => `
+    <div style="margin-bottom:12px;">
+      <strong>${j.seriesId} EP${j.episode} (${j.action})</strong> — <span class="pill">${j.status}</span>
+      ${j.output ? `<pre>${j.output.replace(/</g,'&lt;')}</pre>` : ''}
+    </div>
+  `).join('') : 'No jobs triggered yet.';
+}
+async function runJob(seriesId, episode, action) {
+  await fetch('/api/run', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({seriesId, episode, action}) });
+  setTimeout(refresh, 500);
+}
+async function exportCalendar() {
+  const r = await (await fetch('/api/export-calendar', { method: 'POST' })).json();
+  alert(`Exported ${r.count} scheduled posts -> ${r.path}`);
+}
+async function exportBundle(seriesId) {
+  const r = await (await fetch('/api/export-bundle', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({seriesId}) })).json();
+  alert(r.ok ? `Exported ${r.count} guides -> ${r.path}` : `Info: ${r.error}`);
+}
+refresh();
+setInterval(refresh, 5000);
+</script>
+</body>
+</html>

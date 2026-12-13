@@ -1,0 +1,850 @@
+{
+  "seriesId": "dutch_a0_en",
+  "filePrefix": "Dutch",
+  "title": "Dutch From Zero (A0 Beginner Course)",
+  "template": "language_course",
+  "sourceLang": "en",
+  "sourceLanguageName": "English",
+  "targetLang": "nl",
+  "targetLanguageName": "Dutch",
+  "theme": "light",
+  "sfxProfile": "editorial",
+  "dialogueSpeakers": [
+    "Colette",
+    "Maarten"
+  ],
+  "websiteUrl": "https://knmpractice.nl",
+  "voices": {
+    "source": "en-US-AvaMultilingualNeural",
+    "sourceLocale": "en-US",
+    "targetFemale": "nl-NL-ColetteNeural",
+    "targetMale": "nl-NL-MaartenNeural",
+    "targetLocale": "nl-NL"
+  },
+  "seo": {
+    "hl": "en",
+    "regions": [
+      "nl",
+      "us",
+      "gb"
+    ],
+    "seedQueries": [
+      "learn dutch for beginners",
+      "dutch a0"
+    ],
+    "defaultTags": [
+      "learn dutch",
+      "dutch for beginners",
+      "dutch a0",
+      "knmpractice"
+    ],
+    "hashtags": [
+      "#LearnDutch",
+      "#DutchForBeginners",
+      "#DutchA0"
+    ],
+    "includeTrendsRss": true
+  },
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "dutch_alphabet_pronunciation",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "The Dutch Alphabet for Absolute Beginners (Letters & Sounds)",
+      "focus": "26 Dutch letters, sounds vs English, spelling your name"
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "pronounce_dutch_g_ch_r_sch",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "How to Pronounce Dutch G, CH, R, SCH & V/W (Beginner Guide)",
+      "focus": "g/ch, r, sch, v vs f, w vs v with slow and normal drills"
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "pronounce_dutch_vowels_ui_ij",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "How to Pronounce Dutch Vowels: UI, IJ, EI, EU, OE & UU",
+      "focus": "short vs long vowels and diphthongs ui, ij/ei, eu, oe, uu"
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "basic_dutch_greetings",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "Basic Dutch Greetings: Hello, Goodbye & Thank You",
+      "focus": "goedemorgen, goedemiddag, hoi, doeg, dankjewel, alstublieft"
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "introduce_yourself_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "How to Introduce Yourself in Dutch (Name, Country & Job)",
+      "focus": "ik heet, ik kom uit, ik woon in, ik werk als"
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "speak_a_little_dutch_help",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "How to Say 'I Speak a Little Dutch' & Ask for Help",
+      "focus": "ik spreek een beetje Nederlands, kunt u dat herhalen, wat betekent dit"
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "dutch_numbers_0_to_20",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "Dutch Numbers 0 to 20 (Slow & Clear Pronunciation)",
+      "focus": "counting 0 to 20 clearly with slow and normal repetition"
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "dutch_numbers_20_to_1000",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "Dutch Numbers 20 to 1,000 Explained Simply",
+      "focus": "reversed tens pattern eenentwintig, ages, addresses, prices"
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "ask_prices_and_pay_dutch",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "How to Ask Prices & Pay in Dutch (Euros & Cents)",
+      "focus": "hoeveel kost dit, pinnen, contant, tasje, bonnetje"
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "days_of_the_week_dutch",
+      "level": "A0",
+      "moduleName": "Module 1",
+      "title": "Days of the Week in Dutch (With Simple Example Sentences)",
+      "focus": "maandag to zondag, vandaag, morgen, gisteren"
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "months_and_seasons_dutch",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "Months & Seasons in Dutch for Beginners",
+      "focus": "12 months, 4 seasons, saying your birthday date"
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "how_to_tell_time_dutch",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "How to Tell Time in Dutch (Simple Clock Guide)",
+      "focus": "hoe laat is het, whole hours, half drie = 2:30, kwart over/voor"
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "dutch_personal_pronouns",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "Dutch Personal Pronouns: Ik, Jij, Hij, Zij, Wij & Jullie",
+      "focus": "ik, jij, u, hij, zij, het, wij, jullie, zij"
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "zijn_to_be_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "How to Use 'Zijn' (To Be) in Simple Dutch Sentences",
+      "focus": "ik ben, jij bent, hij is, wij zijn for name, feelings, location"
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "hebben_to_have_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "How to Use 'Hebben' (To Have) in Simple Dutch Sentences",
+      "focus": "ik heb, jij hebt, hij heeft, wij hebben for objects, family, time"
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "simple_sentences_wonen_werken",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "Simple Dutch Sentences: Wonen, Werken & Spreken",
+      "focus": "ik woon in, ik werk bij, ik spreek Nederlands"
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "basic_dutch_word_order",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "Basic Dutch Word Order for Beginners (Subject + Verb + Place)",
+      "focus": "simple visual word order without confusing grammar terms"
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "ask_yes_no_questions_dutch",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "How to Ask Simple Yes/No Questions in Dutch",
+      "focus": "flipping first two words: Woon jij hier, Spreek jij Nederlands"
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "basic_dutch_question_words",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "Basic Dutch Question Words: Wie, Wat, Waar & Hoeveel",
+      "focus": "wie, wat, waar, wanneer, hoe, hoeveel in short daily questions"
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "de_vs_het_starter_words",
+      "level": "A0",
+      "moduleName": "Module 2",
+      "title": "De vs. Het for Beginners (Starter Words You Use Every Day)",
+      "focus": "20 most common de and het words with simple memory tips"
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "colors_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Colors in Dutch (With Everyday Objects)",
+      "focus": "rood, blauw, groen, geel, zwart, wit with simple objects"
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "family_members_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Family Members in Dutch (Mother, Father, Brother, Sister)",
+      "focus": "moeder, vader, broer, zus, ouders, gezin"
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "rooms_in_the_house_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Rooms in the House in Dutch (Kitchen, Bedroom, Bathroom)",
+      "focus": "woonkamer, keuken, slaapkamer, badkamer, tuin"
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "furniture_and_objects_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Everyday Furniture & Objects in Dutch",
+      "focus": "tafel, stoel, bed, deur, raam, sleutel, telefoon"
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "food_and_breakfast_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Food & Breakfast Words in Dutch (Bread, Cheese, Eggs)",
+      "focus": "brood, kaas, ei, appel, boter, jam, ik eet"
+    },
+    {
+      "episodeNumber": 26,
+      "slug": "drinks_and_ordering_coffee",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Drinks & How to Order Coffee or Tea in Dutch",
+      "focus": "koffie, thee, water, melk, ik wil graag, mag ik"
+    },
+    {
+      "episodeNumber": 27,
+      "slug": "fruit_and_vegetables_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Fruit & Vegetables in Dutch (At the Market)",
+      "focus": "appel, banaan, tomaat, aardappel, kilo, zak"
+    },
+    {
+      "episodeNumber": 28,
+      "slug": "at_the_dutch_bakery",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "At the Dutch Bakery (Broodje, Croissant & Taart)",
+      "focus": "een heel brood alstublieft, met kaas, snijden graag"
+    },
+    {
+      "episodeNumber": 29,
+      "slug": "supermarket_words_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Supermarket Words in Dutch (Albert Heijn & Jumbo Basics)",
+      "focus": "mandje, karretje, kassa, aanbieding, tasje, bon"
+    },
+    {
+      "episodeNumber": 30,
+      "slug": "simple_restaurant_phrases_dutch",
+      "level": "A0",
+      "moduleName": "Module 3",
+      "title": "Simple Restaurant Phrases in Dutch (Table, Menu & Bill)",
+      "focus": "een tafel voor twee, menukaart, mag ik de rekening"
+    },
+    {
+      "episodeNumber": 31,
+      "slug": "say_no_and_not_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "How to Say 'No' & 'Not' in Dutch (Simple Nee, Niet & Geen)",
+      "focus": "nee, ik heb geen tijd, dat is niet duur"
+    },
+    {
+      "episodeNumber": 32,
+      "slug": "places_in_the_city_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Places in the City in Dutch (Station, Shop, School, Park)",
+      "focus": "station, supermarkt, apotheek, school, ziekenhuis, park"
+    },
+    {
+      "episodeNumber": 33,
+      "slug": "simple_directions_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Simple Directions in Dutch: Left, Right & Straight Ahead",
+      "focus": "waar is het station, links, rechts, rechtdoor, hier, daar"
+    },
+    {
+      "episodeNumber": 34,
+      "slug": "train_and_bus_starter_words",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Taking the Train & Bus in the Netherlands (A0 Starter Words)",
+      "focus": "trein, bus, tram, fiets, kaartje, spoor, inchecken, uitchecken"
+    },
+    {
+      "episodeNumber": 35,
+      "slug": "weather_words_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Weather Words in Dutch (Sun, Rain, Wind, Cold & Warm)",
+      "focus": "het regent, de zon schijnt, het is koud, het is warm"
+    },
+    {
+      "episodeNumber": 36,
+      "slug": "clothes_and_shoes_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Clothes & Shoes in Dutch (Beginner Vocabulary)",
+      "focus": "jas, broek, trui, schoenen, jurk, ik draag"
+    },
+    {
+      "episodeNumber": 37,
+      "slug": "body_parts_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Body Parts in Dutch (Head, Hand, Back, Stomach)",
+      "focus": "hoofd, oog, oor, mond, hand, arm, been, rug, buik"
+    },
+    {
+      "episodeNumber": 38,
+      "slug": "simple_doctor_sick_words",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Simple Doctor & Sick Words in Dutch (I Have a Headache)",
+      "focus": "ik ben ziek, ik ben moe, ik heb hoofdpijn, koorts"
+    },
+    {
+      "episodeNumber": 39,
+      "slug": "hobbies_and_free_time_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Hobbies & Free Time in Dutch (Reading, Cooking, Walking)",
+      "focus": "ik hou van lezen, koken, wandelen, muziek luisteren"
+    },
+    {
+      "episodeNumber": 40,
+      "slug": "feelings_and_emotions_dutch",
+      "level": "A0",
+      "moduleName": "Module 4",
+      "title": "Feelings & Emotions in Dutch (Happy, Tired, Hungry, Thirsty)",
+      "focus": "ik ben blij, moe, boos, ik heb honger, dorst"
+    },
+    {
+      "episodeNumber": 41,
+      "slug": "morning_routine_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "Morning Routine in Dutch (Simple Present Tense)",
+      "focus": "ik word wakker, ik douche, ik ontbijt, ik ga naar werk"
+    },
+    {
+      "episodeNumber": 42,
+      "slug": "evening_routine_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "Evening Routine in Dutch (Dinner, TV & Bedtime)",
+      "focus": "avondeten, koken, televisie kijken, naar bed gaan, welterusten"
+    },
+    {
+      "episodeNumber": 43,
+      "slug": "common_dutch_adjectives",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "20 Most Common Dutch Adjectives (Big, Small, Good, Cheap)",
+      "focus": "groot, klein, goed, slecht, nieuw, oud, mooi, duur, goedkoop"
+    },
+    {
+      "episodeNumber": 44,
+      "slug": "dutch_opposite_words",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "15 Easy Dutch Opposite Words (Hot/Cold, Open/Closed, Fast/Slow)",
+      "focus": "warm/koud, open/dicht, snel/langzaam, vroeg/laat"
+    },
+    {
+      "episodeNumber": 45,
+      "slug": "most_useful_dutch_verbs",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "20 Most Useful Dutch Verbs for Absolute Beginners",
+      "focus": "zijn, hebben, gaan, komen, doen, maken, zien, horen, eten, drinken"
+    },
+    {
+      "episodeNumber": 46,
+      "slug": "polite_dutch_words",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "Polite Dutch Words: Sorry, Excuse Me, Please & You're Welcome",
+      "focus": "sorry, pardon, alstublieft, dankjewel, graag gedaan"
+    },
+    {
+      "episodeNumber": 47,
+      "slug": "simple_dutch_phone_phrases",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "Simple Dutch Phone Phrases (Hello, One Moment, Goodbye)",
+      "focus": "met [name], momentje, tot ziens"
+    },
+    {
+      "episodeNumber": 48,
+      "slug": "greeting_neighbors_small_talk",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "Saying Hello to Neighbors in Dutch (Friendly Small Talk)",
+      "focus": "goedemorgen, alles goed, mooi weer vandaag, fijn weekend"
+    },
+    {
+      "episodeNumber": 49,
+      "slug": "common_dutch_signs",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "25 Dutch Signs You See Everywhere in the Netherlands",
+      "focus": "ingang, uitgang, open, gesloten, duwen, trekken, verboden, kassa"
+    },
+    {
+      "episodeNumber": 50,
+      "slug": "beginner_dutch_review_50",
+      "level": "A0",
+      "moduleName": "Module 5",
+      "title": "Beginner Dutch Review: 50 Essential Phrases & Mini-Dialogues",
+      "focus": "review of greetings, numbers, cafe ordering, directions, daily life"
+    },
+    {
+      "episodeNumber": 51,
+      "slug": "at_the_dutch_pharmacy",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Dutch Pharmacy (Apotheek): Simple Beginner Phrases",
+      "focus": "paracetamol, recept, hoestdrank, een keer per dag"
+    },
+    {
+      "episodeNumber": 52,
+      "slug": "at_the_dentist_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Dentist in Dutch (Tandarts Starter Words)",
+      "focus": "tandpijn, afspraak, controle, poetsen, kiezen"
+    },
+    {
+      "episodeNumber": 53,
+      "slug": "post_office_and_postnl_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Post Office & PostNL (Sending & Receiving Packages)",
+      "focus": "pakketje, postzegels, bezorger, handtekening"
+    },
+    {
+      "episodeNumber": 54,
+      "slug": "at_the_hair_salon_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Hair Salon in Dutch (Haircut & Simple Requests)",
+      "focus": "knippen, kort, wassen, een afspraak maken"
+    },
+    {
+      "episodeNumber": 55,
+      "slug": "at_the_library_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Library in Dutch (Bibliotheek Starter Words)",
+      "focus": "boek, lenen, pasje, stil, krant, computer"
+    },
+    {
+      "episodeNumber": 56,
+      "slug": "gym_and_sports_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Gym & Sports Words in Dutch",
+      "focus": "voetbal, zwemmen, fietsen, hardlopen, sportschool"
+    },
+    {
+      "episodeNumber": 57,
+      "slug": "banking_and_atm_words_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "Simple Banking & ATM Words in Dutch (Geldautomaat & Pas)",
+      "focus": "bankpas, pincode, geld opnemen, rekening, betalen"
+    },
+    {
+      "episodeNumber": 58,
+      "slug": "cleaning_and_laundry_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "Cleaning & Laundry Words in Dutch (Washing Machine & Soap)",
+      "focus": "wasmachine, zeep, handdoek, schoonmaken, stofzuiger, afwassen"
+    },
+    {
+      "episodeNumber": 59,
+      "slug": "pet_shop_and_pets_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "Pet Shop & Taking Care of Pets in Dutch",
+      "focus": "hond, kat, vogel, vis, voer, uitlaten"
+    },
+    {
+      "episodeNumber": 60,
+      "slug": "hardware_store_tools_dutch",
+      "level": "A0",
+      "moduleName": "Module 6",
+      "title": "At the Hardware Store in Dutch (Tools, Lightbulbs & Batteries)",
+      "focus": "lamp, batterij, hamer, schroef, verf, tape"
+    },
+    {
+      "episodeNumber": 61,
+      "slug": "dutch_snacks_and_street_food",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Famous Dutch Snacks & Street Food (Stroopwafel, Bitterballen, Haring)",
+      "focus": "stroopwafel, kroket, friet, pannenkoek, oliebol"
+    },
+    {
+      "episodeNumber": 62,
+      "slug": "cheese_milk_dairy_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Cheese, Milk & Dairy Words in Dutch",
+      "focus": "kaas, jong, oud, melk, yoghurt, boter, room"
+    },
+    {
+      "episodeNumber": 63,
+      "slug": "meat_chicken_fish_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Meat, Chicken & Fish Words in Dutch",
+      "focus": "kip, rundvlees, varkensvlees, zalm, tonijn, ei"
+    },
+    {
+      "episodeNumber": 64,
+      "slug": "spices_and_condiments_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Spices, Salt, Sugar & Condiments in Dutch",
+      "focus": "zout, peper, suiker, olie, mayonaise, ketchup, mosterd"
+    },
+    {
+      "episodeNumber": 65,
+      "slug": "kitchen_tools_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Kitchen Tools & Utensils in Dutch (Spoon, Fork, Knife, Cup)",
+      "focus": "lepel, vork, mes, bord, glas, kopje, pan, koelkast"
+    },
+    {
+      "episodeNumber": 66,
+      "slug": "ordering_ice_cream_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Ordering Ice Cream & Desserts in Dutch",
+      "focus": "een bolletje ijs, aardbei, chocolade, vanille, slagroom, hoorntje of bakje"
+    },
+    {
+      "episodeNumber": 67,
+      "slug": "simple_cooking_verbs_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Simple Cooking Verbs in Dutch (Cut, Boil, Bake, Wash)",
+      "focus": "snijden, koken, bakken, wassen, mengen, proeven"
+    },
+    {
+      "episodeNumber": 68,
+      "slug": "allergies_dietary_needs_dutch",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Saying Allergies & Dietary Needs in Dutch (Vegetarian, Halal, Nut-Free)",
+      "focus": "ik ben vegetarisch, ik eet geen vlees, ik ben allergisch voor"
+    },
+    {
+      "episodeNumber": 69,
+      "slug": "dutch_lunch_culture_broodje",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Dutch Lunch Culture: Broodje, Soep & Koffie",
+      "focus": "broodje kaas, tomatensoep, tosti, karnemelk"
+    },
+    {
+      "episodeNumber": 70,
+      "slug": "sitting_on_a_dutch_terrace",
+      "level": "A0",
+      "moduleName": "Module 7",
+      "title": "Sitting on a Dutch Terrace (Terrasje Pakken Phrases)",
+      "focus": "is deze stoel vrij, nog twee koffie alstublieft"
+    },
+    {
+      "episodeNumber": 71,
+      "slug": "at_schiphol_airport_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "At Schiphol Airport in Dutch (Passport, Luggage & Gate)",
+      "focus": "vliegveld, paspoort, koffer, vlucht, gate, instappen"
+    },
+    {
+      "episodeNumber": 72,
+      "slug": "checking_into_a_hotel_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Checking Into a Hotel in Dutch (Room, Key & Breakfast)",
+      "focus": "ik heb een reservering, hoe laat is het ontbijt, waar is de lift"
+    },
+    {
+      "episodeNumber": 73,
+      "slug": "renting_riding_bicycle_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Renting & Riding a Bicycle in the Netherlands",
+      "focus": "fiets, slot, bel, licht, band, fietspad, fietsenwinkel"
+    },
+    {
+      "episodeNumber": 74,
+      "slug": "ns_ticket_machine_words",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Buying a Train Ticket at the NS Machine (Simple Screen Words)",
+      "focus": "enkele reis, dagretour, 2e klas, korting, betalen"
+    },
+    {
+      "episodeNumber": 75,
+      "slug": "street_and_traffic_words_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Street & Traffic Words in Dutch (Car, Traffic Light, Crosswalk)",
+      "focus": "auto, straat, stoplicht, zebrapad, brug, parkeerplaats"
+    },
+    {
+      "episodeNumber": 76,
+      "slug": "animals_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Animals in Dutch (Dog, Cat, Bird, Horse, Cow)",
+      "focus": "hond, kat, paard, koe, schaap, eend"
+    },
+    {
+      "episodeNumber": 77,
+      "slug": "nature_and_outdoors_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Nature & Outdoors in Dutch (Forest, Beach, Sea, Tree, Flower)",
+      "focus": "bos, strand, zee, meer, boom, bloem, gras"
+    },
+    {
+      "episodeNumber": 78,
+      "slug": "pronouncing_dutch_cities",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Major Dutch Cities & How to Pronounce Them (Amsterdam, Utrecht, Den Haag)",
+      "focus": "Amsterdam, Rotterdam, Den Haag, Utrecht, Eindhoven, Groningen, Haarlem"
+    },
+    {
+      "episodeNumber": 79,
+      "slug": "dutch_holidays_explained",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Dutch Holidays Explained Simply (Koningsdag, Sinterklaas, Kerst)",
+      "focus": "Koningsdag, oranje, cadeau, feest, gelukkig nieuwjaar"
+    },
+    {
+      "episodeNumber": 80,
+      "slug": "happy_birthday_congratulations_dutch",
+      "level": "A0",
+      "moduleName": "Module 8",
+      "title": "Saying Happy Birthday & Congratulations in Dutch (Gefeliciteerd!)",
+      "focus": "gefeliciteerd, fijne verjaardag, proost, veel plezier"
+    },
+    {
+      "episodeNumber": 81,
+      "slug": "jobs_and_professions_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Jobs & Professions in Dutch (Teacher, Doctor, Engineer, Student)",
+      "focus": "leraar, arts, ingenieur, student, kok, chauffeur"
+    },
+    {
+      "episodeNumber": 82,
+      "slug": "school_and_classroom_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "School & Classroom Words in Dutch (Book, Pen, Paper, Teacher)",
+      "focus": "boek, schrift, pen, potlood, tas, les, huiswerk, pauze"
+    },
+    {
+      "episodeNumber": 83,
+      "slug": "basic_office_words_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Basic Office Words in Dutch (Desk, Meeting, Colleague, Coffee)",
+      "focus": "kantoor, bureau, collega, baas, pauze, printen"
+    },
+    {
+      "episodeNumber": 84,
+      "slug": "computer_and_wifi_words_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Computer & Wi-Fi Words in Dutch (Password, Screen, Email)",
+      "focus": "wachtwoord, wifi, scherm, toetsenbord, bestand, verzenden"
+    },
+    {
+      "episodeNumber": 85,
+      "slug": "smartphone_and_texting_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Smartphone & Texting Words in Dutch (Call, Message, Battery)",
+      "focus": "mijn batterij is leeg, ik stuur een berichtje, ik bel je later"
+    },
+    {
+      "episodeNumber": 86,
+      "slug": "describing_people_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Describing People in Dutch (Tall, Short, Hair & Eyes)",
+      "focus": "hij is lang, zij heeft bruin haar en blauwe ogen"
+    },
+    {
+      "episodeNumber": 87,
+      "slug": "personality_words_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Personality Words in Dutch (Friendly, Kind, Funny, Quiet)",
+      "focus": "aardig, vriendelijk, grappig, slim, rustig, druk"
+    },
+    {
+      "episodeNumber": 88,
+      "slug": "music_movies_tv_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Music, Movies & TV Words in Dutch",
+      "focus": "liedje, gitaar, film, bioscoop, serie, luisteren, kijken"
+    },
+    {
+      "episodeNumber": 89,
+      "slug": "inviting_someone_out_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Inviting Someone Out in Dutch (Coffee, Walk, Dinner)",
+      "focus": "zullen we koffie drinken, heb je zin om mee te gaan, leuk"
+    },
+    {
+      "episodeNumber": 90,
+      "slug": "countries_nationalities_languages_dutch",
+      "level": "A0",
+      "moduleName": "Module 9",
+      "title": "Countries, Nationalities & Languages in Dutch",
+      "focus": "Nederland/Nederlands, Engeland/Engels, Duitsland/Duits, Frankrijk/Frans"
+    },
+    {
+      "episodeNumber": 91,
+      "slug": "ask_people_speak_slower_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "Asking People to Speak Slower in Dutch (Polite Clarification)",
+      "focus": "kunt u langzamer praten, ik leer Nederlands, nog een keer alstublieft"
+    },
+    {
+      "episodeNumber": 92,
+      "slug": "say_yes_maybe_of_course_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "How to Say Yes, Maybe & Of Course in Dutch (Ja, Misschien, Natuurlijk)",
+      "focus": "ja, nee, misschien, natuurlijk, zeker, klopt, precies"
+    },
+    {
+      "episodeNumber": 93,
+      "slug": "frequency_words_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "Frequency Words in Dutch: Always, Often, Sometimes & Never",
+      "focus": "altijd, vaak, soms, nooit in simple present sentences"
+    },
+    {
+      "episodeNumber": 94,
+      "slug": "location_words_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "Location Words in Dutch: In, On, Under, Next To & Behind",
+      "focus": "in, op, onder, naast, voor, achter, tussen"
+    },
+    {
+      "episodeNumber": 95,
+      "slug": "quantity_words_in_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "Quantity Words in Dutch: Much, Little, All, Nothing & Enough",
+      "focus": "veel, weinig, alles, niets, iets, genoeg, meer"
+    },
+    {
+      "episodeNumber": 96,
+      "slug": "dit_dat_deze_die_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "This & That in Dutch: Dit, Dat, Deze & Die (Simple Visual Guide)",
+      "focus": "dit boek, deze koffie, dat huis, die auto"
+    },
+    {
+      "episodeNumber": 97,
+      "slug": "hier_daar_ergens_nergens_dutch",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "Here & There in Dutch: Hier, Daar, Ergens & Nergens",
+      "focus": "ik woon hier, het station is daar, mijn sleutel is nergens"
+    },
+    {
+      "episodeNumber": 98,
+      "slug": "easy_dutch_words_like_english",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "20 Easy Dutch Words That Sound Like English (Instant Vocabulary)",
+      "focus": "water, appel, boek, hand, warm, koud, sport, muziek, trein"
+    },
+    {
+      "episodeNumber": 99,
+      "slug": "100_most_common_dutch_words",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "The 100 Most Common Dutch Words (In Simple Beginner Sentences)",
+      "focus": "top 100 high-frequency Dutch words inside short real A0 sentences"
+    },
+    {
+      "episodeNumber": 100,
+      "slug": "complete_a0_listening_speaking",
+      "level": "A0",
+      "moduleName": "Module 10",
+      "title": "Complete A0 Dutch Speaking & Listening Practice (30 Real-Life Mini-Scenes)",
+      "focus": "final A0 review of greetings, cafes, trains, shopping, weather, daily life"
+    }
+  ]
+}

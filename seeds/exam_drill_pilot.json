@@ -1,0 +1,57 @@
+{
+  "subtitle": "Master DUO Lezen A2 notices and emails by spotting exact clue words and avoiding common traps.",
+  "thumbnailBadge": "DUO LEZEN A2 DRILL",
+  "examTip": "Read the question first, then scan the Dutch text for dates, times, and exception words like 'behalve' or 'alleen'.",
+  "introScript": "Welcome to Inburgering Lezen A2! Today we practice reading real Dutch notices and spotting the exact clue sentence under exam timing.",
+  "outroScript": "Well done! Save the interactive practice guide below and keep training daily at knmpractice.nl.",
+  "strategyDiagram": {
+    "eyebrow": "LEZEN A2 METHOD",
+    "title": "4-Step Fast Reading Strategy",
+    "caption": "Never translate every word — scan for the answer clue first.",
+    "explainScript": "Follow four quick steps on every Lezen A2 text: read the question first, scan for names or dates, check exception words, and confirm your answer.",
+    "steps": [
+      { "badge": "STEP 1", "title": "Read Question", "detail": "Find what is asked", "subdetail": "Who, when, or where" },
+      { "badge": "STEP 2", "title": "Scan Keywords", "detail": "Match dates & nouns", "subdetail": "Skip unknown filler" },
+      { "badge": "STEP 3", "title": "Spot Traps", "detail": "Watch 'alleen/niet'", "subdetail": "Check exceptions" },
+      { "badge": "STEP 4", "title": "Verify Choice", "detail": "Confirm exact line", "subdetail": "Eliminate 2 options" }
+    ]
+  },
+  "drills": [
+    {
+      "label": "DRILL 1 · MUNICIPALITY NOTICE",
+      "contextNl": "Bericht van de gemeente: Op donderdag 14 mei is het gemeentehuis gesloten vanaf 12.00 uur. U kunt deze dag alleen online een afspraak maken via onze website.",
+      "contextEn": "Notice from the municipality: On Thursday May 14, city hall is closed from 12:00 PM. On this day you can only book an appointment online via our website.",
+      "questionNl": "Wat kunt u op donderdag 14 mei om 14.00 uur doen?",
+      "questionEn": "What can you do on Thursday May 14 at 2:00 PM?",
+      "options": [
+        "Online een afspraak maken",
+        "Naar het gemeentehuis gaan",
+        "Uw paspoort ophalen aan de balie"
+      ],
+      "correctIndex": 0,
+      "clueHighlight": "gesloten vanaf 12.00 uur ... alleen online een afspraak maken",
+      "modelAnswerNl": "Online een afspraak maken.",
+      "reusableFrame": "gesloten vanaf [tijd] = closed starting at [time]",
+      "trapWarning": "Trap: City hall is open BEFORE 12:00, so 14:00 is closed!",
+      "explainScript": "Because city hall closes at 12:00, you cannot visit at 14:00. The text says you can only book an appointment online."
+    },
+    {
+      "label": "DRILL 2 · WORK EMAIL",
+      "contextNl": "Hoi Nadia, de vergadering van morgen begint niet om 09.00 uur, maar om 10.30 uur in zaal B. Vergeet je laptop niet mee te nemen. Groet, Peter.",
+      "contextEn": "Hi Nadia, tomorrow's meeting does not start at 09:00, but at 10:30 in room B. Don't forget to bring your laptop. Regards, Peter.",
+      "questionNl": "Hoe laat begint de vergadering morgen?",
+      "questionEn": "What time does the meeting start tomorrow?",
+      "options": [
+        "Om 09.00 uur",
+        "Om 10.30 uur",
+        "Om 11.00 uur"
+      ],
+      "correctIndex": 1,
+      "clueHighlight": "niet om 09.00 uur, maar om 10.30 uur",
+      "modelAnswerNl": "Om 10.30 uur.",
+      "reusableFrame": "niet [A], maar [B] = not [A], but [B]",
+      "trapWarning": "Trap: 09.00 appears first, but 'niet... maar...' flips the answer!",
+      "explainScript": "DUO loves the pattern 'niet om 09.00 uur, maar om 10.30 uur'. Always read past the first number to catch the correction."
+    }
+  ]
+}
