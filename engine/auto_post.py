@@ -239,7 +239,16 @@ def publish_to_instagram(
         "creation_id": parent["id"],
         "access_token": token,
     })
-    return {"platform": "instagram", "mode": "carousel", "id": pub["id"], "children": child_ids}
+    permalink = ""
+    username = ""
+    try:
+        info = _graph_request("GET", pub["id"], {"fields": "permalink,username", "access_token": token})
+        permalink = info.get("permalink", "")
+        username = info.get("username", "")
+    except Exception:
+        pass
+    print(f"  ✅ Instagram carousel live: id={pub['id']} user=@{username or 'unknown'} url={permalink or 'n/a'}")
+    return {"platform": "instagram", "mode": "carousel", "id": pub["id"], "username": username, "permalink": permalink, "children": child_ids}
 
 
 def publish_to_facebook(
