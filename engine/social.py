@@ -450,12 +450,13 @@ def write_social_captions(
             if has_quiz
             else "💬 ¿Cuál de estas reglas te sorprendió más al llegar a Países Bajos? Cuéntanos abajo 👇"
         )
-        content = f"""=== INSTAGRAM & FACEBOOK POST (4:5 · 1080x1350 · SIN ENLACE EN EL TEXTO · ESPAÑOL) ===
+        content = f"""=== INSTAGRAM & FACEBOOK POST (4:5 · 1080x1350 · ESPAÑOL) ===
 {title} 👇
 
 {body_block}
 {engage_line}
-💾 Guarda esta publicación para repasar antes de tu examen y encuentra más práctica gratis en el primer comentario (o enlace en bio).
+💾 Guarda esta publicación para repasar antes de tu examen.
+👉 Practica gratis para tu examen KNM e Inburgering A2: {guide_url}
 
 {tags}
 
@@ -476,12 +477,13 @@ Practica gratis para tu examen KNM e Inburgering A2 aquí: {guide_url}
             if has_quiz
             else "💬 Which Dutch rule surprised you most when you moved here? Tell us below 👇"
         )
-        content = f"""=== INSTAGRAM & FACEBOOK POST (4:5 · 1080x1350 · LINK-FREE FOR MAX REACH) ===
+        content = f"""=== INSTAGRAM & FACEBOOK POST (4:5 · 1080x1350) ===
 {title} 👇
 
 {body_block}
 {engage_line}
-💾 Save this for your exam review — link to free KNM & Inburgering A2 practice tests is in the first comment (or link in bio).
+💾 Save this for your exam review.
+👉 Practice free KNM & Inburgering A2 mock questions: {guide_url}
 
 {tags}
 
