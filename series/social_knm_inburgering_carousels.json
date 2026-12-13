@@ -1,0 +1,318 @@
+{
+  "seriesId": "social_knm_inburgering_carousels",
+  "title": "KNM & Inburgering A2 Carousels",
+  "template": "social_carousel",
+  "sourceLanguageName": "English",
+  "sourceLang": "en",
+  "theme": "light",
+  "styleProfile": "fast_explainer",
+  "websiteUrl": "https://knmpractice.nl",
+  "hashtags": [
+    "#InburgeringA2",
+    "#KNMExam",
+    "#LearnDutch",
+    "#ExpatsInNetherlands"
+  ],
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "slug": "knm_healthcare_huisarts_rules",
+      "title": "3 Dutch Healthcare Rules for KNM",
+      "focus": "KNM Healthcare: mandatory zorgverzekering within 4 months of registration, huisarts as gatekeeper for specialist referrals, and €385 annual eigen risico (GP visits are exempt)."
+    },
+    {
+      "episodeNumber": 2,
+      "slug": "knm_112_vs_huisartsenpost",
+      "title": "112 vs Huisartsenpost in the Netherlands",
+      "focus": "KNM Emergency Healthcare: call 112 ONLY for life-threatening emergencies; call the Huisartsenpost (HAP) for urgent non-life-threatening care on evenings/weekends; call your own huisarts during weekdays."
+    },
+    {
+      "episodeNumber": 3,
+      "slug": "knm_bsn_gemeente_registration",
+      "title": "BSN & Gemeente Registration Rules",
+      "focus": "KNM Municipality (Gemeente): register in the BRP within 5 days of arrival to get your BSN, report address changes within 5 days after moving, and activate DigiD for government services."
+    },
+    {
+      "episodeNumber": 4,
+      "slug": "knm_dutch_waste_bins_sorting",
+      "title": "How Dutch Waste Bins Work (KNM)",
+      "focus": "KNM Housing & Environment: GFT (green bin for food/garden waste), Papier (blue bin for clean paper/cardboard), PMD (plastic, metal, drink cartons), Glasbak (glass), and Restafval (residual waste)."
+    },
+    {
+      "episodeNumber": 5,
+      "slug": "knm_rental_rights_huurtoeslag",
+      "title": "Renting & Huurtoeslag Basics in NL",
+      "focus": "KNM Housing: difference between sociale huurwoning (Woningbouwvereniging) and vrije sector, tenant protection rules, and applying for Huurtoeslag (rent allowance) via Belastingdienst."
+    },
+    {
+      "episodeNumber": 6,
+      "slug": "knm_dutch_work_contracts_proeftijd",
+      "title": "Dutch Work Contracts & Proeftijd",
+      "focus": "KNM Work & ONA: tijdelijk contract (fixed-term) vs vast contract (permanent), proeftijd (probation period: max 1 month for <2yr contracts, max 2 months for permanent), and minimumloon."
+    },
+    {
+      "episodeNumber": 7,
+      "slug": "knm_calling_in_sick_ziekmelden",
+      "title": "Calling In Sick at Work in NL (KNM)",
+      "focus": "KNM Work Culture: call your employer before your shift starts (ziekmelden), you do NOT have to tell your boss your medical diagnosis, and the bedrijfsarts (company doctor) handles medical checks."
+    },
+    {
+      "episodeNumber": 8,
+      "slug": "knm_taxes_toeslagen_belastingdienst",
+      "title": "Dutch Taxes & Toeslagen Explained",
+      "focus": "KNM Finance: annual income tax return (belastingaangifte) before May 1, Zorgtoeslag (healthcare allowance), Huurtoeslag (rent allowance), and Kinderbijslag from the SVB."
+    },
+    {
+      "episodeNumber": 9,
+      "slug": "knm_dutch_school_system_leerplicht",
+      "title": "The Dutch School System for KNM",
+      "focus": "KNM Education: Leerplicht (compulsory education from age 5 to 16, kwalificatieplicht until 18), Basisschool (ages 4–12), and secondary tracks VMBO, HAVO, and VWO."
+    },
+    {
+      "episodeNumber": 10,
+      "slug": "knm_dutch_politics_voting_rules",
+      "title": "Dutch Politics & Who Can Vote",
+      "focus": "KNM Politics: Netherlands is a constitutional monarchy + parliamentary democracy, Tweede Kamer (150 seats) makes laws, and non-EU residents can vote in municipal elections after 5 years of legal residence."
+    },
+    {
+      "episodeNumber": 11,
+      "slug": "knm_dutch_history_william_of_orange",
+      "title": "3 Dutch History Facts for KNM",
+      "focus": "KNM History: Willem van Oranje (Father of the Fatherland, 80 Years' War against Spain), VOC & 17th-century trade, and May 4 (Dodenherdenking) + May 5 (Bevrijdingsdag)."
+    },
+    {
+      "episodeNumber": 12,
+      "slug": "knm_freedom_of_speech_article_1",
+      "title": "Article 1 & Dutch Core Rights (KNM)",
+      "focus": "KNM Law & Rights: Grondwet Article 1 forbids discrimination on any ground (religion, gender, race, sexuality), freedom of speech has limits (no hate speech/incitement), and police enforce the law equally."
+    },
+    {
+      "episodeNumber": 13,
+      "slug": "knm_ov_chipkaart_ns_train_rules",
+      "title": "OV-Chipkaart & NS Train Rules",
+      "focus": "KNM Transport: always check in AND check out (in- en uitchecken) with OV-chipkaart or OVpay debit card, €20 minimum balance for NS trains, and quiet zones (stiltecoupé)."
+    },
+    {
+      "episodeNumber": 14,
+      "slug": "knm_dutch_cycling_traffic_rules",
+      "title": "Dutch Cycling Rules Every Expat Needs",
+      "focus": "KNM Transport & Safety: use bike lanes (fietspad), front white + rear red lights are mandatory in the dark, right-of-way (rechts gaat voor), and no holding your phone while cycling."
+    },
+    {
+      "episodeNumber": 15,
+      "slug": "knm_dutch_holidays_koningsdag",
+      "title": "Dutch National Holidays for KNM",
+      "focus": "KNM Culture: Koningsdag (April 27, King's Birthday & vrijmarkt), Sinterklaas (December 5, pakjesavond), and Bevrijdingsdag (May 5, Liberation Day)."
+    },
+    {
+      "episodeNumber": 16,
+      "slug": "knm_dutch_directness_appointments",
+      "title": "Dutch Etiquette: Directness & Agenda",
+      "focus": "KNM Social Norms: always make an appointment (afspraak maken) before visiting, be strictly on time, congratulate everyone at a birthday circle (kringverjaardag), and expect polite directness."
+    },
+    {
+      "episodeNumber": 17,
+      "slug": "dutch_a2_want_vs_omdat_word_order",
+      "title": "Want vs Omdat: Dutch Word Order",
+      "focus": "Dutch A2 Grammar: 'want' keeps normal word order (subject + verb: Ik blijf thuis, want ik ben ziek), while 'omdat' sends the verb to the end (...omdat ik ziek ben)."
+    },
+    {
+      "episodeNumber": 18,
+      "slug": "dutch_a2_half_drie_telling_time",
+      "title": "Why 'Half Drie' Means 2:30 in Dutch",
+      "focus": "Dutch A2 Time: 'half + hour' means 30 minutes BEFORE that hour (half drie = 2:30), 'tien voor half drie' = 2:20, and 'tien over half drie' = 2:40."
+    },
+    {
+      "episodeNumber": 19,
+      "slug": "dutch_a2_de_vs_het_rules",
+      "title": "De vs Het: 3 Rules That Actually Work",
+      "focus": "Dutch A2 Grammar: ALL plural nouns take 'de' (de huizen), ALL diminutives (-je/-tje/-pje) take 'het' (het huisje), and people/professions almost always take 'de' (de dokter)."
+    },
+    {
+      "episodeNumber": 20,
+      "slug": "dutch_a2_inversion_time_first",
+      "title": "Dutch Inversion: Verb Always Second!",
+      "focus": "Dutch A2 Word Order: V2 rule — when a sentence starts with time or place, the verb stays 2nd and the subject moves to 3rd ('Morgen ga ik naar de dokter', NOT 'Morgen ik ga')."
+    },
+    {
+      "episodeNumber": 21,
+      "slug": "duo_lezen_a2_exam_strategy",
+      "title": "3 Tips to Pass DUO Lezen A2",
+      "focus": "DUO Reading A2 Exam Strategy: read the question BEFORE the text, scan for numbers/dates/prices/opening hours, and watch out for negation traps ('niet', 'geen', 'alleen', 'behalve')."
+    },
+    {
+      "episodeNumber": 22,
+      "slug": "duo_luisteren_a2_exam_strategy",
+      "title": "3 Tips to Pass DUO Luisteren A2",
+      "focus": "DUO Listening A2 Exam Strategy: read the question and 3 options before pressing play, listen for the speaker changing their mind ('maar', 'eigenlijk', 'toch niet'), and ignore unknown filler words."
+    },
+    {
+      "episodeNumber": 23,
+      "slug": "duo_schrijven_a2_email_template",
+      "title": "DUO Schrijven A2 Email Formula",
+      "focus": "DUO Writing A2 Exam Strategy: answer EVERY bullet point in the prompt, use simple correct A2 sentences (no fancy risky grammar), and memorize a clean greeting + closing ('Beste..., Met vriendelijke groet')."
+    },
+    {
+      "episodeNumber": 24,
+      "slug": "duo_spreken_a2_speaking_formula",
+      "title": "DUO Spreken A2 Speaking Formula",
+      "focus": "DUO Speaking A2 Exam Strategy: echo words from the question to start your answer, always give 1 short reason with 'want...' or 'omdat...', and keep speaking clearly until the beep."
+    },
+    {
+      "episodeNumber": 25,
+      "slug": "duo_ona_portfolio_interview_guide",
+      "title": "How to Pass DUO ONA (Work Market)",
+      "focus": "DUO ONA (Oriëntatie op de Nederlandse Arbeidsmarkt): complete the 8 result cards (resultaatkaarten) honestly, prepare your Dutch CV + cover letter, or check if you qualify for the 64-hour ONA course exemption."
+    },
+    {
+      "episodeNumber": 26,
+      "slug": "knm_apotheek_prescription_rules",
+      "title": "Dutch Apotheek & Prescriptions (KNM)",
+      "focus": "KNM Healthcare: buy over-the-counter medicine (paracetamol) at a drogist (Kruidvat/Etos), collect prescriptions (recept) at the apotheek, and expect a one-time counseling fee for a new medicine."
+    },
+    {
+      "episodeNumber": 27,
+      "slug": "knm_dentist_tandarts_coverage",
+      "title": "Dentist (Tandarts) & Insurance in NL",
+      "focus": "KNM Healthcare: dental care is free under basic insurance for children under 18, NOT covered by basic insurance for adults (18+), so adults pay out-of-pocket or buy aanvullende verzekering."
+    },
+    {
+      "episodeNumber": 28,
+      "slug": "knm_maternity_kraamzorg_cb",
+      "title": "Kraamzorg & Consultatiebureau (KNM)",
+      "focus": "KNM Family & Health: kraamzorg provides postnatal home care for mother and baby during the first week, and the free Consultatiebureau tracks child growth and vaccinations from age 0 to 4."
+    },
+    {
+      "episodeNumber": 29,
+      "slug": "knm_mental_health_poh_ggz",
+      "title": "Mental Health & POH-GGZ in NL",
+      "focus": "KNM Healthcare: for stress, anxiety, or depression, start with your huisarts; they can refer you to the POH-GGZ (practice nurse, free/no eigen risico) or GGZ specialist care."
+    },
+    {
+      "episodeNumber": 30,
+      "slug": "knm_dutch_utilities_energy_water",
+      "title": "Dutch Energy, Water & Internet Setup",
+      "focus": "KNM Housing: choose your own energy supplier (gas/electricity), register with your regional water company (fixed per region), and check your yearly eindafrekening (annual settlement)."
+    },
+    {
+      "episodeNumber": 31,
+      "slug": "knm_dutch_home_insurance_wa",
+      "title": "3 Insurances Every Resident Needs",
+      "focus": "KNM Finance & Safety: Zorgverzekering (mandatory health), AVP / WA-verzekering (personal liability for accidental damage to others), and Inboedelverzekering (protects your home belongings)."
+    },
+    {
+      "episodeNumber": 32,
+      "slug": "knm_neighborhood_noise_rules",
+      "title": "Dutch Neighbor & Quiet Hours Rules",
+      "focus": "KNM Living Together: keep noise low after 22:00, warn neighbors in advance about parties or drilling, talk directly to neighbors first, and use free buurtbemiddeling if disputes continue."
+    },
+    {
+      "episodeNumber": 33,
+      "slug": "knm_ww_uitkering_unemployment",
+      "title": "Losing Your Job & WW-Uitkering (KNM)",
+      "focus": "KNM Work & Social Security: register immediately at UWV (werk.nl) if you lose your job to apply for WW-uitkering, meet your sollicitatieplicht (job search duty), or apply for bijstand via the gemeente."
+    },
+    {
+      "episodeNumber": 34,
+      "slug": "knm_maternity_parental_leave",
+      "title": "Dutch Pregnancy & Parental Leave",
+      "focus": "KNM Work Rights: pregnant employees get at least 16 weeks paid zwangerschaps- en bevallingsverlof, partners get 1 week paid geboorteverlof (+5 weeks extra via UWV), plus ouderschapsverlof."
+    },
+    {
+      "episodeNumber": 35,
+      "slug": "knm_dutch_pension_aow_explained",
+      "title": "AOW & Dutch Pension Basics (KNM)",
+      "focus": "KNM Finance: AOW is the Dutch state pension from SVB (you build 2% per year lived/worked in NL in the 50 years before AOW age), supplemented by employer pension funds and private savings."
+    },
+    {
+      "episodeNumber": 36,
+      "slug": "knm_dutch_cv_sollicitatiebrief",
+      "title": "Dutch CV & Cover Letter Rules (ONA)",
+      "focus": "ONA Job Search: keep your Dutch CV concise (1–2 pages, reverse chronological), focus on concrete skills/results, and write a tailored motivatiebrief explaining why you fit the company."
+    },
+    {
+      "episodeNumber": 37,
+      "slug": "knm_dutch_job_interview_tips",
+      "title": "Dutch Job Interview Etiquette (ONA)",
+      "focus": "ONA Interview Skills: arrive 5–10 minutes early, give a firm handshake with eye contact, be honest and direct about strengths and weaknesses, and prepare 2 smart questions for the interviewer."
+    },
+    {
+      "episodeNumber": 38,
+      "slug": "knm_dutch_higher_education_mbo_hbo_wo",
+      "title": "MBO vs HBO vs WO in the Netherlands",
+      "focus": "KNM Education: MBO is practical vocational training, HBO is university of applied sciences (hogeschool), and WO is academic research university; eligible students can apply for DUO studiefinanciering."
+    },
+    {
+      "episodeNumber": 39,
+      "slug": "knm_dutch_childcare_kinderopvang",
+      "title": "Dutch Childcare & BSO Explained",
+      "focus": "KNM Family: Kinderdagverblijf (daycare, ages 0–4), Peuterspeelzaal (preschool, ages 2–4), BSO (buitenschoolse opvang after-school care, ages 4–12), and working parents can apply for kinderopvangtoeslag."
+    },
+    {
+      "episodeNumber": 40,
+      "slug": "knm_dutch_geography_water_management",
+      "title": "Dutch Water & Geography for KNM",
+      "focus": "KNM Geography: about 26% of the Netherlands lies below sea level; dijken (dikes), polders, the Deltawerken storm barriers, and Waterschappen (water boards) protect the country from flooding."
+    },
+    {
+      "episodeNumber": 41,
+      "slug": "knm_dutch_legal_help_juridisch_loket",
+      "title": "Free Legal Help: Het Juridisch Loket",
+      "focus": "KNM Law & Rights: Het Juridisch Loket offers free first legal advice for lower-income residents, the Huurcommissie handles rent disputes, and ConsuWijzer explains Dutch consumer rights."
+    },
+    {
+      "episodeNumber": 42,
+      "slug": "knm_dutch_police_wachtdienst_0900",
+      "title": "112 vs 0900-8844 Police in NL",
+      "focus": "KNM Safety & Law: call 112 ONLY for urgent danger or crime in progress; call 0900-8844 for non-urgent police matters; file a report (aangifte doen) online or at the station; meet your wijkagent."
+    },
+    {
+      "episodeNumber": 43,
+      "slug": "dutch_a2_separable_verbs_guide",
+      "title": "Dutch Separable Verbs Made Easy",
+      "focus": "Dutch A2 Grammar: separable verbs like opbellen, meenemen, and uitchecken split in main clauses ('Ik bel je morgen op'), but stay together after modal verbs ('Ik wil je opbellen')."
+    },
+    {
+      "episodeNumber": 44,
+      "slug": "dutch_a2_perfect_tense_hebben_zijn",
+      "title": "Hebben vs Zijn in Dutch Past Tense",
+      "focus": "Dutch A2 Grammar: use 'zijn' in perfect tense for movement with a destination ('Ik ben naar huis gegaan') and change of state ('Het is begonnen'); use 'hebben' for most other actions."
+    },
+    {
+      "episodeNumber": 45,
+      "slug": "dutch_a2_niet_vs_geen_negation",
+      "title": "Niet vs Geen: Never Mix Them Up",
+      "focus": "Dutch A2 Grammar: use 'geen' before nouns with 'een' or no article ('Ik heb geen auto'); use 'niet' for verbs, adjectives, and specific de/het nouns ('Ik werk vandaag niet')."
+    },
+    {
+      "episodeNumber": 46,
+      "slug": "dutch_a2_er_meaning_and_uses",
+      "title": "3 Easy Uses of 'Er' in Dutch A2",
+      "focus": "Dutch A2 Grammar: 'er' means 'there' for location ('Ik woon er'), introduces existence ('Er is een probleem'), and refers to quantities ('Ik heb er twee')."
+    },
+    {
+      "episodeNumber": 47,
+      "slug": "dutch_a2_polite_requests_zou_mag",
+      "title": "How to Sound Polite in Dutch (A2)",
+      "focus": "Dutch A2 Speaking & Writing: use 'Mag ik...' (May I), 'Kunt u...' (Could you, formal), and 'Zou ik ... mogen?' paired with 'graag' or 'alstublieft' in shops, emails, and exams."
+    },
+    {
+      "episodeNumber": 48,
+      "slug": "dutch_a2_supermarket_survival_words",
+      "title": "Dutch Supermarket Words You Need",
+      "focus": "Dutch A2 Daily Life: Aanbieding/Bonus (discount), Houdbaarheidsdatum (expiry date), Statiegeld (bottle/can deposit), Pinnen (pay by debit card), and Bonnetje (receipt)."
+    },
+    {
+      "episodeNumber": 49,
+      "slug": "duo_inburgering_exam_day_checklist",
+      "title": "DUO Exam Day Checklist (A2)",
+      "focus": "DUO Exam Practicalities: bring a valid ID or residence permit (verblijfsvergunning) and your invitation letter, arrive 30 minutes early, leave phones/smartwatches in lockers, and expect results within 8 weeks."
+    },
+    {
+      "episodeNumber": 50,
+      "slug": "duo_inburgering_a2_30_day_study_plan",
+      "title": "30-Day Inburgering A2 Study Plan",
+      "focus": "DUO A2 Study Roadmap: Week 1 master KNM society rules, Week 2 drill Lezen & Luisteren daily, Week 3 practice Schrijven & Spreken templates, Week 4 take full timed mock exams on knmpractice.nl."
+    }
+  ]
+}

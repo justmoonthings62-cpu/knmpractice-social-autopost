@@ -1,170 +1,1174 @@
 {
-  "packName": "knmpractice.nl Dutch Inburgering A2 & KNM 3D Sticker Pack",
+  "packName": "knmpractice.nl Commercial-Safe 3D Sticker Pack (250 Stickers)",
   "commercialSafePolicy": "100% Commercial-Safe ($0, MIT / Apache-2.0 / CC0)",
-  "stickerCount": 16,
+  "stickerCount": 250,
   "stickers": [
     {
-      "slug": "healthcare",
-      "file": "stickers/healthcare.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 224724,
-      "keywords": [
-        "health",
-        "huisarts",
-        "doctor",
-        "medical"
-      ]
-    },
-    {
-      "slug": "housing",
-      "file": "stickers/housing.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 145841,
-      "keywords": [
-        "house",
-        "housing",
-        "rent",
-        "huur",
-        "gemeente",
-        "bsn"
-      ]
-    },
-    {
-      "slug": "transport",
-      "file": "stickers/transport.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 230585,
-      "keywords": [
-        "bike",
-        "fiets",
-        "cycle",
-        "transport"
-      ]
-    },
-    {
-      "slug": "time_clock",
-      "file": "stickers/time_clock.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 242335,
-      "keywords": [
-        "time",
-        "clock",
-        "half drie",
-        "uur",
-        "laat"
-      ]
-    },
-    {
-      "slug": "work_ona",
-      "file": "stickers/work_ona.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 216068,
-      "keywords": [
-        "work",
-        "ona",
-        "job",
-        "cv",
-        "office",
-        "contract"
-      ]
-    },
-    {
-      "slug": "grammar_chat",
-      "file": "stickers/grammar_chat.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 145485,
-      "keywords": [
-        "grammar",
-        "want",
-        "omdat",
-        "spreken",
-        "phrase"
-      ]
-    },
-    {
-      "slug": "exam_pass",
-      "file": "stickers/exam_pass.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 175928,
-      "keywords": [
-        "exam",
-        "duo",
-        "inburgering",
-        "pass",
-        "cta"
-      ]
-    },
-    {
-      "slug": "culture_nl",
-      "file": "stickers/culture_nl.png",
-      "backend": "existing",
-      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
-      "bytes": 207879,
-      "keywords": [
-        "culture",
-        "history",
-        "holiday",
-        "koningsdag",
-        "netherlands"
-      ]
-    },
-    {
-      "slug": "recycling",
-      "file": "stickers/recycling.png",
+      "slug": "1st_place_medal",
+      "file": "stickers/1st_place_medal.png",
       "backend": "fluent3d",
       "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 50906,
       "keywords": [
-        "waste",
-        "bin",
-        "afval",
-        "gft",
-        "pmd",
-        "recycle"
-      ]
+        "1st",
+        "place",
+        "medal"
+      ],
+      "bytes": 45243
     },
     {
-      "slug": "train_ns",
-      "file": "stickers/train_ns.png",
+      "slug": "2nd_place_medal",
+      "file": "stickers/2nd_place_medal.png",
       "backend": "fluent3d",
       "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 41485,
       "keywords": [
-        "train",
-        "ns",
-        "ov-chipkaart",
-        "station",
-        "uitchecken"
-      ]
+        "2nd",
+        "place",
+        "medal"
+      ],
+      "bytes": 50816
     },
     {
-      "slug": "money_tax",
-      "file": "stickers/money_tax.png",
+      "slug": "3rd_place_medal",
+      "file": "stickers/3rd_place_medal.png",
       "backend": "fluent3d",
       "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 49120,
       "keywords": [
-        "tax",
-        "belasting",
-        "salary",
-        "eigen risico",
-        "toeslag",
-        "euro"
-      ]
+        "3rd",
+        "place",
+        "medal"
+      ],
+      "bytes": 50278
+    },
+    {
+      "slug": "abacus",
+      "file": "stickers/abacus.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "abacus"
+      ],
+      "bytes": 58022
+    },
+    {
+      "slug": "accordion",
+      "file": "stickers/accordion.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "accordion"
+      ],
+      "bytes": 63969
+    },
+    {
+      "slug": "adhesive_bandage",
+      "file": "stickers/adhesive_bandage.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "adhesive",
+        "bandage"
+      ],
+      "bytes": 33938
+    },
+    {
+      "slug": "admission_tickets",
+      "file": "stickers/admission_tickets.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "admission",
+        "tickets"
+      ],
+      "bytes": 34069
+    },
+    {
+      "slug": "aerial_tramway",
+      "file": "stickers/aerial_tramway.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "aerial",
+        "tramway"
+      ],
+      "bytes": 34270
+    },
+    {
+      "slug": "airplane",
+      "file": "stickers/airplane.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "airplane"
+      ],
+      "bytes": 62657
+    },
+    {
+      "slug": "airplane_arrival",
+      "file": "stickers/airplane_arrival.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "airplane",
+        "arrival"
+      ],
+      "bytes": 50703
+    },
+    {
+      "slug": "airplane_departure",
+      "file": "stickers/airplane_departure.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "airplane",
+        "departure"
+      ],
+      "bytes": 47608
+    },
+    {
+      "slug": "alarm_clock",
+      "file": "stickers/alarm_clock.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "alarm",
+        "clock"
+      ],
+      "bytes": 57821
+    },
+    {
+      "slug": "alembic",
+      "file": "stickers/alembic.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "alembic"
+      ],
+      "bytes": 49802
+    },
+    {
+      "slug": "alien",
+      "file": "stickers/alien.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "alien"
+      ],
+      "bytes": 54099
+    },
+    {
+      "slug": "alien_monster",
+      "file": "stickers/alien_monster.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "alien",
+        "monster"
+      ],
+      "bytes": 50125
+    },
+    {
+      "slug": "ambulance",
+      "file": "stickers/ambulance.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "ambulance"
+      ],
+      "bytes": 48688
+    },
+    {
+      "slug": "american_football",
+      "file": "stickers/american_football.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "american",
+        "football"
+      ],
+      "bytes": 60020
+    },
+    {
+      "slug": "amphora",
+      "file": "stickers/amphora.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "amphora"
+      ],
+      "bytes": 40068
+    },
+    {
+      "slug": "anatomical_heart",
+      "file": "stickers/anatomical_heart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "anatomical",
+        "heart"
+      ],
+      "bytes": 51743
+    },
+    {
+      "slug": "anchor",
+      "file": "stickers/anchor.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "anchor"
+      ],
+      "bytes": 45397
+    },
+    {
+      "slug": "anger_symbol",
+      "file": "stickers/anger_symbol.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "anger",
+        "symbol"
+      ],
+      "bytes": 63965
+    },
+    {
+      "slug": "angry_face",
+      "file": "stickers/angry_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "angry",
+        "face"
+      ],
+      "bytes": 53436
+    },
+    {
+      "slug": "angry_face_with_horns",
+      "file": "stickers/angry_face_with_horns.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "angry",
+        "face",
+        "with",
+        "horns"
+      ],
+      "bytes": 59907
+    },
+    {
+      "slug": "anguished_face",
+      "file": "stickers/anguished_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "anguished",
+        "face"
+      ],
+      "bytes": 53687
+    },
+    {
+      "slug": "ant",
+      "file": "stickers/ant.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "ant"
+      ],
+      "bytes": 54566
+    },
+    {
+      "slug": "antenna_bars",
+      "file": "stickers/antenna_bars.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "antenna",
+        "bars"
+      ],
+      "bytes": 35149
+    },
+    {
+      "slug": "anxious_face_with_sweat",
+      "file": "stickers/anxious_face_with_sweat.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "anxious",
+        "face",
+        "with",
+        "sweat"
+      ],
+      "bytes": 58947
+    },
+    {
+      "slug": "aquarius",
+      "file": "stickers/aquarius.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "aquarius"
+      ],
+      "bytes": 47805
+    },
+    {
+      "slug": "aries",
+      "file": "stickers/aries.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "aries"
+      ],
+      "bytes": 42237
+    },
+    {
+      "slug": "articulated_lorry",
+      "file": "stickers/articulated_lorry.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "articulated",
+        "lorry"
+      ],
+      "bytes": 51502
+    },
+    {
+      "slug": "artist_palette",
+      "file": "stickers/artist_palette.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "artist",
+        "palette"
+      ],
+      "bytes": 51981
+    },
+    {
+      "slug": "astonished_face",
+      "file": "stickers/astonished_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "astonished",
+        "face"
+      ],
+      "bytes": 53172
+    },
+    {
+      "slug": "atm_sign",
+      "file": "stickers/atm_sign.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "atm",
+        "sign"
+      ],
+      "bytes": 39432
+    },
+    {
+      "slug": "atom_symbol",
+      "file": "stickers/atom_symbol.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "atom",
+        "symbol"
+      ],
+      "bytes": 57075
+    },
+    {
+      "slug": "auto_rickshaw",
+      "file": "stickers/auto_rickshaw.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "auto",
+        "rickshaw"
+      ],
+      "bytes": 44738
+    },
+    {
+      "slug": "automobile",
+      "file": "stickers/automobile.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "automobile"
+      ],
+      "bytes": 44485
+    },
+    {
+      "slug": "avocado",
+      "file": "stickers/avocado.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "avocado"
+      ],
+      "bytes": 53108
+    },
+    {
+      "slug": "axe",
+      "file": "stickers/axe.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "axe"
+      ],
+      "bytes": 35956
+    },
+    {
+      "slug": "baby_bottle",
+      "file": "stickers/baby_bottle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "baby",
+        "bottle"
+      ],
+      "bytes": 50024
+    },
+    {
+      "slug": "baby_chick",
+      "file": "stickers/baby_chick.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "baby",
+        "chick"
+      ],
+      "bytes": 40598
+    },
+    {
+      "slug": "baby_symbol",
+      "file": "stickers/baby_symbol.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "baby",
+        "symbol"
+      ],
+      "bytes": 41974
+    },
+    {
+      "slug": "back_arrow",
+      "file": "stickers/back_arrow.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "back",
+        "arrow"
+      ],
+      "bytes": 53987
+    },
+    {
+      "slug": "backpack",
+      "file": "stickers/backpack.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "backpack"
+      ],
+      "bytes": 46308
+    },
+    {
+      "slug": "bacon",
+      "file": "stickers/bacon.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bacon"
+      ],
+      "bytes": 47342
+    },
+    {
+      "slug": "badger",
+      "file": "stickers/badger.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "badger"
+      ],
+      "bytes": 37924
+    },
+    {
+      "slug": "badminton",
+      "file": "stickers/badminton.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "badminton"
+      ],
+      "bytes": 50777
+    },
+    {
+      "slug": "bagel",
+      "file": "stickers/bagel.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bagel"
+      ],
+      "bytes": 58013
+    },
+    {
+      "slug": "baggage_claim",
+      "file": "stickers/baggage_claim.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "baggage",
+        "claim"
+      ],
+      "bytes": 37995
+    },
+    {
+      "slug": "baguette_bread",
+      "file": "stickers/baguette_bread.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "baguette",
+        "bread"
+      ],
+      "bytes": 35739
+    },
+    {
+      "slug": "balance_scale",
+      "file": "stickers/balance_scale.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "balance",
+        "scale"
+      ],
+      "bytes": 47951
+    },
+    {
+      "slug": "ballet_shoes",
+      "file": "stickers/ballet_shoes.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "ballet",
+        "shoes"
+      ],
+      "bytes": 62993
+    },
+    {
+      "slug": "balloon",
+      "file": "stickers/balloon.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "balloon"
+      ],
+      "bytes": 38068
+    },
+    {
+      "slug": "ballot_box_with_ballot",
+      "file": "stickers/ballot_box_with_ballot.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "ballot",
+        "box",
+        "with",
+        "ballot"
+      ],
+      "bytes": 33430
+    },
+    {
+      "slug": "banana",
+      "file": "stickers/banana.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "banana"
+      ],
+      "bytes": 40522
+    },
+    {
+      "slug": "banjo",
+      "file": "stickers/banjo.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "banjo"
+      ],
+      "bytes": 47721
+    },
+    {
+      "slug": "bank",
+      "file": "stickers/bank.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bank"
+      ],
+      "bytes": 58043
+    },
+    {
+      "slug": "bar_chart",
+      "file": "stickers/bar_chart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bar",
+        "chart"
+      ],
+      "bytes": 45217
+    },
+    {
+      "slug": "barber_pole",
+      "file": "stickers/barber_pole.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "barber",
+        "pole"
+      ],
+      "bytes": 38447
+    },
+    {
+      "slug": "baseball",
+      "file": "stickers/baseball.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "baseball"
+      ],
+      "bytes": 58852
+    },
+    {
+      "slug": "basket",
+      "file": "stickers/basket.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "basket"
+      ],
+      "bytes": 56244
+    },
+    {
+      "slug": "basketball",
+      "file": "stickers/basketball.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "basketball"
+      ],
+      "bytes": 59736
+    },
+    {
+      "slug": "bat",
+      "file": "stickers/bat.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bat"
+      ],
+      "bytes": 43973
+    },
+    {
+      "slug": "bathtub",
+      "file": "stickers/bathtub.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bathtub"
+      ],
+      "bytes": 43749
+    },
+    {
+      "slug": "battery",
+      "file": "stickers/battery.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "battery"
+      ],
+      "bytes": 25257
+    },
+    {
+      "slug": "beach_with_umbrella",
+      "file": "stickers/beach_with_umbrella.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beach",
+        "with",
+        "umbrella"
+      ],
+      "bytes": 49588
+    },
+    {
+      "slug": "beaming_face_with_smiling_eyes",
+      "file": "stickers/beaming_face_with_smiling_eyes.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beaming",
+        "face",
+        "with",
+        "smiling",
+        "eyes"
+      ],
+      "bytes": 52302
+    },
+    {
+      "slug": "beans",
+      "file": "stickers/beans.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beans"
+      ],
+      "bytes": 52123
+    },
+    {
+      "slug": "bear",
+      "file": "stickers/bear.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bear"
+      ],
+      "bytes": 56139
+    },
+    {
+      "slug": "beating_heart",
+      "file": "stickers/beating_heart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beating",
+        "heart"
+      ],
+      "bytes": 51002
+    },
+    {
+      "slug": "beaver",
+      "file": "stickers/beaver.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beaver"
+      ],
+      "bytes": 53739
+    },
+    {
+      "slug": "bed",
+      "file": "stickers/bed.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bed"
+      ],
+      "bytes": 27896
+    },
+    {
+      "slug": "beer_mug",
+      "file": "stickers/beer_mug.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beer",
+        "mug"
+      ],
+      "bytes": 44466
+    },
+    {
+      "slug": "beetle",
+      "file": "stickers/beetle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beetle"
+      ],
+      "bytes": 61731
+    },
+    {
+      "slug": "bell",
+      "file": "stickers/bell.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bell"
+      ],
+      "bytes": 39898
+    },
+    {
+      "slug": "bell_pepper",
+      "file": "stickers/bell_pepper.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bell",
+        "pepper"
+      ],
+      "bytes": 50313
+    },
+    {
+      "slug": "bell_with_slash",
+      "file": "stickers/bell_with_slash.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bell",
+        "with",
+        "slash"
+      ],
+      "bytes": 47827
+    },
+    {
+      "slug": "bellhop_bell",
+      "file": "stickers/bellhop_bell.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bellhop",
+        "bell"
+      ],
+      "bytes": 40079
+    },
+    {
+      "slug": "bento_box",
+      "file": "stickers/bento_box.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bento",
+        "box"
+      ],
+      "bytes": 42297
+    },
+    {
+      "slug": "beverage_box",
+      "file": "stickers/beverage_box.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "beverage",
+        "box"
+      ],
+      "bytes": 31731
+    },
+    {
+      "slug": "bicycle",
+      "file": "stickers/bicycle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bicycle"
+      ],
+      "bytes": 53194
+    },
+    {
+      "slug": "billed_cap",
+      "file": "stickers/billed_cap.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "billed",
+        "cap"
+      ],
+      "bytes": 35569
+    },
+    {
+      "slug": "biohazard",
+      "file": "stickers/biohazard.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "biohazard"
+      ],
+      "bytes": 55542
+    },
+    {
+      "slug": "bird",
+      "file": "stickers/bird.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bird"
+      ],
+      "bytes": 46594
+    },
+    {
+      "slug": "birthday_cake",
+      "file": "stickers/birthday_cake.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "birthday",
+        "cake"
+      ],
+      "bytes": 53164
+    },
+    {
+      "slug": "bison",
+      "file": "stickers/bison.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bison"
+      ],
+      "bytes": 52276
+    },
+    {
+      "slug": "biting_lip",
+      "file": "stickers/biting_lip.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "biting",
+        "lip"
+      ],
+      "bytes": 37514
+    },
+    {
+      "slug": "black_cat",
+      "file": "stickers/black_cat.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "cat"
+      ],
+      "bytes": 51335
+    },
+    {
+      "slug": "black_circle",
+      "file": "stickers/black_circle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "circle"
+      ],
+      "bytes": 48140
+    },
+    {
+      "slug": "black_heart",
+      "file": "stickers/black_heart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "heart"
+      ],
+      "bytes": 44095
+    },
+    {
+      "slug": "black_large_square",
+      "file": "stickers/black_large_square.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "large",
+        "square"
+      ],
+      "bytes": 29183
+    },
+    {
+      "slug": "black_medium_small_square",
+      "file": "stickers/black_medium_small_square.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "medium",
+        "small",
+        "square"
+      ],
+      "bytes": 14903
+    },
+    {
+      "slug": "black_medium_square",
+      "file": "stickers/black_medium_square.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "medium",
+        "square"
+      ],
+      "bytes": 20506
+    },
+    {
+      "slug": "black_nib",
+      "file": "stickers/black_nib.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "nib"
+      ],
+      "bytes": 43048
+    },
+    {
+      "slug": "black_small_square",
+      "file": "stickers/black_small_square.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "small",
+        "square"
+      ],
+      "bytes": 9710
+    },
+    {
+      "slug": "black_square_button",
+      "file": "stickers/black_square_button.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "black",
+        "square",
+        "button"
+      ],
+      "bytes": 35710
+    },
+    {
+      "slug": "blackbird",
+      "file": "stickers/blackbird.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blackbird"
+      ],
+      "bytes": 46947
+    },
+    {
+      "slug": "blossom",
+      "file": "stickers/blossom.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blossom"
+      ],
+      "bytes": 43966
+    },
+    {
+      "slug": "blowfish",
+      "file": "stickers/blowfish.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blowfish"
+      ],
+      "bytes": 45652
+    },
+    {
+      "slug": "blue_book",
+      "file": "stickers/blue_book.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blue",
+        "book"
+      ],
+      "bytes": 21250
+    },
+    {
+      "slug": "blue_circle",
+      "file": "stickers/blue_circle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blue",
+        "circle"
+      ],
+      "bytes": 45765
+    },
+    {
+      "slug": "blue_heart",
+      "file": "stickers/blue_heart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blue",
+        "heart"
+      ],
+      "bytes": 41770
+    },
+    {
+      "slug": "blue_square",
+      "file": "stickers/blue_square.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blue",
+        "square"
+      ],
+      "bytes": 25278
+    },
+    {
+      "slug": "blueberries",
+      "file": "stickers/blueberries.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "blueberries"
+      ],
+      "bytes": 56730
+    },
+    {
+      "slug": "boar",
+      "file": "stickers/boar.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "boar"
+      ],
+      "bytes": 47868
+    },
+    {
+      "slug": "bone",
+      "file": "stickers/bone.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bone"
+      ],
+      "bytes": 40396
+    },
+    {
+      "slug": "bookmark",
+      "file": "stickers/bookmark.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bookmark"
+      ],
+      "bytes": 31149
+    },
+    {
+      "slug": "bookmark_tabs",
+      "file": "stickers/bookmark_tabs.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bookmark",
+        "tabs"
+      ],
+      "bytes": 42654
+    },
+    {
+      "slug": "books",
+      "file": "stickers/books.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "books"
+      ],
+      "bytes": 34503
     },
     {
       "slug": "books_study",
       "file": "stickers/books_study.png",
-      "backend": "fluent3d",
-      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 34503,
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
       "keywords": [
         "lezen",
         "reading",
@@ -172,42 +1176,1484 @@
         "vocabulary",
         "book",
         "course"
-      ]
+      ],
+      "bytes": 34503
+    },
+    {
+      "slug": "boomerang",
+      "file": "stickers/boomerang.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "boomerang"
+      ],
+      "bytes": 41231
+    },
+    {
+      "slug": "bottle_with_popping_cork",
+      "file": "stickers/bottle_with_popping_cork.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bottle",
+        "with",
+        "popping",
+        "cork"
+      ],
+      "bytes": 41940
+    },
+    {
+      "slug": "bouquet",
+      "file": "stickers/bouquet.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bouquet"
+      ],
+      "bytes": 58159
+    },
+    {
+      "slug": "bow_and_arrow",
+      "file": "stickers/bow_and_arrow.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bow",
+        "and",
+        "arrow"
+      ],
+      "bytes": 59488
+    },
+    {
+      "slug": "bowl_with_spoon",
+      "file": "stickers/bowl_with_spoon.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bowl",
+        "with",
+        "spoon"
+      ],
+      "bytes": 51471
+    },
+    {
+      "slug": "bowling",
+      "file": "stickers/bowling.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bowling"
+      ],
+      "bytes": 47481
+    },
+    {
+      "slug": "boxing_glove",
+      "file": "stickers/boxing_glove.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "boxing",
+        "glove"
+      ],
+      "bytes": 45470
+    },
+    {
+      "slug": "brain",
+      "file": "stickers/brain.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "brain"
+      ],
+      "bytes": 52552
+    },
+    {
+      "slug": "bread",
+      "file": "stickers/bread.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bread"
+      ],
+      "bytes": 45046
+    },
+    {
+      "slug": "brick",
+      "file": "stickers/brick.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "brick"
+      ],
+      "bytes": 53611
+    },
+    {
+      "slug": "bridge_at_night",
+      "file": "stickers/bridge_at_night.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bridge",
+        "at",
+        "night"
+      ],
+      "bytes": 59919
+    },
+    {
+      "slug": "briefcase",
+      "file": "stickers/briefcase.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "briefcase"
+      ],
+      "bytes": 34918
+    },
+    {
+      "slug": "briefs",
+      "file": "stickers/briefs.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "briefs"
+      ],
+      "bytes": 31591
+    },
+    {
+      "slug": "bright_button",
+      "file": "stickers/bright_button.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bright",
+        "button"
+      ],
+      "bytes": 51014
+    },
+    {
+      "slug": "broccoli",
+      "file": "stickers/broccoli.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "broccoli"
+      ],
+      "bytes": 56115
+    },
+    {
+      "slug": "broken_chain",
+      "file": "stickers/broken_chain.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "broken",
+        "chain"
+      ],
+      "bytes": 61401
+    },
+    {
+      "slug": "broken_heart",
+      "file": "stickers/broken_heart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "broken",
+        "heart"
+      ],
+      "bytes": 45080
+    },
+    {
+      "slug": "broom",
+      "file": "stickers/broom.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "broom"
+      ],
+      "bytes": 31087
+    },
+    {
+      "slug": "brown_circle",
+      "file": "stickers/brown_circle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "brown",
+        "circle"
+      ],
+      "bytes": 46034
+    },
+    {
+      "slug": "brown_heart",
+      "file": "stickers/brown_heart.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "brown",
+        "heart"
+      ],
+      "bytes": 42720
+    },
+    {
+      "slug": "brown_mushroom",
+      "file": "stickers/brown_mushroom.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "brown",
+        "mushroom"
+      ],
+      "bytes": 37563
+    },
+    {
+      "slug": "brown_square",
+      "file": "stickers/brown_square.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "brown",
+        "square"
+      ],
+      "bytes": 27899
+    },
+    {
+      "slug": "bubble_tea",
+      "file": "stickers/bubble_tea.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bubble",
+        "tea"
+      ],
+      "bytes": 35087
+    },
+    {
+      "slug": "bubbles",
+      "file": "stickers/bubbles.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bubbles"
+      ],
+      "bytes": 51655
+    },
+    {
+      "slug": "bucket",
+      "file": "stickers/bucket.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bucket"
+      ],
+      "bytes": 43080
+    },
+    {
+      "slug": "bug",
+      "file": "stickers/bug.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bug"
+      ],
+      "bytes": 48240
+    },
+    {
+      "slug": "building_construction",
+      "file": "stickers/building_construction.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "building",
+        "construction"
+      ],
+      "bytes": 49610
+    },
+    {
+      "slug": "bullet_train",
+      "file": "stickers/bullet_train.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bullet",
+        "train"
+      ],
+      "bytes": 41366
+    },
+    {
+      "slug": "bullseye",
+      "file": "stickers/bullseye.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bullseye"
+      ],
+      "bytes": 58566
+    },
+    {
+      "slug": "burrito",
+      "file": "stickers/burrito.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "burrito"
+      ],
+      "bytes": 50760
+    },
+    {
+      "slug": "bus",
+      "file": "stickers/bus.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bus"
+      ],
+      "bytes": 52097
+    },
+    {
+      "slug": "bus_stop",
+      "file": "stickers/bus_stop.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bus",
+        "stop"
+      ],
+      "bytes": 45308
+    },
+    {
+      "slug": "bust_in_silhouette",
+      "file": "stickers/bust_in_silhouette.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "bust",
+        "in",
+        "silhouette"
+      ],
+      "bytes": 42933
+    },
+    {
+      "slug": "busts_in_silhouette",
+      "file": "stickers/busts_in_silhouette.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "busts",
+        "in",
+        "silhouette"
+      ],
+      "bytes": 44423
+    },
+    {
+      "slug": "butter",
+      "file": "stickers/butter.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "butter"
+      ],
+      "bytes": 37751
+    },
+    {
+      "slug": "butterfly",
+      "file": "stickers/butterfly.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "butterfly"
+      ],
+      "bytes": 77832
+    },
+    {
+      "slug": "cactus",
+      "file": "stickers/cactus.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cactus"
+      ],
+      "bytes": 53348
+    },
+    {
+      "slug": "calendar",
+      "file": "stickers/calendar.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "calendar"
+      ],
+      "bytes": 49249
     },
     {
       "slug": "calendar_deadline",
       "file": "stickers/calendar_deadline.png",
-      "backend": "fluent3d",
-      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 49249,
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
       "keywords": [
         "deadline",
         "30 days",
         "4 months",
         "appointment",
         "afspraak"
-      ]
+      ],
+      "bytes": 49249
+    },
+    {
+      "slug": "camel",
+      "file": "stickers/camel.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "camel"
+      ],
+      "bytes": 47288
+    },
+    {
+      "slug": "camera",
+      "file": "stickers/camera.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "camera"
+      ],
+      "bytes": 42530
+    },
+    {
+      "slug": "camera_with_flash",
+      "file": "stickers/camera_with_flash.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "camera",
+        "with",
+        "flash"
+      ],
+      "bytes": 49650
+    },
+    {
+      "slug": "camping",
+      "file": "stickers/camping.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "camping"
+      ],
+      "bytes": 59509
+    },
+    {
+      "slug": "cancer",
+      "file": "stickers/cancer.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cancer"
+      ],
+      "bytes": 49512
+    },
+    {
+      "slug": "candle",
+      "file": "stickers/candle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "candle"
+      ],
+      "bytes": 25392
+    },
+    {
+      "slug": "candy",
+      "file": "stickers/candy.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "candy"
+      ],
+      "bytes": 51005
+    },
+    {
+      "slug": "canned_food",
+      "file": "stickers/canned_food.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "canned",
+        "food"
+      ],
+      "bytes": 33202
+    },
+    {
+      "slug": "canoe",
+      "file": "stickers/canoe.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "canoe"
+      ],
+      "bytes": 32399
+    },
+    {
+      "slug": "capricorn",
+      "file": "stickers/capricorn.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "capricorn"
+      ],
+      "bytes": 43948
+    },
+    {
+      "slug": "card_file_box",
+      "file": "stickers/card_file_box.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "card",
+        "file",
+        "box"
+      ],
+      "bytes": 39996
+    },
+    {
+      "slug": "card_index",
+      "file": "stickers/card_index.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "card",
+        "index"
+      ],
+      "bytes": 45130
+    },
+    {
+      "slug": "card_index_dividers",
+      "file": "stickers/card_index_dividers.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "card",
+        "index",
+        "dividers"
+      ],
+      "bytes": 30468
+    },
+    {
+      "slug": "carousel_horse",
+      "file": "stickers/carousel_horse.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "carousel",
+        "horse"
+      ],
+      "bytes": 61570
+    },
+    {
+      "slug": "carp_streamer",
+      "file": "stickers/carp_streamer.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "carp",
+        "streamer"
+      ],
+      "bytes": 56608
+    },
+    {
+      "slug": "carpentry_saw",
+      "file": "stickers/carpentry_saw.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "carpentry",
+        "saw"
+      ],
+      "bytes": 31464
+    },
+    {
+      "slug": "carrot",
+      "file": "stickers/carrot.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "carrot"
+      ],
+      "bytes": 49508
+    },
+    {
+      "slug": "castle",
+      "file": "stickers/castle.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "castle"
+      ],
+      "bytes": 43408
+    },
+    {
+      "slug": "cat",
+      "file": "stickers/cat.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cat"
+      ],
+      "bytes": 51463
+    },
+    {
+      "slug": "cat_face",
+      "file": "stickers/cat_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cat",
+        "face"
+      ],
+      "bytes": 49498
+    },
+    {
+      "slug": "cat_with_tears_of_joy",
+      "file": "stickers/cat_with_tears_of_joy.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cat",
+        "with",
+        "tears",
+        "of",
+        "joy"
+      ],
+      "bytes": 54357
+    },
+    {
+      "slug": "cat_with_wry_smile",
+      "file": "stickers/cat_with_wry_smile.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cat",
+        "with",
+        "wry",
+        "smile"
+      ],
+      "bytes": 51394
+    },
+    {
+      "slug": "chains",
+      "file": "stickers/chains.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chains"
+      ],
+      "bytes": 59805
+    },
+    {
+      "slug": "chair",
+      "file": "stickers/chair.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chair"
+      ],
+      "bytes": 35336
+    },
+    {
+      "slug": "chart_decreasing",
+      "file": "stickers/chart_decreasing.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chart",
+        "decreasing"
+      ],
+      "bytes": 52206
+    },
+    {
+      "slug": "chart_increasing",
+      "file": "stickers/chart_increasing.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chart",
+        "increasing"
+      ],
+      "bytes": 48950
+    },
+    {
+      "slug": "chart_increasing_with_yen",
+      "file": "stickers/chart_increasing_with_yen.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chart",
+        "increasing",
+        "with",
+        "yen"
+      ],
+      "bytes": 44266
+    },
+    {
+      "slug": "check_box_with_check",
+      "file": "stickers/check_box_with_check.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "check",
+        "box",
+        "with",
+        "check"
+      ],
+      "bytes": 32982
+    },
+    {
+      "slug": "check_mark",
+      "file": "stickers/check_mark.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "check",
+        "mark"
+      ],
+      "bytes": 36169
+    },
+    {
+      "slug": "check_mark_button",
+      "file": "stickers/check_mark_button.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "check",
+        "mark",
+        "button"
+      ],
+      "bytes": 40516
+    },
+    {
+      "slug": "cheese_wedge",
+      "file": "stickers/cheese_wedge.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cheese",
+        "wedge"
+      ],
+      "bytes": 36448
+    },
+    {
+      "slug": "cherries",
+      "file": "stickers/cherries.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cherries"
+      ],
+      "bytes": 59060
+    },
+    {
+      "slug": "cherry_blossom",
+      "file": "stickers/cherry_blossom.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cherry",
+        "blossom"
+      ],
+      "bytes": 49990
+    },
+    {
+      "slug": "chess_pawn",
+      "file": "stickers/chess_pawn.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chess",
+        "pawn"
+      ],
+      "bytes": 35691
+    },
+    {
+      "slug": "chestnut",
+      "file": "stickers/chestnut.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chestnut"
+      ],
+      "bytes": 40878
+    },
+    {
+      "slug": "chicken",
+      "file": "stickers/chicken.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chicken"
+      ],
+      "bytes": 46193
+    },
+    {
+      "slug": "children_crossing",
+      "file": "stickers/children_crossing.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "children",
+        "crossing"
+      ],
+      "bytes": 35131
+    },
+    {
+      "slug": "chipmunk",
+      "file": "stickers/chipmunk.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chipmunk"
+      ],
+      "bytes": 54766
+    },
+    {
+      "slug": "chocolate_bar",
+      "file": "stickers/chocolate_bar.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chocolate",
+        "bar"
+      ],
+      "bytes": 45481
+    },
+    {
+      "slug": "chopsticks",
+      "file": "stickers/chopsticks.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "chopsticks"
+      ],
+      "bytes": 32012
+    },
+    {
+      "slug": "christmas_tree",
+      "file": "stickers/christmas_tree.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "christmas",
+        "tree"
+      ],
+      "bytes": 41811
+    },
+    {
+      "slug": "church",
+      "file": "stickers/church.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "church"
+      ],
+      "bytes": 55114
+    },
+    {
+      "slug": "cinema",
+      "file": "stickers/cinema.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cinema"
+      ],
+      "bytes": 37371
+    },
+    {
+      "slug": "circled_m",
+      "file": "stickers/circled_m.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "circled"
+      ],
+      "bytes": 45537
+    },
+    {
+      "slug": "circus_tent",
+      "file": "stickers/circus_tent.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "circus",
+        "tent"
+      ],
+      "bytes": 53545
+    },
+    {
+      "slug": "cityscape",
+      "file": "stickers/cityscape.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cityscape"
+      ],
+      "bytes": 37721
+    },
+    {
+      "slug": "cityscape_at_dusk",
+      "file": "stickers/cityscape_at_dusk.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cityscape",
+        "at",
+        "dusk"
+      ],
+      "bytes": 32028
+    },
+    {
+      "slug": "cl_button",
+      "file": "stickers/cl_button.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cl",
+        "button"
+      ],
+      "bytes": 37069
+    },
+    {
+      "slug": "clamp",
+      "file": "stickers/clamp.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clamp"
+      ],
+      "bytes": 38473
+    },
+    {
+      "slug": "clapper_board",
+      "file": "stickers/clapper_board.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clapper",
+        "board"
+      ],
+      "bytes": 38940
+    },
+    {
+      "slug": "classical_building",
+      "file": "stickers/classical_building.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "classical",
+        "building"
+      ],
+      "bytes": 50833
+    },
+    {
+      "slug": "clinking_beer_mugs",
+      "file": "stickers/clinking_beer_mugs.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clinking",
+        "beer",
+        "mugs"
+      ],
+      "bytes": 52209
+    },
+    {
+      "slug": "clinking_glasses",
+      "file": "stickers/clinking_glasses.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clinking",
+        "glasses"
+      ],
+      "bytes": 41284
+    },
+    {
+      "slug": "clipboard",
+      "file": "stickers/clipboard.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clipboard"
+      ],
+      "bytes": 36309
+    },
+    {
+      "slug": "clockwise_vertical_arrows",
+      "file": "stickers/clockwise_vertical_arrows.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clockwise",
+        "vertical",
+        "arrows"
+      ],
+      "bytes": 38900
+    },
+    {
+      "slug": "closed_book",
+      "file": "stickers/closed_book.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "closed",
+        "book"
+      ],
+      "bytes": 22344
+    },
+    {
+      "slug": "closed_umbrella",
+      "file": "stickers/closed_umbrella.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "closed",
+        "umbrella"
+      ],
+      "bytes": 47923
+    },
+    {
+      "slug": "cloud",
+      "file": "stickers/cloud.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cloud"
+      ],
+      "bytes": 30174
+    },
+    {
+      "slug": "cloud_with_lightning",
+      "file": "stickers/cloud_with_lightning.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cloud",
+        "with",
+        "lightning"
+      ],
+      "bytes": 57682
+    },
+    {
+      "slug": "cloud_with_lightning_and_rain",
+      "file": "stickers/cloud_with_lightning_and_rain.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cloud",
+        "with",
+        "lightning",
+        "and",
+        "rain"
+      ],
+      "bytes": 71294
+    },
+    {
+      "slug": "cloud_with_rain",
+      "file": "stickers/cloud_with_rain.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cloud",
+        "with",
+        "rain"
+      ],
+      "bytes": 45634
+    },
+    {
+      "slug": "cloud_with_snow",
+      "file": "stickers/cloud_with_snow.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cloud",
+        "with",
+        "snow"
+      ],
+      "bytes": 42342
+    },
+    {
+      "slug": "clown_face",
+      "file": "stickers/clown_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clown",
+        "face"
+      ],
+      "bytes": 77770
+    },
+    {
+      "slug": "club_suit",
+      "file": "stickers/club_suit.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "club",
+        "suit"
+      ],
+      "bytes": 47738
+    },
+    {
+      "slug": "clutch_bag",
+      "file": "stickers/clutch_bag.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "clutch",
+        "bag"
+      ],
+      "bytes": 35383
+    },
+    {
+      "slug": "coat",
+      "file": "stickers/coat.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "coat"
+      ],
+      "bytes": 46620
+    },
+    {
+      "slug": "cockroach",
+      "file": "stickers/cockroach.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cockroach"
+      ],
+      "bytes": 57770
+    },
+    {
+      "slug": "cocktail_glass",
+      "file": "stickers/cocktail_glass.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cocktail",
+        "glass"
+      ],
+      "bytes": 34799
+    },
+    {
+      "slug": "coconut",
+      "file": "stickers/coconut.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "coconut"
+      ],
+      "bytes": 55775
+    },
+    {
+      "slug": "coin",
+      "file": "stickers/coin.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "coin"
+      ],
+      "bytes": 49762
+    },
+    {
+      "slug": "cold_face",
+      "file": "stickers/cold_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cold",
+        "face"
+      ],
+      "bytes": 55140
+    },
+    {
+      "slug": "collision",
+      "file": "stickers/collision.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "collision"
+      ],
+      "bytes": 50581
+    },
+    {
+      "slug": "comet",
+      "file": "stickers/comet.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "comet"
+      ],
+      "bytes": 40384
+    },
+    {
+      "slug": "compass",
+      "file": "stickers/compass.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "compass"
+      ],
+      "bytes": 74511
+    },
+    {
+      "slug": "computer_disk",
+      "file": "stickers/computer_disk.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "computer",
+        "disk"
+      ],
+      "bytes": 42803
+    },
+    {
+      "slug": "computer_mouse",
+      "file": "stickers/computer_mouse.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "computer",
+        "mouse"
+      ],
+      "bytes": 28064
+    },
+    {
+      "slug": "confetti_ball",
+      "file": "stickers/confetti_ball.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "confetti",
+        "ball"
+      ],
+      "bytes": 56832
+    },
+    {
+      "slug": "confounded_face",
+      "file": "stickers/confounded_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "confounded",
+        "face"
+      ],
+      "bytes": 57523
+    },
+    {
+      "slug": "confused_face",
+      "file": "stickers/confused_face.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "confused",
+        "face"
+      ],
+      "bytes": 52842
+    },
+    {
+      "slug": "construction",
+      "file": "stickers/construction.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "construction"
+      ],
+      "bytes": 36553
+    },
+    {
+      "slug": "control_knobs",
+      "file": "stickers/control_knobs.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "control",
+        "knobs"
+      ],
+      "bytes": 53594
+    },
+    {
+      "slug": "convenience_store",
+      "file": "stickers/convenience_store.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "convenience",
+        "store"
+      ],
+      "bytes": 44519
+    },
+    {
+      "slug": "cooked_rice",
+      "file": "stickers/cooked_rice.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cooked",
+        "rice"
+      ],
+      "bytes": 55120
+    },
+    {
+      "slug": "cookie",
+      "file": "stickers/cookie.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cookie"
+      ],
+      "bytes": 52247
+    },
+    {
+      "slug": "cooking",
+      "file": "stickers/cooking.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cooking"
+      ],
+      "bytes": 46983
+    },
+    {
+      "slug": "cool_button",
+      "file": "stickers/cool_button.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "cool",
+        "button"
+      ],
+      "bytes": 39270
+    },
+    {
+      "slug": "copyright",
+      "file": "stickers/copyright.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "copyright"
+      ],
+      "bytes": 68454
+    },
+    {
+      "slug": "coral",
+      "file": "stickers/coral.png",
+      "backend": "fluent3d",
+      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+      "keywords": [
+        "coral"
+      ],
+      "bytes": 57234
+    },
+    {
+      "slug": "culture_nl",
+      "file": "stickers/culture_nl.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "culture",
+        "history",
+        "holiday",
+        "koningsdag",
+        "netherlands"
+      ],
+      "bytes": 207879
+    },
+    {
+      "slug": "exam_pass",
+      "file": "stickers/exam_pass.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "exam",
+        "duo",
+        "inburgering",
+        "pass",
+        "cta"
+      ],
+      "bytes": 175928
+    },
+    {
+      "slug": "grammar_chat",
+      "file": "stickers/grammar_chat.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "grammar",
+        "want",
+        "omdat",
+        "spreken",
+        "phrase"
+      ],
+      "bytes": 145485
+    },
+    {
+      "slug": "headphones_listen",
+      "file": "stickers/headphones_listen.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "luisteren",
+        "listening",
+        "audio",
+        "podcast",
+        "dialogue"
+      ],
+      "bytes": 51353
+    },
+    {
+      "slug": "healthcare",
+      "file": "stickers/healthcare.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "health",
+        "huisarts",
+        "doctor",
+        "medical"
+      ],
+      "bytes": 224724
     },
     {
       "slug": "hospital_112",
       "file": "stickers/hospital_112.png",
-      "backend": "fluent3d",
-      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 48688,
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
       "keywords": [
         "112",
         "emergency",
         "huisartsenpost",
         "hospital",
         "spoed"
-      ]
+      ],
+      "bytes": 48688
+    },
+    {
+      "slug": "housing",
+      "file": "stickers/housing.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "house",
+        "housing",
+        "rent",
+        "huur",
+        "gemeente",
+        "bsn"
+      ],
+      "bytes": 145841
     },
     {
       "slug": "mail_duo",
       "file": "stickers/mail_duo.png",
-      "backend": "fluent3d",
-      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 32508,
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
       "keywords": [
         "schrijven",
         "email",
@@ -215,21 +2661,94 @@
         "brief",
         "duo",
         "digid"
-      ]
+      ],
+      "bytes": 32508
     },
     {
-      "slug": "headphones_listen",
-      "file": "stickers/headphones_listen.png",
-      "backend": "fluent3d",
-      "license": "MIT (Microsoft Fluent UI Emoji 3D)",
-      "bytes": 51353,
+      "slug": "money_tax",
+      "file": "stickers/money_tax.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
       "keywords": [
-        "luisteren",
-        "listening",
-        "audio",
-        "podcast",
-        "dialogue"
-      ]
+        "tax",
+        "belasting",
+        "salary",
+        "eigen risico",
+        "toeslag",
+        "euro"
+      ],
+      "bytes": 49120
+    },
+    {
+      "slug": "recycling",
+      "file": "stickers/recycling.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "waste",
+        "bin",
+        "afval",
+        "gft",
+        "pmd",
+        "recycle"
+      ],
+      "bytes": 50906
+    },
+    {
+      "slug": "time_clock",
+      "file": "stickers/time_clock.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "time",
+        "clock",
+        "half drie",
+        "uur",
+        "laat"
+      ],
+      "bytes": 242335
+    },
+    {
+      "slug": "train_ns",
+      "file": "stickers/train_ns.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "train",
+        "ns",
+        "ov-chipkaart",
+        "station",
+        "uitchecken"
+      ],
+      "bytes": 41485
+    },
+    {
+      "slug": "transport",
+      "file": "stickers/transport.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "bike",
+        "fiets",
+        "cycle",
+        "transport"
+      ],
+      "bytes": 230585
+    },
+    {
+      "slug": "work_ona",
+      "file": "stickers/work_ona.png",
+      "backend": "existing",
+      "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+      "keywords": [
+        "work",
+        "ona",
+        "job",
+        "cv",
+        "office",
+        "contract"
+      ],
+      "bytes": 216068
     }
   ]
 }

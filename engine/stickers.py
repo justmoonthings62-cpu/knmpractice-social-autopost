@@ -15,8 +15,10 @@ with a crisp white vinyl die-cut border and soft studio drop shadow.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import math
+import re
 import shutil
 import subprocess
 import urllib.parse
@@ -385,10 +387,112 @@ def build_curriculum_pack(*, backend: str = "auto", overwrite: bool = False) -> 
     return manifest
 
 
+def _slugify(name: str) -> str:
+    s = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+    return s or "sticker"
+
+
+def build_bulk_fluent_pack(target_count: int = 250, *, workers: int = 10) -> dict[str, Any]:
+    """
+    Build a commercial-safe (MIT) 3D die-cut sticker pack of `target_count` PNGs in public/stickers/.
+    Keeps all existing stickers in public/stickers/ and fills remaining slots from Microsoft's official
+    MIT-licensed `fluentui-emoji` 3D catalog, converting every asset into a uniform 512x512 die-cut PNG.
+    """
+    STICKERS_DIR.mkdir(parents=True, exist_ok=True)
+    RAW_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+
+    # Start with any already-present stickers (e.g., the 16 curriculum hero stickers)
+    existing_pngs = sorted(p for p in STICKERS_DIR.glob("*.png"))
+    entries_by_slug: dict[str, dict[str, Any]] = {}
+    for p in existing_pngs:
+        slug = p.stem
+        kws = FLUENT_3D_CATALOG.get(slug, ("", "", slug.split("_"), "star"))[2]
+        entries_by_slug[slug] = {
+            "slug": slug,
+            "file": f"stickers/{p.name}",
+            "backend": "existing",
+            "license": "Commercial-Safe (MIT / CC0 / Session Asset)",
+            "keywords": kws,
+            "bytes": p.stat().st_size,
+        }
+
+    needed = max(0, target_count - len(entries_by_slug))
+    if needed > 0:
+        # Fetch full asset directory listing from Microsoft Fluent UI Emoji (MIT License)
+        api_url = "https://api.github.com/repos/microsoft/fluentui-emoji/git/trees/main?recursive=1"
+        req = urllib.request.Request(api_url, headers={"User-Agent": "JMT-Sticker-Generator/1.0 (MIT)"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            tree_data = json.loads(resp.read().decode("utf-8"))
+
+        # Collect direct `assets/<Folder>/3D/<file>_3d.png` paths (skips skin-tone subfolders cleanly)
+        candidates: list[tuple[str, str, str]] = []
+        skip_words = ("flag", "blood", "cigarette", "coffin", "funeral", "skull", "syringe", "pill", "dagger", "gun", "bomb", "knife", "middle_finger", "bikini", "underwear", "pregnant", "kiss")
+        for node in tree_data.get("tree", []):
+            path = node.get("path", "")
+            if not path.startswith("assets/") or not path.endswith("_3d.png"):
+                continue
+            parts = path.split("/")
+            # Exact structure: assets/<Folder>/3D/<file>_3d.png (4 parts = default non-skin-tone asset)
+            if len(parts) != 4 or parts[2] != "3D":
+                continue
+            folder, fname = parts[1], parts[3]
+            slug = _slugify(folder)
+            if slug in entries_by_slug or any(sw in slug for sw in skip_words):
+                continue
+            candidates.append((slug, folder, fname))
+
+        selected = candidates[:needed]
+        print(f"🎨 Building {len(selected)} new MIT Fluent 3D die-cut stickers (workers={workers})...")
+
+        def _build_one(item: tuple[str, str, str]) -> dict[str, Any] | None:
+            slug, folder, fname = item
+            dst = STICKERS_DIR / f"{slug}.png"
+            try:
+                raw = fetch_fluent_3d(folder, fname, RAW_CACHE_DIR / f"{slug}_fluent.png")
+                make_diecut_sticker(raw, dst, remove_white_bg=False)
+                return {
+                    "slug": slug,
+                    "file": f"stickers/{dst.name}",
+                    "backend": "fluent3d",
+                    "license": "MIT (Microsoft Fluent UI Emoji 3D)",
+                    "keywords": [w for w in slug.split("_") if len(w) > 1],
+                    "bytes": dst.stat().st_size,
+                }
+            except Exception as exc:
+                print(f"  ⚠ Skipped {slug}: {exc}")
+                return None
+
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+            for res in pool.map(_build_one, selected):
+                if res:
+                    entries_by_slug[res["slug"]] = res
+
+        # If any downloads failed, top up with remaining candidates
+        rem_idx = needed
+        while len(entries_by_slug) < target_count and rem_idx < len(candidates):
+            res = _build_one(candidates[rem_idx])
+            rem_idx += 1
+            if res:
+                entries_by_slug[res["slug"]] = res
+
+    ordered = sorted(entries_by_slug.values(), key=lambda x: x["slug"])
+    manifest = {
+        "packName": f"knmpractice.nl Commercial-Safe 3D Sticker Pack ({len(ordered)} Stickers)",
+        "commercialSafePolicy": "100% Commercial-Safe ($0, MIT / Apache-2.0 / CC0)",
+        "stickerCount": len(ordered),
+        "stickers": ordered,
+    }
+    manifest_path = STICKERS_DIR / "pack_manifest.json"
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return manifest
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Commercial-Safe ($0) 3D Die-Cut Sticker Pack Generator")
     parser.add_argument("--list", action="store_true", help="List available curriculum sticker presets and local PNGs")
     parser.add_argument("--build-curriculum", action="store_true", help="Build full 16-sticker Dutch Inburgering & KNM pack")
+    parser.add_argument("--build-pack", type=int, default=0, help="Build N commercial-safe 3D die-cut stickers (e.g., 250)")
+    parser.add_argument("--workers", type=int, default=10, help="Parallel workers for --build-pack")
     parser.add_argument("--name", type=str, help="Slug name for a single sticker to generate")
     parser.add_argument("--prompt", type=str, default="", help="Prompt for mflux local AI backend")
     parser.add_argument("--from-image", type=str, default="", help="Convert a local CC0/personal image into a die-cut sticker")
@@ -401,6 +505,11 @@ def main() -> None:
         for slug, (folder, _, kws, _) in FLUENT_3D_CATALOG.items():
             exists = "✓" if (STICKERS_DIR / f"{slug}.png").exists() else "·"
             print(f"  {exists} {slug:18s} | Fluent3D: {folder:18s} | {', '.join(kws[:4])}")
+        return
+
+    if args.build_pack > 0:
+        m = build_bulk_fluent_pack(target_count=args.build_pack, workers=args.workers)
+        print(f"✅ Bulk pack ready: {m['stickerCount']} stickers -> {STICKERS_DIR / 'pack_manifest.json'}")
         return
 
     if args.build_curriculum:
