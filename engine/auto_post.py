@@ -309,11 +309,14 @@ def publish_to_facebook(
 
     comment_id: str | None = None
     if first_comment:
-        c_res = _graph_request("POST", f"{post_id}/comments", {
-            "message": first_comment,
-            "access_token": token,
-        })
-        comment_id = c_res.get("id")
+        try:
+            c_res = _graph_request("POST", f"{post_id}/comments", {
+                "message": first_comment,
+                "access_token": token,
+            })
+            comment_id = c_res.get("id")
+        except Exception as exc:
+            print(f"  ⚠ Facebook post published ({post_id}), but first comment skipped (add pages_manage_engagement to enable): {exc}")
 
     return {
         "platform": "facebook",
