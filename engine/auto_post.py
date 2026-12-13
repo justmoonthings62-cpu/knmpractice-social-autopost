@@ -323,11 +323,16 @@ def publish_to_facebook(
     }
 
 
-def pick_next_due_item(queue_data: dict[str, Any], today_iso: str | None = None) -> dict[str, Any] | None:
-    """Return the first pending item whose scheduledDate is None or <= today (YYYY-MM-DD)."""
+def pick_next_due_item(
+    queue_data: dict[str, Any],
+    today_iso: str | None = None,
+    posted_ids: set[str] | None = None,
+) -> dict[str, Any] | None:
+    """Return the first pending item whose scheduledDate is None or <= today (YYYY-MM-DD) and not in posted_ids."""
     today = today_iso or dt.date.today().isoformat()
+    done = posted_ids or set()
     for item in queue_data.get("items", []):
-        if item.get("status") != "pending":
+        if item.get("status") != "pending" or item.get("id") in done:
             continue
         sched = item.get("scheduledDate")
         if not sched or str(sched) <= today:
@@ -340,27 +345,32 @@ def publish_next(
     *,
     dry_run: bool = False,
     platforms: list[str] | None = None,
+    state_file: Path | None = None,
 ) -> dict[str, Any]:
     """Publish the next due pending post in social_queue.json to Instagram & Facebook."""
     if not queue_path.exists():
         raise FileNotFoundError(f"Queue file not found: {queue_path}. Run with --init-queue first.")
 
     queue_data = json.loads(queue_path.read_text(encoding="utf-8"))
-    item = pick_next_due_item(queue_data)
+    state_data: dict[str, Any] = {"posted": {}}
+    if state_file and state_file.exists():
+        state_data = json.loads(state_file.read_text(encoding="utf-8"))
+    posted_ids = set(state_data.get("posted", {}).keys())
+
+    item = pick_next_due_item(queue_data, posted_ids=posted_ids)
     if not item:
         print("ℹ️ No pending posts due in social_queue.json.")
         return {"status": "idle", "published": False}
 
     target_platforms = platforms or ["instagram", "facebook"]
-    token = os.environ.get("META_ACCESS_TOKEN", "").strip()
-    ig_user_id = os.environ.get("IG_USER_ID", "").strip()
+    fallback_token = os.environ.get("META_ACCESS_TOKEN", "").strip()
+    ig_token = os.environ.get("IG_ACCESS_TOKEN", "").strip() or fallback_token
+    fb_token = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip() or fallback_token
+    ig_user_id = os.environ.get("IG_ACCOUNT_ID", "").strip() or os.environ.get("IG_USER_ID", "").strip()
     fb_page_id = os.environ.get("FB_PAGE_ID", "").strip()
     base_url = os.environ.get("PUBLIC_MEDIA_BASE_URL", "").strip()
-    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
-    branch = os.environ.get("GITHUB_REF_NAME", "main").strip() or "main"
-
-    if not dry_run and not token:
-        raise RuntimeError("Missing META_ACCESS_TOKEN environment variable / GitHub Secret.")
+    repo = os.environ.get("MEDIA_REPO", "").strip() or os.environ.get("GITHUB_REPOSITORY", "").strip()
+    branch = os.environ.get("MEDIA_BRANCH", "").strip() or os.environ.get("GITHUB_REF_NAME", "main").strip() or "main"
 
     image_urls = [
         build_public_media_url(s, base_url=base_url, repo=repo, branch=branch)
@@ -370,11 +380,11 @@ def publish_next(
 
     result: dict[str, Any] = {"id": item["id"], "dryRun": dry_run, "imageUrls": image_urls}
     if "instagram" in target_platforms:
-        if not dry_run and not ig_user_id:
-            raise RuntimeError("Missing IG_USER_ID environment variable / GitHub Secret.")
+        if not dry_run and (not ig_token or not ig_user_id):
+            raise RuntimeError("Missing IG_ACCESS_TOKEN/META_ACCESS_TOKEN or IG_ACCOUNT_ID/IG_USER_ID.")
         ig_res = publish_to_instagram(
-            ig_user_id or "IG_USER_ID",
-            token,
+            ig_user_id or "IG_ACCOUNT_ID",
+            ig_token,
             image_urls,
             item["caption"],
             dry_run=dry_run,
@@ -382,11 +392,11 @@ def publish_next(
         result["instagram"] = ig_res
 
     if "facebook" in target_platforms:
-        if not dry_run and not fb_page_id:
-            raise RuntimeError("Missing FB_PAGE_ID environment variable / GitHub Secret.")
+        if not dry_run and (not fb_token or not fb_page_id):
+            raise RuntimeError("Missing FB_PAGE_ACCESS_TOKEN/META_ACCESS_TOKEN or FB_PAGE_ID.")
         fb_res = publish_to_facebook(
             fb_page_id or "FB_PAGE_ID",
-            token,
+            fb_token,
             image_urls,
             item["caption"],
             first_comment=item.get("firstComment", ""),
@@ -395,14 +405,24 @@ def publish_next(
         result["facebook"] = fb_res
 
     if not dry_run:
-        item["status"] = "posted"
-        item["postedAt"] = dt.datetime.now(dt.timezone.utc).isoformat()
-        item["igMediaId"] = result.get("instagram", {}).get("id")
-        item["fbPostId"] = result.get("facebook", {}).get("postId")
-        item["fbCommentId"] = result.get("facebook", {}).get("commentId")
-        queue_data["updatedAt"] = dt.datetime.now(dt.timezone.utc).isoformat()
-        queue_path.write_text(json.dumps(queue_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"✅ Posted [{item['id']}] -> IG={item['igMediaId']} | FB={item['fbPostId']} (comment={item['fbCommentId']})")
+        now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
+        record = {
+            "postedAt": now_iso,
+            "igMediaId": result.get("instagram", {}).get("id"),
+            "fbPostId": result.get("facebook", {}).get("postId"),
+            "fbCommentId": result.get("facebook", {}).get("commentId"),
+        }
+        if state_file:
+            state_data.setdefault("posted", {})[item["id"]] = record
+            state_data["updatedAt"] = now_iso
+            state_file.parent.mkdir(parents=True, exist_ok=True)
+            state_file.write_text(json.dumps(state_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        else:
+            item["status"] = "posted"
+            item.update(record)
+            queue_data["updatedAt"] = now_iso
+            queue_path.write_text(json.dumps(queue_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"✅ Posted [{item['id']}] -> IG={record['igMediaId']} | FB={record['fbPostId']} (comment={record['fbCommentId']})")
     else:
         print(f"🧪 DRY RUN complete for [{item['id']}] ({len(image_urls)} slides). No live API calls made.")
 
@@ -417,6 +437,7 @@ def main() -> None:
     parser.add_argument("--publish-next", action="store_true", help="Publish the next pending post to IG & FB")
     parser.add_argument("--dry-run", action="store_true", help="Validate payloads & URLs without calling Meta API")
     parser.add_argument("--queue", type=str, default=str(DEFAULT_QUEUE_PATH), help="Path to social_queue.json")
+    parser.add_argument("--state-file", type=str, default="", help="Optional external posted-state JSON (for cross-repo workflows)")
     args = parser.parse_args()
 
     qpath = Path(args.queue)
@@ -430,7 +451,11 @@ def main() -> None:
         return
 
     if args.publish_next:
-        res = publish_next(qpath, dry_run=args.dry_run)
+        res = publish_next(
+            qpath,
+            dry_run=args.dry_run,
+            state_file=Path(args.state_file) if args.state_file else None,
+        )
         if args.dry_run:
             print(json.dumps(res, ensure_ascii=False, indent=2))
         return
