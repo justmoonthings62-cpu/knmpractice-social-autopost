@@ -441,16 +441,41 @@ def publish_next(
     return result
 
 
+def check_accounts() -> None:
+    """Read-only diagnostic: print connected Instagram @username + last 3 post permalinks, and Facebook Page name."""
+    fallback = os.environ.get("META_ACCESS_TOKEN", "").strip()
+    ig_tok = os.environ.get("IG_ACCESS_TOKEN", "").strip() or fallback
+    fb_tok = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip() or fallback
+    ig_id = os.environ.get("IG_ACCOUNT_ID", "").strip() or os.environ.get("IG_USER_ID", "").strip()
+    fb_id = os.environ.get("FB_PAGE_ID", "").strip()
+
+    if ig_tok and ig_id:
+        ig_info = _graph_request("GET", ig_id, {"fields": "username,name,media_count", "access_token": ig_tok})
+        print(f"Instagram account: @{ig_info.get('username')} ({ig_info.get('name')}) | media_count={ig_info.get('media_count')}")
+        media = _graph_request("GET", f"{ig_id}/media", {"fields": "id,media_type,timestamp,permalink,caption", "limit": "3", "access_token": ig_tok})
+        for m in media.get("data", []):
+            cap_preview = str(m.get("caption", "")).splitlines()[0][:60] if m.get("caption") else ""
+            print(f"  - [{m.get('media_type')}] {m.get('timestamp')} | {m.get('permalink')} | {cap_preview}")
+    if fb_tok and fb_id:
+        fb_info = _graph_request("GET", fb_id, {"fields": "name,link", "access_token": fb_tok})
+        print(f"Facebook Page: {fb_info.get('name')} ({fb_info.get('link')})")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Meta Graph API Auto-Poster for Instagram & Facebook ($0)")
     parser.add_argument("--init-queue", action="store_true", help="Scan output/*/social/* and populate social_queue.json")
     parser.add_argument("--only-dir", type=str, default="", help="Only enqueue a specific social pack directory")
     parser.add_argument("--reset-queue", action="store_true", help="Rebuild social_queue.json from scratch")
     parser.add_argument("--publish-next", action="store_true", help="Publish the next pending post to IG & FB")
+    parser.add_argument("--check-accounts", action="store_true", help="Read-only: print connected IG @username, recent permalinks, and FB Page")
     parser.add_argument("--dry-run", action="store_true", help="Validate payloads & URLs without calling Meta API")
     parser.add_argument("--queue", type=str, default=str(DEFAULT_QUEUE_PATH), help="Path to social_queue.json")
     parser.add_argument("--state-file", type=str, default="", help="Optional external posted-state JSON (for cross-repo workflows)")
     args = parser.parse_args()
+
+    if args.check_accounts:
+        check_accounts()
+        return
 
     qpath = Path(args.queue)
     if args.init_queue:
