@@ -313,6 +313,426 @@
       "slug": "duo_inburgering_a2_30_day_study_plan",
       "title": "30-Day Inburgering A2 Study Plan",
       "focus": "DUO A2 Study Roadmap: Week 1 master KNM society rules, Week 2 drill Lezen & Luisteren daily, Week 3 practice Schrijven & Spreken templates, Week 4 take full timed mock exams on knmpractice.nl."
+    },
+    {
+      "episodeNumber": 51,
+      "slug": "knm_12_provinces_and_randstad",
+      "title": "The 12 Dutch Provinces & Randstad",
+      "focus": "KNM Geography: the Netherlands has 12 provinces; the Randstad is the densely populated urban ring in the west (Amsterdam, Rotterdam, The Hague, Utrecht); Amsterdam is the capital, The Hague is the seat of government."
+    },
+    {
+      "episodeNumber": 52,
+      "slug": "knm_royal_family_prinsjesdag",
+      "title": "Dutch Royal Family & Prinsjesdag",
+      "focus": "KNM Politics: King Willem-Alexander is head of state with a ceremonial role (the ministers are politically responsible); on Prinsjesdag (third Tuesday of September), the King reads the Troonrede outlining the government's budget."
+    },
+    {
+      "episodeNumber": 53,
+      "slug": "knm_eerste_vs_tweede_kamer",
+      "title": "Eerste Kamer vs Tweede Kamer (KNM)",
+      "focus": "KNM Politics: Tweede Kamer (150 directly elected MPs) proposes and votes on laws and checks the cabinet; Eerste Kamer (75 senators elected by provincial councils) reviews laws for quality and constitutionality."
+    },
+    {
+      "episodeNumber": 54,
+      "slug": "knm_municipality_burgemeester",
+      "title": "How Your Gemeente & Mayor Work",
+      "focus": "KNM Government: the gemeente handles BRP registration, passports, waste, local permits, and bijstand; citizens elect the gemeenteraad every 4 years, while the burgemeester (mayor) is appointed by the Crown."
+    },
+    {
+      "episodeNumber": 55,
+      "slug": "knm_freedom_of_religion_nl",
+      "title": "Freedom of Religion in the Netherlands",
+      "focus": "KNM Core Values: everyone is free to practice any religion or no religion; church and state are separate (scheiding van kerk en staat); public and religious schools receive equal state funding."
+    },
+    {
+      "episodeNumber": 56,
+      "slug": "knm_equal_rights_lgbtq_marriage",
+      "title": "Equal Rights & Same-Sex Marriage (KNM)",
+      "focus": "KNM Core Values: men and women have equal legal rights; the Netherlands was the first country to legalize same-sex marriage (2001); discrimination based on gender or sexual orientation is illegal under Article 1."
+    },
+    {
+      "episodeNumber": 57,
+      "slug": "knm_youth_protection_veilig_thuis",
+      "title": "Child Safety & Veilig Thuis (KNM)",
+      "focus": "KNM Family & Law: physical punishment (hitting children) is illegal in the Netherlands; Veilig Thuis (0800-2000) is the free 24/7 advice and reporting line for domestic violence or child abuse."
+    },
+    {
+      "episodeNumber": 58,
+      "slug": "knm_organ_donation_donorregister",
+      "title": "Dutch Organ Donation (Donorregister)",
+      "focus": "KNM Healthcare & Law: every adult registered in the Netherlands is automatically entered in the Donorregister as 'no objection' unless they actively register Yes, No, or let family decide via DigiD."
+    },
+    {
+      "episodeNumber": 59,
+      "slug": "knm_dutch_public_library_bieb",
+      "title": "Dutch Public Libraries (De Bibliotheek)",
+      "focus": "KNM Daily Life: public libraries are free for children under 18, offer Dutch language practice cafés (Taalcafé), quiet study spaces, and computer/DigiD help desks (Informatiepunt Digitale Overheid)."
+    },
+    {
+      "episodeNumber": 60,
+      "slug": "knm_dutch_food_stamppot_borrel",
+      "title": "Dutch Food Culture: Lunch & Borrel",
+      "focus": "KNM Culture: traditional Dutch lunch is simple bread with cheese or hagelslag; warm dinner (avondeten) is often around 18:00; Friday afternoon drinks with colleagues or friends are called a borrel (vrijmibo)."
+    },
+    {
+      "episodeNumber": 61,
+      "slug": "knm_sinterklaas_vs_christmas",
+      "title": "Sinterklaas vs Christmas in NL (KNM)",
+      "focus": "KNM Holidays: Sinterklaas is celebrated on December 5 (pakjesavond) with poems (gedichten) and surprises; Christmas has two official days (Eerste en Tweede Kerstdag, Dec 25 & 26) focused on family dinners."
+    },
+    {
+      "episodeNumber": 62,
+      "slug": "knm_new_years_eve_oliebollen",
+      "title": "Dutch New Year's Eve Traditions",
+      "focus": "KNM Culture: Oud en Nieuw (Dec 31) features oliebollen and appelflappen, champagne at midnight, fireworks restrictions in many municipalities, and the Nieuwjaarsduik (New Year's cold sea dive) on January 1."
+    },
+    {
+      "episodeNumber": 63,
+      "slug": "knm_dutch_weather_buienradar",
+      "title": "Surviving Dutch Weather (KNM)",
+      "focus": "KNM Daily Life: the Netherlands has a maritime climate (mild winters, cool summers, frequent rain and wind); locals check Buienradar before cycling and wear waterproof layers year-round."
+    },
+    {
+      "episodeNumber": 64,
+      "slug": "knm_dutch_housing_types_explained",
+      "title": "Dutch Housing Types Explained",
+      "focus": "KNM Housing: rijtjeshuis/tussenwoning (terraced house), hoekwoning (corner house), appartement/flat, and vrijstaand huis (detached); staircases are often steep and narrow, and rentals are often delivered 'kaal' (unfurnished, sometimes without flooring)."
+    },
+    {
+      "episodeNumber": 65,
+      "slug": "knm_vve_homeowners_association",
+      "title": "What Is a VvE in the Netherlands?",
+      "focus": "KNM Housing: if you buy an apartment in NL, you automatically become a member of the Vereniging van Eigenaren (VvE), paying a monthly fee for shared roof, elevator, and building maintenance."
+    },
+    {
+      "episodeNumber": 66,
+      "slug": "knm_woz_and_municipal_taxes",
+      "title": "Municipal Taxes & WOZ-Waarde (KNM)",
+      "focus": "KNM Finance: residents pay annual municipal taxes (gemeentelijke belastingen) like afvalstoffenheffing (waste) and waterschapsbelasting (water board); homeowners also pay OZB based on their WOZ-waarde."
+    },
+    {
+      "episodeNumber": 67,
+      "slug": "knm_buying_house_hypotheek_notaris",
+      "title": "Buying a House in NL: Key Steps",
+      "focus": "KNM Housing: get a mortgage (hypotheek) via a bank or advisor, sign the purchase agreement (koopcontract) with a 3-day cooling-off period, and finalize ownership transfer at the notaris."
+    },
+    {
+      "episodeNumber": 68,
+      "slug": "knm_dutch_driving_license_cbr",
+      "title": "Dutch Driving License & CBR Rules",
+      "focus": "KNM Transport: EU licenses are valid in NL; non-EU residents generally have 185 days to exchange (if eligible via 30% ruling or treaty) or take CBR theory and practical exams."
+    },
+    {
+      "episodeNumber": 69,
+      "slug": "knm_car_insurance_wa_and_apk",
+      "title": "Owning a Car in NL: WA & APK Rules",
+      "focus": "KNM Transport: every car owner MUST have at least WA-verzekering (third-party liability), pay quarterly road tax (motorrijtuigenbelasting), and pass periodic APK safety inspections."
+    },
+    {
+      "episodeNumber": 70,
+      "slug": "knm_school_holidays_noord_midden_zuid",
+      "title": "Dutch School Holidays: 3 Regions",
+      "focus": "KNM Education: to avoid traffic jams, the Netherlands splits school holidays into 3 regions (Noord, Midden, Zuid); parents cannot take children out of school early without permission from the leerplichtambtenaar."
+    },
+    {
+      "episodeNumber": 71,
+      "slug": "knm_dutch_payslip_loonstrook",
+      "title": "How to Read a Dutch Payslip",
+      "focus": "KNM Work & Finance: brutoloon (gross salary) minus loonheffing (wage tax + social premiums) and pensioen equals nettoloon (net take-home pay); check your accrued vakantiedagen and vakantiegeld."
+    },
+    {
+      "episodeNumber": 72,
+      "slug": "knm_vakantiegeld_8_percent",
+      "title": "Vakantiegeld: Your 8% Dutch Bonus",
+      "focus": "KNM Work Rights: employees in the Netherlands are legally entitled to at least 8% vakantiegeld (holiday allowance) on top of gross annual salary, usually paid out once a year in May."
+    },
+    {
+      "episodeNumber": 73,
+      "slug": "knm_cao_collective_labor_agreement",
+      "title": "What Is a CAO in the Netherlands?",
+      "focus": "KNM Work: a Collectieve Arbeidsovereenkomst (CAO) is a sector-wide agreement between employers and unions setting minimum wages, vacation days, overtime pay, and notice periods."
+    },
+    {
+      "episodeNumber": 74,
+      "slug": "knm_vakbond_and_ondernemingsraad",
+      "title": "Dutch Unions (Vakbond) & Works Council",
+      "focus": "KNM Work: a vakbond (like FNV or CNV) negotiates CAOs and offers legal job support; companies with 50+ employees must have an Ondernemingsraad (OR, works council) representing staff."
+    },
+    {
+      "episodeNumber": 75,
+      "slug": "knm_zzp_freelancing_kvk_rules",
+      "title": "Freelancing (ZZP) & KvK Registration",
+      "focus": "KNM Work & ONA: self-employed workers (ZZP'ers) must register at the Kamer van Koophandel (KvK), receive a BTW-id for invoices, file quarterly VAT returns, and arrange their own insurance and pension."
+    },
+    {
+      "episodeNumber": 76,
+      "slug": "knm_btw_vat_rates_21_vs_9",
+      "title": "Dutch BTW (VAT): 21% vs 9% vs 0%",
+      "focus": "KNM Finance: standard Dutch VAT (BTW) is 21% on most goods/services; the reduced 9% rate applies to groceries, books, public transport, and hairdressers; some services like healthcare and education are exempt."
+    },
+    {
+      "episodeNumber": 77,
+      "slug": "knm_30_percent_ruling_basics",
+      "title": "The Dutch 30% Ruling Explained",
+      "focus": "KNM Finance: skilled migrants recruited from abroad who meet salary and expertise criteria may qualify for a tax-free allowance (historically 30% ruling) to cover extraterritorial costs, applied for jointly with the employer."
+    },
+    {
+      "episodeNumber": 78,
+      "slug": "knm_dutch_banking_ideal_tikkie",
+      "title": "Dutch Banking: iDEAL & Tikkie Culture",
+      "focus": "KNM Daily Life: online payments in NL mostly use iDEAL (direct bank transfer); friends split bills instantly using Tikkie payment links (even for small amounts like a coffee — totally normal in NL!)."
+    },
+    {
+      "episodeNumber": 79,
+      "slug": "knm_bkr_credit_registration_nl",
+      "title": "What Is BKR in the Netherlands?",
+      "focus": "KNM Finance: Bureau Krediet Registratie (BKR) tracks loans, credit cards, overdrafts, and phone installment plans over €250; a negative BKR record can block mortgages or rental approvals."
+    },
+    {
+      "episodeNumber": 80,
+      "slug": "knm_digid_mijnoverheid_berichtenbox",
+      "title": "DigiD & MijnOverheid Berichtenbox",
+      "focus": "KNM Admin: DigiD is your secure digital ID for Belastingdienst, DUO, UWV, and healthcare; activate the MijnOverheid Berichtenbox app to receive official government letters digitally."
+    },
+    {
+      "episodeNumber": 81,
+      "slug": "knm_ind_residence_permit_rules",
+      "title": "IND & Residence Permit Basics (KNM)",
+      "focus": "KNM Immigration: the IND (Immigratie- en Naturalisatiedienst) handles residence permits (verblijfsvergunning), renewals, and permanent residence; always apply for renewal before your card expires."
+    },
+    {
+      "episodeNumber": 82,
+      "slug": "knm_mvv_vs_verblijfsvergunning",
+      "title": "MVV vs Verblijfsvergunning Explained",
+      "focus": "KNM Immigration: an MVV is a provisional entry visa (valid 90 days) needed by many non-EU nationals to enter NL for long stays; once in NL, you collect your actual residence permit card (verblijfsvergunning) from the IND."
+    },
+    {
+      "episodeNumber": 83,
+      "slug": "knm_wet_inburgering_2021_vs_2013",
+      "title": "Wet Inburgering: 2021 vs 2013 Law",
+      "focus": "KNM Exam System: under Wet Inburgering 2021, municipalities create a personal PIP plan (B1, Education, or Z-route); those under the 2013 law or applying for naturalization/PR take the A2/B1 DUO exams including KNM."
+    },
+    {
+      "episodeNumber": 84,
+      "slug": "knm_duo_inburgeringslening_rules",
+      "title": "DUO Inburgering Loan & Deadlines",
+      "focus": "KNM Exam System: you generally have 3 years to complete inburgering; eligible learners can borrow from DUO (inburgeringslening) for courses/exams, and extensions exist if you prove sufficient effort."
+    },
+    {
+      "episodeNumber": 85,
+      "slug": "knm_volunteering_vrijwilligerswerk",
+      "title": "Volunteering (Vrijwilligerswerk) in NL",
+      "focus": "KNM Society & ONA: volunteering is hugely popular in the Netherlands (sports clubs, food banks, schools) and is a great way to practice Dutch, build a local network, and strengthen your Dutch CV."
+    },
+    {
+      "episodeNumber": 86,
+      "slug": "dutch_a2_er_plus_prepositions",
+      "title": "Dutch 'Er' + Prepositions (Erop/Erin)",
+      "focus": "Dutch A2 Grammar: instead of 'op het' or 'in het' for things, Dutch combines 'er' + preposition: 'Ik wacht erop' (I'm waiting for it), 'Ik denk eraan' (I'm thinking about it), 'Ik kijk ernaar'."
+    },
+    {
+      "episodeNumber": 87,
+      "slug": "dutch_a2_modal_verbs_word_order",
+      "title": "Dutch Modal Verbs: Kunnen & Moeten",
+      "focus": "Dutch A2 Grammar: with modal verbs (kunnen, moeten, willen, mogen, zullen), the modal verb goes in position 2 and the main infinitive moves to the very end: 'Ik moet morgen vroeg werken.'"
+    },
+    {
+      "episodeNumber": 88,
+      "slug": "dutch_a2_om_te_infinitive_clauses",
+      "title": "How to Use 'Om ... Te' in Dutch A2",
+      "focus": "Dutch A2 Grammar: use 'om ... te + infinitive' to express purpose ('in order to'): 'Ik leer Nederlands om het KNM-examen te halen.' Also after adjectives: 'Het is belangrijk om op tijd te komen.'"
+    },
+    {
+      "episodeNumber": 89,
+      "slug": "dutch_a2_subordinating_conjunctions",
+      "title": "4 Key Dutch Conjunctions (Verb End!)",
+      "focus": "Dutch A2 Grammar: words like 'omdat' (because), 'dat' (that), 'als' (if/when), and 'hoewel' (although) push the conjugated verb to the end of the clause: 'Ik denk dat hij morgen komt.'"
+    },
+    {
+      "episodeNumber": 90,
+      "slug": "dutch_a2_toen_vs_wanneer_vs_als",
+      "title": "Toen vs Wanneer vs Als in Dutch",
+      "focus": "Dutch A2 Grammar: use 'toen' ONLY for a single past event ('Toen ik in NL aankwam...'); use 'als' for present/future conditions or habits ('Als het regent...'); use 'wanneer' for questions ('Wanneer begint de les?')."
+    },
+    {
+      "episodeNumber": 91,
+      "slug": "dutch_a2_comparatives_superlatives",
+      "title": "Dutch Comparatives & Superlatives",
+      "focus": "Dutch A2 Grammar: add '-er' for comparative ('groter dan' = bigger than) and '-st' for superlative ('het grootst'); watch key irregulars: goed -> beter -> best, veel -> meer -> meest."
+    },
+    {
+      "episodeNumber": 92,
+      "slug": "dutch_a2_adjective_endings_e_rule",
+      "title": "Dutch Adjective '-e' Rule Made Simple",
+      "focus": "Dutch A2 Grammar: adjectives before nouns almost ALWAYS get '-e' ('de grote stad', 'het kleine huis'), EXCEPT with 'een' (or geen/mijn) + singular 'het'-word: 'een klein huis' (no -e!)."
+    },
+    {
+      "episodeNumber": 93,
+      "slug": "dutch_a2_reflexive_verbs_zich",
+      "title": "Dutch Reflexive Verbs (Zich Voelen)",
+      "focus": "Dutch A2 Grammar: common A2 reflexive verbs use me/je/zich/ons: 'Ik voel me niet lekker' (I don't feel well), 'Ik stel me voor' (I introduce myself), 'Hij vergist zich' (He is mistaken)."
+    },
+    {
+      "episodeNumber": 94,
+      "slug": "dutch_a2_staan_liggen_zitten",
+      "title": "Staan vs Liggen vs Zitten in Dutch",
+      "focus": "Dutch A2 Vocabulary: Dutch rarely says 'is' for object positions — upright objects 'staan' (de fles staat op tafel), flat objects 'liggen' (het boek ligt op bed), and things inside a bag/pocket 'zitten' (de sleutel zit in mijn tas)."
+    },
+    {
+      "episodeNumber": 95,
+      "slug": "dutch_a2_kennen_vs_weten",
+      "title": "Kennen vs Weten: Don't Mix Them!",
+      "focus": "Dutch A2 Vocabulary: use 'kennen' for people, places, or familiarity ('Ik ken Amsterdam'); use 'weten' for facts, answers, and clauses with 'dat/waar/hoe' ('Ik weet waar het station is')."
+    },
+    {
+      "episodeNumber": 96,
+      "slug": "dutch_a2_leren_vs_studeren",
+      "title": "Leren vs Studeren in Dutch A2",
+      "focus": "Dutch A2 Vocabulary: use 'studeren' for university/HBO degrees ('Ik studeer rechten'); use 'leren' for learning a skill, language, or studying for a test ('Ik leer Nederlands voor het examen')."
+    },
+    {
+      "episodeNumber": 97,
+      "slug": "dutch_a2_gaan_future_tense",
+      "title": "Talking About the Future with 'Gaan'",
+      "focus": "Dutch A2 Grammar: the easiest natural way to express future plans in Dutch is 'gaan' + infinitive at the end: 'Morgen ga ik een afspraak maken' (or simple present + time word: 'Morgen werk ik thuis')."
+    },
+    {
+      "episodeNumber": 98,
+      "slug": "dutch_a2_zou_polite_wishes",
+      "title": "Using 'Zou' for Polite Dutch & Wishes",
+      "focus": "Dutch A2 Speaking: 'Zou' softens requests and expresses wishes — 'Zou ik een afspraak mogen maken?' (Could I make an appointment?), 'Ik zou graag in Utrecht willen wonen.'"
+    },
+    {
+      "episodeNumber": 99,
+      "slug": "dutch_a2_imperative_giving_orders",
+      "title": "Dutch Imperative (Giving Instructions)",
+      "focus": "Dutch A2 Grammar: use the verb stem without a subject for commands/instructions: 'Kom binnen!' (Come in!), 'Vul het formulier in' (Fill in the form), and add 'even' or 'maar' to sound friendly."
+    },
+    {
+      "episodeNumber": 100,
+      "slug": "dutch_a2_plural_rules_en_vs_s",
+      "title": "Dutch Plurals: '-en' vs '-s' Rules",
+      "focus": "Dutch A2 Grammar: most Dutch nouns add '-en' (fiets -> fietsen, boek -> boeken); words ending in unstressed -el/-em/-en/-er or vowels (a/o/u/i) usually take '-s' (tafel -> tafels, auto -> auto's)."
+    },
+    {
+      "episodeNumber": 101,
+      "slug": "dutch_a2_diminutives_je_tje",
+      "title": "Dutch Diminutives (-je, -tje, -pje)",
+      "focus": "Dutch A2 Grammar: Dutch loves diminutives to sound friendly or small ('een kopje koffie', 'een uurtje', 'eventjes'); golden rule: EVERY diminutive is automatically a 'het'-word ('het huisje', 'het hondje')."
+    },
+    {
+      "episodeNumber": 102,
+      "slug": "dutch_a2_false_friends_mistakes",
+      "title": "5 Dutch False Friends That Fool Expats",
+      "focus": "Dutch A2 Vocabulary: 'slim' means smart (not thin), 'winkel' means shop (not wrinkle), 'bellen' means to call (not bell), 'huren' means to rent (not hurt), and 'eventueel' means possibly (not eventually)."
+    },
+    {
+      "episodeNumber": 103,
+      "slug": "dutch_a2_everyday_connectors",
+      "title": "4 Dutch Connectors to Sound Fluent",
+      "focus": "Dutch A2 Speaking & Writing: 'daarom' (therefore, triggers inversion!), 'dus' (so), 'toch' (still/anyway), and 'eigenlijk' (actually) instantly upgrade A2 sentences."
+    },
+    {
+      "episodeNumber": 104,
+      "slug": "dutch_a2_phrases_at_the_huisarts",
+      "title": "5 Dutch Phrases for the Huisarts",
+      "focus": "Dutch A2 Practical Speaking: 'Ik wil graag een afspraak maken', 'Ik heb al drie dagen koorts', 'Ik heb pijn in mijn rug', 'Heb ik een verwijzing nodig?', 'Waar kan ik het recept ophalen?'"
+    },
+    {
+      "episodeNumber": 105,
+      "slug": "dutch_a2_phrases_at_the_gemeente",
+      "title": "5 Dutch Phrases for the Gemeente",
+      "focus": "Dutch A2 Practical Speaking: 'Ik wil me inschrijven op dit adres', 'Ik kom mijn BSN ophalen', 'Ik wil een adreswijziging doorgeven', 'Welke documenten moet ik meenemen?', 'Kunt u dat herhalen?'"
+    },
+    {
+      "episodeNumber": 106,
+      "slug": "duo_lezen_a2_job_ads_vacatures",
+      "title": "DUO Lezen A2: Reading Job Ads",
+      "focus": "DUO Reading A2: on vacature questions, check 3 things first — required hours (uren per week), experience/diploma (eisen), and how/before when to apply (solliciteren vóór...)."
+    },
+    {
+      "episodeNumber": 107,
+      "slug": "duo_lezen_a2_official_letters",
+      "title": "DUO Lezen A2: Gemeente & DUO Letters",
+      "focus": "DUO Reading A2: scan the subject line (Betreft/Onderwerp), deadlines (vóór + date), and action required (Wat moet u doen?) before reading the middle paragraphs."
+    },
+    {
+      "episodeNumber": 108,
+      "slug": "duo_lezen_a2_timetables_hours",
+      "title": "DUO Lezen A2: Timetables & Schedules",
+      "focus": "DUO Reading A2: watch out for footnotes (*), exceptions ('op feestdagen gesloten', 'alleen op afspraak'), and exact AM/PM or 24-hour times like 14:30."
+    },
+    {
+      "episodeNumber": 109,
+      "slug": "duo_lezen_a2_synonym_traps",
+      "title": "DUO Lezen A2: Beat Synonym Traps",
+      "focus": "DUO Reading A2: the correct answer rarely copies the exact word from the text — match meanings like 'gratis' = 'u hoeft niets te betalen', 'verplicht' = 'u moet', 'annuleren' = 'afzeggen'."
+    },
+    {
+      "episodeNumber": 110,
+      "slug": "duo_luisteren_a2_voicemails",
+      "title": "DUO Luisteren A2: Phone Voicemails",
+      "focus": "DUO Listening A2: phone messages often state a closed day, a callback number, or a menu option ('toets 1 voor...'); read the question first so your ears lock onto that exact detail."
+    },
+    {
+      "episodeNumber": 111,
+      "slug": "duo_luisteren_a2_doctor_pharmacy",
+      "title": "DUO Luisteren A2: Doctor Dialogues",
+      "focus": "DUO Listening A2: listen for dosage ('twee keer per dag na het eten'), next appointment day/time, and whether you need a referral (verwijzing) or pharmacy pickup (apotheek)."
+    },
+    {
+      "episodeNumber": 112,
+      "slug": "duo_luisteren_a2_workplace_audio",
+      "title": "DUO Luisteren A2: Workplace Audio",
+      "focus": "DUO Listening A2: colleagues often change plans mid-sentence ('Ik dacht dinsdag, maar laten we woensdag doen'); always wait until the end of the clip before locking your answer."
+    },
+    {
+      "episodeNumber": 113,
+      "slug": "duo_schrijven_a2_sick_email",
+      "title": "DUO Schrijven A2: Calling In Sick Email",
+      "focus": "DUO Writing A2 Template: 'Beste [Naam], Ik ben vandaag ziek en kan helaas niet komen werken. Ik heb koorts. Ik hoop dat ik donderdag weer beter ben. Met vriendelijke groet, [Naam].'"
+    },
+    {
+      "episodeNumber": 114,
+      "slug": "duo_schrijven_a2_landlord_complaint",
+      "title": "DUO Schrijven A2: Landlord Repair Email",
+      "focus": "DUO Writing A2 Template: state the problem clearly ('De verwarming werkt niet'), say since when ('sinds gisteren'), and ask for a repair appointment ('Wanneer kan een monteur langskomen?')."
+    },
+    {
+      "episodeNumber": 115,
+      "slug": "duo_schrijven_a2_official_forms",
+      "title": "DUO Schrijven A2: Filling Out Forms",
+      "focus": "DUO Writing A2: know standard form labels — Voornaam (first name), Achternaam (surname), Geboortedatum (DD-MM-YYYY), Postcode (1234 AB), Woonplaats (city), and Handtekening (signature)."
+    },
+    {
+      "episodeNumber": 116,
+      "slug": "duo_schrijven_a2_invitation_rsvp",
+      "title": "DUO Schrijven A2: Invitation & RSVP",
+      "focus": "DUO Writing A2 Template: include what ('Ik geef een feestje'), when ('op zaterdag 14 mei om 19:00'), where ('bij mij thuis'), and ask to confirm ('Laat je weten of je kunt komen?')."
+    },
+    {
+      "episodeNumber": 117,
+      "slug": "duo_spreken_a2_picture_story",
+      "title": "DUO Spreken A2: Picture Story Formula",
+      "focus": "DUO Speaking A2: describe each picture with 1 simple, clear sentence using 'Eerst..., Daarna..., Ten slotte...' — focus on who, what they do, and where; don't overcomplicate grammar."
+    },
+    {
+      "episodeNumber": 118,
+      "slug": "duo_spreken_a2_making_a_choice",
+      "title": "DUO Spreken A2: Choosing Options",
+      "focus": "DUO Speaking A2: use the winning 2-sentence frame — 'Ik kies voor [optie A], want dat is [goedkoper/leuker/makkelijker]. Ik kies niet voor [optie B], want...'"
+    },
+    {
+      "episodeNumber": 119,
+      "slug": "duo_spreken_a2_short_questions",
+      "title": "DUO Spreken A2: Short Answer Hacks",
+      "focus": "DUO Speaking A2: mirror the question's verb to start fast ('Wat doe je in het weekend?' -> 'In het weekend ga ik sporten en boodschappen doen'), speak at a calm pace, and always give a full sentence."
+    },
+    {
+      "episodeNumber": 120,
+      "slug": "duo_knm_top_5_trick_questions",
+      "title": "Top 3 KNM Exam Trick Questions",
+      "focus": "DUO KNM Exam Traps: (1) You can't visit a specialist without a huisarts referral, (2) You don't have to tell your boss your medical diagnosis when calling in sick, (3) Hitting children is strictly illegal in NL."
     }
   ]
 }
