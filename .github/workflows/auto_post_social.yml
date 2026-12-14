@@ -1,9 +1,7 @@
 name: Auto-Post to Instagram & Facebook
 
 on:
-  schedule:
-    # Runs 4x daily at 07:00, 11:00, 15:00, 19:00 UTC (08:00, 12:00, 16:00, 20:00 CET)
-    - cron: '0 7,11,15,19 * * *'
+  # Punctual 4x/day scheduling is triggered via Cloudflare Worker Cron -> JMT_youtube_automation (where Meta secrets live).
   workflow_dispatch:
     inputs:
       dry_run:

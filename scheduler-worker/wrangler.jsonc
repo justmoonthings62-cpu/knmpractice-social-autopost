@@ -1,0 +1,35 @@
+{
+  // Punctual $0 Free-Tier Cloudflare Cron Trigger dispatcher for Instagram & Facebook GitHub Actions workflows
+  "name": "jmt-social-scheduler",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-14",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "triggers": {
+    "crons": [
+      "0 7,11,15,19 * * *",
+      "15 */3 * * *",
+      "45 7,13,19 * * *"
+    ]
+  },
+  "vars": {
+    "GITHUB_REPO": "justmoonthings62-cpu/JMT_youtube_automation",
+    "GITHUB_REF": "main"
+  },
+  "secrets": {
+    "required": ["GITHUB_PAT"]
+  }
+}

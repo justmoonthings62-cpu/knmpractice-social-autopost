@@ -138,20 +138,59 @@ def init_or_sync_queue(
     return {"queuePath": str(queue_path), "total": len(queue_data["items"]), "added": added}
 
 
-def _graph_request(method: str, endpoint: str, params: dict[str, Any]) -> dict[str, Any]:
-    """Execute a Meta Graph API HTTP request using stdlib urllib."""
+def _is_transient_meta_error(http_code: int, body: str) -> bool:
+    """Return True when a Meta Graph API HTTP failure is transient and safe to retry."""
+    if http_code >= 500 or http_code == 429:
+        return True
+    try:
+        err = json.loads(body).get("error", {})
+        if isinstance(err, dict):
+            if err.get("is_transient") is True:
+                return True
+            if err.get("code") in (1, 2, 4, 17):
+                return True
+            if "unexpected error" in str(err.get("message", "")).lower():
+                return True
+    except Exception:
+        pass
+    return False
+
+
+def _graph_request(
+    method: str,
+    endpoint: str,
+    params: dict[str, Any],
+    *,
+    max_attempts: int = 4,
+    base_delay_s: float = 2.0,
+) -> dict[str, Any]:
+    """Execute a Meta Graph API HTTP request using stdlib urllib with transient retry backoff."""
     url = f"{GRAPH_BASE}/{endpoint.lstrip('/')}"
     encoded = urllib.parse.urlencode(params).encode("utf-8")
-    if method.upper() == "GET":
-        req = urllib.request.Request(f"{url}?{encoded.decode('utf-8')}", method="GET")
-    else:
-        req = urllib.request.Request(url, data=encoded, method=method.upper())
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Meta Graph API error ({exc.code}) on {endpoint}: {body}") from exc
+    for attempt in range(1, max_attempts + 1):
+        if method.upper() == "GET":
+            req = urllib.request.Request(f"{url}?{encoded.decode('utf-8')}", method="GET")
+        else:
+            req = urllib.request.Request(url, data=encoded, method=method.upper())
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", errors="replace")
+            if attempt < max_attempts and _is_transient_meta_error(exc.code, body):
+                delay = base_delay_s * (2 ** (attempt - 1))
+                print(f"  ⏳ Transient Meta API error ({exc.code}) on {endpoint} (attempt {attempt}/{max_attempts}); retrying in {delay:.1f}s...")
+                time.sleep(delay)
+                continue
+            raise RuntimeError(f"Meta Graph API error ({exc.code}) on {endpoint}: {body}") from exc
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt < max_attempts:
+                delay = base_delay_s * (2 ** (attempt - 1))
+                print(f"  ⏳ Network timeout/error on {endpoint} (attempt {attempt}/{max_attempts}); retrying in {delay:.1f}s...")
+                time.sleep(delay)
+                continue
+            raise RuntimeError(f"Meta Graph API network error on {endpoint}: {exc}") from exc
+    raise RuntimeError(f"Meta Graph API failed after {max_attempts} attempts on {endpoint}")
 
 
 def _wait_ig_container(container_id: str, token: str, timeout_s: int = 60) -> None:

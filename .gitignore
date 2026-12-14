@@ -1,5 +1,9 @@
 # Environment & secrets
 .env
+.dev.vars
+.dev.vars.*
+.wrangler/
+scheduler-worker/worker-configuration.d.ts
 
 # Build, cache & generated media
 .cache/

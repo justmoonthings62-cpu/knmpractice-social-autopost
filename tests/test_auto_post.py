@@ -1,9 +1,13 @@
+import io
 import json
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest.mock import patch
 
 from engine.auto_post import (
+    _graph_request,
     build_public_media_url,
     parse_caption_file,
     pick_next_due_item,
@@ -73,6 +77,74 @@ class TestAutoPost(unittest.TestCase):
             res = publish_next(qfile, dry_run=True)
             self.assertEqual(res["id"], "due1")
             self.assertTrue(res["dryRun"])
+
+    def test_graph_request_retries_transient_meta_errors_and_succeeds(self):
+        attempts = 0
+        transient_body = json.dumps({
+            "error": {
+                "message": "An unexpected error has occurred. Please retry your request later.",
+                "type": "OAuthException",
+                "is_transient": True,
+                "code": 2,
+            }
+        }).encode("utf-8")
+
+        class FakeOkResp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def read(self):
+                return b'{"id": "17900001"}'
+
+        def fake_urlopen(req, timeout=30):
+            nonlocal attempts
+            attempts += 1
+            if attempts < 3:
+                raise urllib.error.HTTPError(
+                    req.full_url,
+                    500 if attempts == 1 else 400,
+                    "Transient Meta Error",
+                    hdrs=None,
+                    fp=io.BytesIO(transient_body),
+                )
+            return FakeOkResp()
+
+        with patch("engine.auto_post.urllib.request.urlopen", side_effect=fake_urlopen), patch("engine.auto_post.time.sleep"):
+            res = _graph_request("POST", "12345/media", {"access_token": "tok"})
+
+        self.assertEqual(res, {"id": "17900001"})
+        self.assertEqual(attempts, 3)
+
+    def test_graph_request_does_not_retry_permanent_client_errors(self):
+        attempts = 0
+        perm_body = json.dumps({
+            "error": {
+                "message": "Invalid OAuth access token.",
+                "type": "OAuthException",
+                "is_transient": False,
+                "code": 190,
+            }
+        }).encode("utf-8")
+
+        def fake_urlopen(req, timeout=30):
+            nonlocal attempts
+            attempts += 1
+            raise urllib.error.HTTPError(
+                req.full_url,
+                400,
+                "Bad Request",
+                hdrs=None,
+                fp=io.BytesIO(perm_body),
+            )
+
+        with patch("engine.auto_post.urllib.request.urlopen", side_effect=fake_urlopen), patch("engine.auto_post.time.sleep"):
+            with self.assertRaises(RuntimeError):
+                _graph_request("POST", "12345/media", {"access_token": "tok"})
+
+        self.assertEqual(attempts, 1)
 
 
 if __name__ == "__main__":
